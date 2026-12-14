@@ -611,7 +611,7 @@ body {
 
 .quellen-katalog {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: var(--spacing-medium);
 }
 
@@ -620,27 +620,39 @@ body {
     padding: var(--spacing-medium);
     border-radius: 8px;
     box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
 }
 
 .quelle-karte h3 {
     margin-bottom: var(--spacing-small);
     color: var(--color-secondary);
+    flex-shrink: 0;
 }
 
 .quelle-karte p {
     margin-bottom: var(--spacing-small);
+    font-size: var(--font-size-small);
 }
 
 .quelle-karte a {
     color: var(--color-primary);
     text-decoration: none;
+    word-break: break-all;
 }
 
 .quelle-karte a:hover {
     text-decoration: underline;
 }
 
-.quelle-themen,
+.quelle-themen {
+    font-size: var(--font-size-small);
+    color: var(--color-text-light);
+    margin-top: auto;
+    padding-top: var(--spacing-medium);
+    border-top: 1px solid #eee;
+}
+
 .quelle-anzahl {
     font-size: var(--font-size-small);
     color: var(--color-text-light);
