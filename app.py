@@ -1,16 +1,15 @@
 # app.py
-# CampusLotse – Hauptanwendung (Bauschritt 3: Wissensbasis)
+# CampusLotse – Hauptanwendung (Bauschritt 4: Quellen-Katalog und Suche)
 
-import json
-import os
-from flask import Flask, render_template, abort
+from flask import Flask, render_template, request, abort
 import config
+from wissensbasis import alle_fragen, quellen_katalog, suche, lade_json_datei
 
 app = Flask(__name__)
 app.config['SECRET_KEY'] = config.FLASK_SECRET_KEY
 app.config['DEBUG'] = config.FLASK_DEBUG
 
-# ZENTRALE THEMEN-LISTE
+# ZENTRALE THEMEN-LISTE – nur HIER definieren!
 THEMEN = [
     ("Studienorganisation", "studienorganisation"),
     ("Prüfungen", "pruefungen"),
@@ -24,27 +23,6 @@ THEMEN = [
     ("Persönliche und soziale Herausforderungen", "soziales"),
     ("Campus und Orientierung", "campus"),
 ]
-
-def lade_wissensbasis(kurzname):
-    """Lädt JSON-Datei aus knowledge/ Ordner relativ zu app.py."""
-    try:
-        # Pfad relativ zu dieser Datei (app.py)
-        base_dir = os.path.dirname(os.path.abspath(__file__))
-        json_path = os.path.join(base_dir, 'knowledge', f'{kurzname}.json')
-        
-        with open(json_path, 'r', encoding='utf-8') as f:
-            data = json.load(f)
-        
-        return {
-            'erfolg': True,
-            'daten': data
-        }
-    except FileNotFoundError:
-        return {'erfolg': False, 'fehler': 'nicht_gefunden'}
-    except json.JSONDecodeError:
-        return {'erfolg': False, 'fehler': 'ungueltiges_json'}
-    except Exception as e:
-        return {'erfolg': False, 'fehler': str(e)}
 
 # Route für die Startseite
 @app.route('/')
@@ -72,17 +50,17 @@ def thema(kurzname):
     if not name:
         abort(404)
     
-    # Lade Wissensbasis
-    ergebnis = lade_wissensbasis(kurzname)
+    # Lade JSON-Datei über wissensbasis.py
+    dateiname = f"{kurzname}.json"
+    daten = lade_json_datei(dateiname)
     
-    if ergebnis['erfolg']:
-        themen_inhalt = ergebnis['daten']
-        hinweis = themen_inhalt.get('hinweis', '')
-        fragen = themen_inhalt.get('fragen', [])
-    else:
-        themen_inhalt = None
-        hinweis = ''
+    if not daten:
+        # Datei fehlt oder ist kaputt → zeige Platzhalter
         fragen = []
+        hinweis = ''
+    else:
+        fragen = daten.get('fragen', [])
+        hinweis = daten.get('hinweis', '')
     
     return render_template(
         'thema.html',
@@ -90,7 +68,7 @@ def thema(kurzname):
         kurzname=kurzname,
         fragen=fragen,
         hinweis=hinweis,
-        inhalt_verfuegbar=ergebnis['erfolg']
+        inhalt_verfuegbar=daten is not None
     )
 
 # Route für KI-Assistent
@@ -110,6 +88,21 @@ def impressum():
 def datenschutz():
     """Zeigt die Datenschutzerklärung an."""
     return render_template('datenschutz.html')
+
+# Route für Quellen-Katalog (GET)
+@app.route('/quellen')
+def quellen_route():
+    """Zeigt den Quellen-Katalog an."""
+    quellen = quellen_katalog()
+    return render_template('quellen.html', quellen=quellen)
+
+# Route für Suche (GET)
+@app.route('/suche')
+def suche_route():
+    """Zeigt die Suchergebnisse an."""
+    suchbegriff = request.args.get('q', '').strip()
+    treffer = suche(suchbegriff)
+    return render_template('suche.html', suchbegriff=suchbegriff, treffer=treffer)
 
 # 404-Fehlerbehandlung
 @app.errorhandler(404)
