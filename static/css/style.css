@@ -1,5 +1,5 @@
 /* static/css/style.css */
-/* CampusLotse – Design & Benutzerführung (Bauschritt 2: Korrekturen + Campus-Thema) */
+/* CampusLotse – Design & Benutzerführung (Bauschritt 3: Wissensbasis) */
 
 /* =========================================
    DESIGN SYSTEM – CSS-VARIABLEN
@@ -13,6 +13,10 @@
     --color-text: #333;
     --color-text-light: #666;
     --color-white: #ffffff;
+    --color-warning: #f39c12;
+    --color-warning-bg: #fef9e7;
+    --color-success: #27ae60;
+    --color-success-bg: #e9f7ef;
 
     --spacing-small: 10px;
     --spacing-medium: 20px;
@@ -207,6 +211,211 @@ body {
 }
 
 /* =========================================
+   BEREICH-HINWEIS
+   ========================================= */
+.bereich-hinweis {
+    background-color: var(--color-warning-bg);
+    border-left: 4px solid var(--color-warning);
+    padding: var(--spacing-medium);
+    margin-bottom: var(--spacing-large);
+    border-radius: 4px;
+}
+
+.bereich-hinweis p {
+    margin: 0;
+    color: var(--color-text);
+}
+
+/* =========================================
+   FRAGEN-LISTE (ACCORDION)
+   ========================================= */
+.fragen-liste {
+    margin-top: var(--spacing-large);
+}
+
+.frage-karte {
+    background-color: var(--color-white);
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-bottom: var(--spacing-medium);
+    overflow: hidden;
+}
+
+.frage-ueberschrift {
+    width: 100%;
+    padding: var(--spacing-medium);
+    background-color: var(--color-white);
+    border: none;
+    text-align: left;
+    font-size: var(--font-size-normal);
+    font-weight: 600;
+    color: var(--color-text);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.2s;
+}
+
+.frage-ueberschrift:hover {
+    background-color: var(--color-background);
+}
+
+.frage-text {
+    flex: 1;
+    padding-right: var(--spacing-medium);
+}
+
+.frage-icon {
+    font-size: 1.5rem;
+    color: var(--color-primary);
+    font-weight: 300;
+    transition: transform 0.2s;
+}
+
+.frage-inhalt {
+    padding: 0 var(--spacing-medium) var(--spacing-medium);
+}
+
+.frage-inhalt[hidden] {
+    display: none;
+}
+
+/* =========================================
+   STATUS-HINWEIS (UNGEPRÜFT)
+   ========================================= */
+.status-hinweis {
+    background-color: var(--color-warning-bg);
+    border: 1px solid var(--color-warning);
+    padding: var(--spacing-small) var(--spacing-medium);
+    border-radius: 4px;
+    margin-bottom: var(--spacing-medium);
+}
+
+.status-hinweis p {
+    margin: 0;
+    color: var(--color-text);
+    font-size: var(--font-size-small);
+}
+
+/* =========================================
+   ANTWORT-STILE
+   ========================================= */
+.frage-antwort {
+    margin-bottom: var(--spacing-medium);
+}
+
+.frage-antwort p {
+    margin-bottom: var(--spacing-small);
+    color: var(--color-text);
+}
+
+.frage-antwort ul,
+.frage-antwort ol {
+    margin-bottom: var(--spacing-small);
+    padding-left: var(--spacing-medium);
+}
+
+.frage-antwort li {
+    margin-bottom: var(--spacing-small);
+    color: var(--color-text);
+}
+
+.frage-antwort h4 {
+    color: var(--color-secondary);
+    margin: var(--spacing-medium) 0 var(--spacing-small);
+}
+
+/* =========================================
+   QUELLEN & PRÜFDATUM
+   ========================================= */
+.frage-quellen {
+    margin-top: var(--spacing-medium);
+    padding-top: var(--spacing-medium);
+    border-top: 1px solid #e0e0e0;
+}
+
+.quellen-ueberschrift {
+    font-size: var(--font-size-small);
+    font-weight: 600;
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-small);
+}
+
+.frage-quellen ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.frage-quellen li {
+    margin-bottom: var(--spacing-small);
+}
+
+.frage-quellen a {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-size: var(--font-size-small);
+}
+
+.frage-quellen a:hover {
+    text-decoration: underline;
+}
+
+.frage-pruefdatum {
+    font-size: var(--font-size-small);
+    color: var(--color-text-light);
+    margin-top: var(--spacing-small);
+}
+
+/* =========================================
+   OFFENE PUNKTE
+   ========================================= */
+.offene-punkte {
+    background-color: #fff3cd;
+    border: 1px solid #ffc107;
+    padding: var(--spacing-small) var(--spacing-medium);
+    border-radius: 4px;
+    margin-top: var(--spacing-medium);
+}
+
+.offene-punkte p {
+    margin: 0;
+    font-size: var(--font-size-small);
+    color: var(--color-text);
+}
+
+/* =========================================
+   INHALT PLATZHALTER
+   ========================================= */
+.inhalt-platzhalter {
+    text-align: center;
+    padding: var(--spacing-large);
+    color: var(--color-text-light);
+}
+
+.inhalt-platzhalter p {
+    margin-bottom: var(--spacing-small);
+}
+
+/* =========================================
+   ZURÜCK-LINK
+   ========================================= */
+.zurueck-link {
+    margin-top: var(--spacing-large);
+    padding-top: var(--spacing-medium);
+    border-top: 1px solid #e0e0e0;
+}
+
+.zurueck-link a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.zurueck-link a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
    BILDER IN THEMA-SEITEN
    ========================================= */
 .thema-bild {
@@ -315,5 +524,14 @@ body {
 
     .hero h2 {
         font-size: 1.4rem;
+    }
+
+    .frage-ueberschrift {
+        font-size: var(--font-size-small);
+        padding: var(--spacing-small);
+    }
+
+    .page-content {
+        padding: var(--spacing-medium);
     }
 }
