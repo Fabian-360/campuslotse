@@ -1,5 +1,5 @@
 <!-- templates/thema.html -->
-<!-- CampusLotse – Einzelnes Thema (Bauschritt 2: Korrekturen) -->
+<!-- CampusLotse – Einzelnes Thema (Bauschritt 2: Korrekturen + Campus-Thema) -->
 
 {% extends "base.html" %}
 
@@ -11,6 +11,21 @@
         <h2>{{ name }}</h2>
         <p>Inhalte folgen.</p>
         <p>Dies ist ein Platzhalter für das Thema "{{ name }}".</p>
+
+        {% if kurzname == 'campus' %}
+        <div class="thema-bild">
+            <a href="{{ url_for('static', filename='img/lageplan.svg') }}" target="_blank">
+                <img src="{{ url_for('static', filename='img/lageplan.svg') }}" alt="Lageplan Zentraler Campus">
+            </a>
+            <p class="bild-legend">Lageplan Zentraler Campus – Quelle: Leuphana Universität Lüneburg, Stand: 14.12.2026</p>
+        </div>
+
+        <div class="thema-links">
+            <p><a href="https://www.leuphana.de/universitaet/lageplaene/campus.html" target="_blank">Aktueller Lageplan auf leuphana.de</a></p>
+            <p><a href="https://www.leuphana.de/fileadmin/user_upload/Aktuell/pressestelle/files/Lageplan_inkl_Sperrungen.pdf" target="_blank">Aktuelle Sperrungen auf dem Campus (PDF)</a></p>
+        </div>
+        {% endif %}
+
         <p><a href="{{ url_for('themen') }}">Zurück zur Themenübersicht</a></p>
     </div>
 </section>
