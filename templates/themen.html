@@ -1,0 +1,20 @@
+<!-- templates/themen.html -->
+<!-- CampusLotse – Themenübersicht (Bauschritt 2: Korrekturen) -->
+
+{% extends "base.html" %}
+
+{% block title %}Themen – CampusLotse{% endblock %}
+
+{% block content %}
+<section class="page-content">
+    <div class="container">
+        <h2>Themenbereiche</h2>
+        <p>Hier findest du alle Themenbereiche – die Inhalte folgen in Bauschritt 3.</p>
+        <ul class="themen-liste">
+            {% for name, kurzname in themen %}
+            <li><a href="{{ url_for('thema', kurzname=kurzname) }}">{{ name }}</a></li>
+            {% endfor %}
+        </ul>
+    </div>
+</section>
+{% endblock %}

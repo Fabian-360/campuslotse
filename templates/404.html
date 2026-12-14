@@ -1,0 +1,17 @@
+<!-- templates/404.html -->
+<!-- CampusLotse – 404-Seite (Bauschritt 2: Korrekturen) -->
+
+{% extends "base.html" %}
+
+{% block title %}Seite nicht gefunden – CampusLotse{% endblock %}
+
+{% block content %}
+<section class="page-content">
+    <div class="container">
+        <h2>Seite nicht gefunden</h2>
+        <p>Die gesuchte Seite existiert nicht.</p>
+        <p>Bitte überprüfe die Adresse oder nutze die Navigation oben.</p>
+        <a href="{{ url_for('index') }}" class="btn btn-primary">Zurück zur Startseite</a>
+    </div>
+</section>
+{% endblock %}

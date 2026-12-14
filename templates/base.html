@@ -1,0 +1,39 @@
+<!-- templates/base.html -->
+<!-- CampusLotse – Basis-Template (Bauschritt 2: Korrekturen) -->
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}CampusLotse{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1><a href="{{ url_for('index') }}">CampusLotse</a></h1>
+            <nav class="main-nav">
+                <a href="{{ url_for('index') }}">Startseite</a>
+                <a href="{{ url_for('themen') }}">Themen</a>
+                <a href="{{ url_for('ki_assistent') }}">KI-Assistent</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 CampusLotse – Projektgruppe AI Literacy, Leuphana Universität Lüneburg</p>
+            <p class="footer-note">CampusLotse ist ein studentisches Projekt und kein offizielles Angebot der Leuphana Universität Lüneburg.</p>
+            <nav class="footer-nav">
+                <a href="{{ url_for('impressum') }}">Impressum</a>
+                <a href="{{ url_for('datenschutz') }}">Datenschutz</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

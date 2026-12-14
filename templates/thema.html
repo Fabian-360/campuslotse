@@ -1,0 +1,17 @@
+<!-- templates/thema.html -->
+<!-- CampusLotse – Einzelnes Thema (Bauschritt 2: Korrekturen) -->
+
+{% extends "base.html" %}
+
+{% block title %}{{ name }} – CampusLotse{% endblock %}
+
+{% block content %}
+<section class="page-content">
+    <div class="container">
+        <h2>{{ name }}</h2>
+        <p>Inhalte folgen.</p>
+        <p>Dies ist ein Platzhalter für das Thema "{{ name }}".</p>
+        <p><a href="{{ url_for('themen') }}">Zurück zur Themenübersicht</a></p>
+    </div>
+</section>
+{% endblock %}

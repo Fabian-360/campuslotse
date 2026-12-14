@@ -1,18 +1,29 @@
 <!-- templates/index.html -->
-<!-- CampusLotse – Startseite (Bauschritt 1) -->
+<!-- CampusLotse – Startseite (Bauschritt 2: Korrekturen) -->
 
-<!DOCTYPE html>
-<html lang="de">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CampusLotse</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-</head>
-<body>
-    <main>
-        <h1>CampusLotse</h1>
-        <p>Dein KI-Assistent für die Leuphana Universität Lüneburg – mit geprüften Quellen und Datenschutz.</p>
-    </main>
-</body>
-</html>
+{% extends "base.html" %}
+
+{% block title %}CampusLotse – Dein KI-Assistent für die Leuphana{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="container">
+        <h2>Dein KI-Assistent für Studium und studentisches Leben</h2>
+        <p>CampusLotse hilft dir bei Fragen rund um Studium und studentisches Leben.</p>
+        <a href="#themen" class="btn btn-primary">Themen entdecken</a>
+    </div>
+</section>
+
+<section id="themen" class="themen-grid">
+    <div class="container">
+        <h3>Themenbereiche</h3>
+        <div class="themen-liste">
+            {% for name, kurzname in themen %}
+            <a href="{{ url_for('thema', kurzname=kurzname) }}" class="thema-kachel">
+                <h4>{{ name }}</h4>
+            </a>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endblock %}
