@@ -1,32 +1,273 @@
 /* static/css/style.css */
-/* CampusLotse – Minimaler CSS-Stil (Bauschritt 1) */
+/* CampusLotse – Design & Benutzerführung (Bauschritt 2: Korrekturen) */
 
+/* =========================================
+   DESIGN SYSTEM – CSS-VARIABLEN
+   ========================================= */
+:root {
+    --color-primary: #3498db;
+    --color-primary-dark: #2980b9;
+    --color-secondary: #2c3e50;
+    --color-secondary-dark: #1a252f;
+    --color-background: #f5f7fa;
+    --color-text: #333;
+    --color-text-light: #666;
+    --color-white: #ffffff;
+
+    --spacing-small: 10px;
+    --spacing-medium: 20px;
+    --spacing-large: 40px;
+
+    --font-size-heading: 2rem;
+    --font-size-subheading: 1.5rem;
+    --font-size-normal: 1rem;
+    --font-size-small: 0.9rem;
+}
+
+/* =========================================
+   RESET & BASIS
+   ========================================= */
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
-    font-family: system-ui, -apple-system, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     line-height: 1.6;
-    margin: 0;
-    padding: 20px;
-    background-color: #f9f9f9;
-    color: #333;
+    color: var(--color-text);
+    background-color: var(--color-background);
 }
 
-main {
-    max-width: 700px;
+.container {
+    width: 90%;
+    max-width: 900px;
     margin: 0 auto;
-    padding: 20px;
-    background: white;
-    border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    padding: 0 var(--spacing-medium);
 }
 
-h1 {
-    margin-bottom: 10px;
+/* =========================================
+   HEADER & NAVIGATION
+   ========================================= */
+.site-header {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    padding: var(--spacing-large) 0;
 }
 
-p {
-    margin-top: 0;
+.site-header .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.site-header h1 {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-small);
+}
+
+.site-header h1 a {
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+.main-nav {
+    display: flex;
+    gap: var(--spacing-medium);
+}
+
+.main-nav a {
+    color: var(--color-white);
+    text-decoration: none;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+.main-nav a:hover {
+    opacity: 0.8;
+}
+
+/* =========================================
+   MAIN CONTENT
+   ========================================= */
+.main-content {
+    padding: var(--spacing-large) 0;
+}
+
+.hero {
+    background-color: var(--color-white);
+    padding: var(--spacing-large) 0;
+    text-align: center;
+    border-radius: 12px;
+    margin-bottom: var(--spacing-large);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.hero h2 {
+    font-size: var(--font-size-heading);
+    margin-bottom: var(--spacing-small);
+    color: var(--color-secondary);
+}
+
+.hero p {
+    font-size: var(--font-size-normal);
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-medium);
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    font-size: var(--font-size-normal);
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-dark);
+}
+
+.btn-secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-secondary-dark);
+}
+
+.themen-grid {
+    background-color: var(--color-background);
+    padding: var(--spacing-large) 0;
+}
+
+.themen-liste {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-medium);
+}
+
+.thema-kachel {
+    background-color: var(--color-white);
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    text-align: center;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    color: var(--color-text);
+}
+
+.thema-kachel:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.thema-kachel h4 {
+    font-size: var(--font-size-normal);
+    margin: 0;
+}
+
+.themen-liste li {
+    margin-bottom: var(--spacing-small);
+}
+
+.themen-liste a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.themen-liste a:hover {
+    text-decoration: underline;
+}
+
+.page-content {
+    background-color: var(--color-white);
+    padding: var(--spacing-large);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.page-content h2 {
+    font-size: var(--font-size-heading);
+    margin-bottom: var(--spacing-medium);
+    color: var(--color-secondary);
+}
+
+.page-content p {
+    color: var(--color-text-light);
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+.site-footer {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    text-align: center;
+    padding: var(--spacing-large) 0;
+    margin-top: var(--spacing-large);
+}
+
+.footer-note {
+    font-size: var(--font-size-small);
+    margin: var(--spacing-small) 0;
+    opacity: 0.8;
+}
+
+.footer-nav {
+    margin-top: var(--spacing-medium);
+}
+
+.footer-nav a {
+    color: var(--color-white);
+    text-decoration: none;
+    margin: 0 var(--spacing-small);
+    opacity: 0.8;
+}
+
+.footer-nav a:hover {
+    opacity: 1;
+}
+
+/* =========================================
+   404-SEITE
+   ========================================= */
+.page-content h2 {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-medium);
+}
+
+.page-content p {
+    margin-bottom: var(--spacing-medium);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+@media (max-width: 768px) {
+    .site-header h1 {
+        font-size: 1.6rem;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .themen-liste {
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    }
+
+    .hero h2 {
+        font-size: 1.4rem;
+    }
 }
