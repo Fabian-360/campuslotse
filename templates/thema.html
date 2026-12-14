@@ -1,5 +1,5 @@
-<!-- templates/thema.html -->
-<!-- CampusLotse – Einzelnes Thema (Bauschritt 2: Korrekturen + Campus-Thema) -->
+<!-- templates/thema.html – ERSETZT -->
+<!-- CampusLotse – Einzelnes Thema (Bauschritt 3: Wissensbasis) -->
 
 {% extends "base.html" %}
 
@@ -9,9 +9,15 @@
 <section class="page-content">
     <div class="container">
         <h2>{{ name }}</h2>
-        <p>Inhalte folgen.</p>
-        <p>Dies ist ein Platzhalter für das Thema "{{ name }}".</p>
-
+        
+        {# Hinweis des Bereichs oben anzeigen #}
+        {% if hinweis %}
+        <div class="bereich-hinweis">
+            <p>{{ hinweis }}</p>
+        </div>
+        {% endif %}
+        
+        {# Campus-Thema mit Lageplan #}
         {% if kurzname == 'campus' %}
         <div class="thema-bild">
             <a href="{{ url_for('static', filename='img/lageplan.svg') }}" target="_blank">
@@ -19,14 +25,114 @@
             </a>
             <p class="bild-legend">Lageplan Zentraler Campus – Quelle: Leuphana Universität Lüneburg, Stand: 14.12.2026</p>
         </div>
-
+        
         <div class="thema-links">
             <p><a href="https://www.leuphana.de/universitaet/lageplaene/campus.html" target="_blank">Aktueller Lageplan auf leuphana.de</a></p>
             <p><a href="https://www.leuphana.de/fileadmin/user_upload/Aktuell/pressestelle/files/Lageplan_inkl_Sperrungen.pdf" target="_blank">Aktuelle Sperrungen auf dem Campus (PDF)</a></p>
         </div>
         {% endif %}
-
-        <p><a href="{{ url_for('themen') }}">Zurück zur Themenübersicht</a></p>
+        
+        {# Fragen anzeigen #}
+        {% if inhalt_verfuegbar and fragen %}
+        <div class="fragen-liste">
+            {% for frage in fragen %}
+            <article class="frage-karte" itemscope itemtype="https://schema.org/FAQPage">
+                <button class="frage-ueberschrift" aria-expanded="false" onclick="toggleFrage(this)">
+                    <span class="frage-text" itemprop="name">{{ frage.frage }}</span>
+                    <span class="frage-icon" aria-hidden="true">+</span>
+                </button>
+                
+                <div class="frage-inhalt" hidden>
+                    {# Hinweis bei ungeprüften Inhalten #}
+                    {% if frage.status == 'ungeprueft' or frage.status == 'teilweise_geprueft' %}
+                    <div class="status-hinweis">
+                        <p>⚠️ Diese Information wird noch überprüft.</p>
+                    </div>
+                    {% endif %}
+                    
+                    {# Antwort darstellen #}
+                    <div class="frage-antwort" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+                        {# Prüfen ob antwort eine Liste von Blöcken ist #}
+                        {% if frage.antwort is iterable and frage.antwort is not string %}
+                            {# Antwort ist eine Liste von Blöcken mit typ/text #}
+                            {% for block in frage.antwort %}
+                                {% if block.typ == 'absatz' %}
+                                <p>{{ block.text }}</p>
+                                {% elif block.typ == 'liste' %}
+                                <ul>
+                                    {% for item in block.punkte %}
+                                    <li>{{ item }}</li>
+                                    {% endfor %}
+                                </ul>
+                                {% elif block.typ == 'nummeriert' %}
+                                <ol>
+                                    {% for item in block.punkte %}
+                                    <li>{{ item }}</li>
+                                    {% endfor %}
+                                </ol>
+                                {% elif block.typ == 'zwischenueberschrift' %}
+                                <h4>{{ block.text }}</h4>
+                                {% else %}
+                                {# Fallback für unbekannte Typen #}
+                                {% if block.text %}
+                                <p>{{ block.text }}</p>
+                                {% endif %}
+                                {% endif %}
+                            {% endfor %}
+                        {% else %}
+                            {# Antwort ist ein einfacher String #}
+                            {% for absatz in frage.antwort.split('\n\n') %}
+                            <p>{{ absatz }}</p>
+                            {% endfor %}
+                        {% endif %}
+                    </div>
+                    
+                    {# Quellen und Prüfdatum #}
+                    {% if frage.quellen %}
+                    <div class="frage-quellen">
+                        <p class="quellen-ueberschrift">Quellen:</p>
+                        <ul>
+                            {% for quelle in frage.quellen %}
+                            <li><a href="{{ quelle.url }}" target="_blank" rel="noopener">{{ quelle.titel }}</a></li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                    {% endif %}
+                    
+                    {% if frage.pruefdatum %}
+                    <p class="frage-pruefdatum">Prüfdatum: {{ frage.pruefdatum }}</p>
+                    {% endif %}
+                    
+                    {# Offene Punkte anzeigen #}
+                    {% if frage.offene_punkte %}
+                    <div class="offene-punkte">
+                        <p><strong>Offen:</strong> {{ frage.offene_punkte }}</p>
+                    </div>
+                    {% endif %}
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+        {% else %}
+        <div class="inhalt-platzhalter">
+            <p>Inhalte folgen.</p>
+            <p>Dieses Thema wird derzeit erarbeitet.</p>
+        </div>
+        {% endif %}
+        
+        <p class="zurueck-link"><a href="{{ url_for('themen') }}">← Zurück zur Themenübersicht</a></p>
     </div>
 </section>
+
+<script>
+function toggleFrage(button) {
+    const inhalt = button.nextElementSibling;
+    const icon = button.querySelector('.frage-icon');
+    const isExpanded = button.getAttribute('aria-expanded') === 'true';
+    
+    button.setAttribute('aria-expanded', !isExpanded);
+    inhalt.hidden = isExpanded;
+    icon.textContent = isExpanded ? '+' : '−';
+}
+</script>
 {% endblock %}
