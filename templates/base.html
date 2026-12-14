@@ -1,5 +1,5 @@
 <!-- templates/base.html -->
-<!-- CampusLotse – Basis-Template (Bauschritt 2: Korrekturen) -->
+<!-- CampusLotse – Basis-Template (Bauschritt 4: Quellen-Katalog und Suche) -->
 
 <!DOCTYPE html>
 <html lang="de">
@@ -17,7 +17,14 @@
                 <a href="{{ url_for('index') }}">Startseite</a>
                 <a href="{{ url_for('themen') }}">Themen</a>
                 <a href="{{ url_for('ki_assistent') }}">KI-Assistent</a>
+                <a href="{{ url_for('quellen_route') }}">Quellen</a>
             </nav>
+            
+            {# Suchfeld im Header #}
+            <form action="{{ url_for('suche_route') }}" method="get" class="header-suche">
+                <input type="text" name="q" placeholder="Suche..." aria-label="Suche nach Fragen">
+                <button type="submit" aria-label="Suchen">🔍</button>
+            </form>
         </div>
     </header>
 

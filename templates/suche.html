@@ -1,0 +1,43 @@
+<!-- templates/suche.html -->
+<!-- CampusLotse – Suchergebnisse (Bauschritt 4) -->
+
+{% extends "base.html" %}
+
+{% block title %}Suche – CampusLotse{% endblock %}
+
+{% block content %}
+<section class="page-content">
+    <div class="container">
+        <h2>Suche</h2>
+        
+        <form action="{{ url_for('suche_route') }}" method="get" class="suche-formular">
+            <input type="text" name="q" value="{{ suchbegriff }}" placeholder="Suchbegriff eingeben..." aria-label="Suchbegriff">
+            <button type="submit">Suchen</button>
+        </form>
+
+        {% if suchbegriff %}
+        <p class="suchergebnisse-anzahl">
+            {% if treffer %}
+                {{ treffer|length }} Ergebnis{{ 'e' if treffer|length != 1 else '' }} für "{{ suchbegriff }}"
+            {% else %}
+                Keine Ergebnisse für "{{ suchbegriff }}"
+            {% endif %}
+        </p>
+
+        {% if treffer %}
+        <div class="suche-ergebnisse">
+            {% for ergebnis in treffer %}
+            <article class="suche-ergebnis">
+                <h3><a href="{{ url_for('thema', kurzname=ergebnis.kurzname) }}#{{ ergebnis.id }}">{{ ergebnis.frage }}</a></h3>
+                <p class="suche-thema">Thema: {{ ergebnis.thema }}</p>
+                {% if ergebnis.ausschnitt %}
+                <p class="suche-ausschnitt">{{ ergebnis.ausschnitt }}</p>
+                {% endif %}
+            </article>
+            {% endfor %}
+        </div>
+        {% endif %}
+        {% endif %}
+    </div>
+</section>
+{% endblock %}

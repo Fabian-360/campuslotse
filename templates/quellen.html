@@ -1,0 +1,34 @@
+<!-- templates/quellen.html -->
+<!-- CampusLotse – Quellen-Katalog (Bauschritt 4) -->
+
+{% extends "base.html" %}
+
+{% block title %}Quellen – CampusLotse{% endblock %}
+
+{% block content %}
+<section class="page-content">
+    <div class="container">
+        <h2>Quellen-Katalog</h2>
+        <p>Hier findest du alle geprüften Quellen, gruppiert nach Themen.</p>
+
+        {% if quellen %}
+        <div class="quellen-katalog">
+            {% for quelle in quellen %}
+            <article class="quelle-karte">
+                <h3>{{ quelle.titel }}</h3>
+                <p><a href="{{ quelle.url }}" target="_blank" rel="noopener">{{ quelle.url }}</a></p>
+                <p class="quelle-themen">
+                    <strong>Themen:</strong> {{ quelle.themen|join(', ') }}
+                </p>
+                <p class="quelle-anzahl">
+                    <strong>Enthält Fragen zu:</strong> {{ quelle.frage_anzahl }} Frage{{ 'n' if quelle.frage_anzahl != 1 else '' }}
+                </p>
+            </article>
+            {% endfor %}
+        </div>
+        {% else %}
+        <p>Keine Quellen gefunden.</p>
+        {% endif %}
+    </div>
+</section>
+{% endblock %}

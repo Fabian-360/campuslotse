@@ -1,5 +1,5 @@
-<!-- templates/thema.html – ERSETZT -->
-<!-- CampusLotse – Einzelnes Thema (Bauschritt 3: Wissensbasis) -->
+<!-- templates/thema.html -->
+<!-- CampusLotse – Einzelnes Thema (Bauschritt 4: Quellen-Katalog und Suche) -->
 
 {% extends "base.html" %}
 
@@ -36,7 +36,7 @@
         {% if inhalt_verfuegbar and fragen %}
         <div class="fragen-liste">
             {% for frage in fragen %}
-            <article class="frage-karte" itemscope itemtype="https://schema.org/FAQPage">
+            <article class="frage-karte" id="{{ frage.id }}">
                 <button class="frage-ueberschrift" aria-expanded="false" onclick="toggleFrage(this)">
                     <span class="frage-text" itemprop="name">{{ frage.frage }}</span>
                     <span class="frage-icon" aria-hidden="true">+</span>
@@ -50,24 +50,23 @@
                     </div>
                     {% endif %}
                     
-                    {# Antwort darstellen #}
+                    {# Antwort nach Typ darstellen #}
                     <div class="frage-antwort" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-                        {# Prüfen ob antwort eine Liste von Blöcken ist #}
                         {% if frage.antwort is iterable and frage.antwort is not string %}
-                            {# Antwort ist eine Liste von Blöcken mit typ/text #}
+                            {# Antwort ist eine Liste von Blöcken mit typ/text/punkte #}
                             {% for block in frage.antwort %}
                                 {% if block.typ == 'absatz' %}
                                 <p>{{ block.text }}</p>
                                 {% elif block.typ == 'liste' %}
                                 <ul>
-                                    {% for item in block.punkte %}
-                                    <li>{{ item }}</li>
+                                    {% for punkt in block.punkte %}
+                                    <li>{{ punkt }}</li>
                                     {% endfor %}
                                 </ul>
                                 {% elif block.typ == 'nummeriert' %}
                                 <ol>
-                                    {% for item in block.punkte %}
-                                    <li>{{ item }}</li>
+                                    {% for punkt in block.punkte %}
+                                    <li>{{ punkt }}</li>
                                     {% endfor %}
                                 </ol>
                                 {% elif block.typ == 'zwischenueberschrift' %}
