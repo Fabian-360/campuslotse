@@ -1,0 +1,366 @@
+{
+  "kurzname": "bafoeg",
+  "name": "BAföG",
+  "fragen": [
+    {
+      "id": "04-01",
+      "frage": "Habe ich Anspruch auf BAföG?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ein Anspruch hängt unter anderem von deiner bisherigen Ausbildung, deinem Alter, deinem Aufenthaltsstatus, deinem Einkommen und Vermögen sowie gegebenenfalls dem Einkommen deiner Eltern oder deines Ehepartners ab."
+        },
+        {
+          "typ": "absatz",
+          "text": "Eine verbindliche Entscheidung trifft das BAföG-Amt."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle zur weiteren Prüfung (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/baf_g/"
+        }
+      ],
+      "pruefdatum": "",
+      "status": "ungeprueft",
+      "offene_punkte": "Prüfstatus: Anspruchsvoraussetzungen noch nicht vollständig geprüft.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "04-02",
+      "frage": "Wie viel BAföG kann ich bekommen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Förderhöhe hängt insbesondere von deiner Wohnsituation, deinem Einkommen und Vermögen sowie deiner Kranken- und Pflegeversicherung ab. Gegebenenfalls wird auch das Einkommen deiner Eltern berücksichtigt."
+        },
+        {
+          "typ": "absatz",
+          "text": "Der aktuelle Förderungshöchstsatz muss noch überprüft werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle zur weiteren Prüfung (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/baf_g/__13.html"
+        }
+      ],
+      "pruefdatum": "",
+      "status": "ungeprueft",
+      "offene_punkte": "Prüfstatus: offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "04-03",
+      "frage": "Wo und wie stelle ich den Antrag?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Du kannst deinen BAföG-Antrag online über BAföG Digital einreichen. Zuständig für Studierende der Leuphana ist die BAföG-Stelle des Studierendenwerks OstNiedersachsen in Lüneburg."
+        },
+        {
+          "typ": "absatz",
+          "text": "Adresse: Munstermannskamp 3 21335 Lüneburg"
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Antrag und Anleitung (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/baf%C3%B6g/baf%C3%B6g-antrag"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "04-04",
+      "frage": "Welche Unterlagen brauche ich?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Für den Antrag benötigst du die für deine Situation erforderlichen Formblätter und Nachweise. Das Onlineportal zeigt dir an, welche Dokumente einzureichen sind."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Studienbescheinigung kann nachgereicht werden. Bei einem Weiterförderungsantrag können weiterhin Einkommenserklärungen und Einkommensnachweise deiner Eltern erforderlich sein."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/baf%C3%B6g/baf%C3%B6g-antrag"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "04-05",
+      "frage": "Wann sollte ich den Antrag stellen, damit das Geld rechtzeitig kommt?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Beantrage BAföG möglichst unmittelbar nach Erhalt deiner Studienzulassung. Du musst nicht warten, bis deine Studienbescheinigung vorliegt."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Förderung beginnt frühestens im Monat der Antragstellung und nicht vor Ausbildungsbeginn."
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei Zeitdruck kannst du zunächst einen formlosen Antrag zur Fristwahrung einreichen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/baf%C3%B6g/baf%C3%B6g-antrag"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "04-06",
+      "frage": "Wie lange dauert die Bearbeitung?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Eine verbindliche Bearbeitungsdauer wird nicht genannt. Das Studierendenwerk bittet darum, innerhalb der ersten sechs Wochen nach Antragstellung auf Sachstandsanfragen zu verzichten."
+        },
+        {
+          "typ": "absatz",
+          "text": "Das bedeutet nicht, dass jeder Antrag innerhalb von sechs Wochen bearbeitet wird."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/baf%C3%B6g/baf%C3%B6g-antrag"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "04-07",
+      "frage": "Muss ich BAföG zurückzahlen, und wie viel?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Studierenden-BAföG wird grundsätzlich zur Hälfte als Zuschuss und zur Hälfte als unverzinsliches Darlehen gewährt."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/baf%C3%B6g"
+        },
+        {
+          "titel": "Quellen (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/baf_g/__18.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die aktuelle Rückzahlungsobergrenze, Ratenhöhe und mögliche Erlassregelungen wurden noch nicht anhand der gesetzlichen Bestimmungen überprüft. Grundprinzip bestätigt, Detailregelungen offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "04-08",
+      "frage": "Spielt das Einkommen der Eltern eine Rolle?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Grundsätzlich wird das Einkommen deiner Eltern bei der Berechnung berücksichtigt. Unter bestimmten gesetzlichen Voraussetzungen ist eine elternunabhängige Förderung möglich."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle zur weiteren Prüfung (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/baf_g/__11.html"
+        }
+      ],
+      "pruefdatum": "",
+      "status": "ungeprueft",
+      "offene_punkte": "Prüfstatus: offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "04-09",
+      "frage": "Darf ich neben dem BAföG arbeiten?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Eine Beschäftigung neben dem BAföG-Bezug ist grundsätzlich möglich. Einkommen oberhalb der geltenden Freibeträge kann die Förderhöhe reduzieren."
+        },
+        {
+          "typ": "absatz",
+          "text": "Der aktuelle Freibetrag muss noch überprüft werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle zur weiteren Prüfung (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/baf_g/__23.html"
+        }
+      ],
+      "pruefdatum": "",
+      "status": "ungeprueft",
+      "offene_punkte": "Prüfstatus: offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "04-10",
+      "frage": "Was passiert mit dem BAföG, wenn ich das Fach wechsle?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ein Fachrichtungswechsel kann Auswirkungen auf deinen weiteren Förderanspruch haben. Entscheidend sind insbesondere der Zeitpunkt und die Gründe des Wechsels."
+        },
+        {
+          "typ": "absatz",
+          "text": "Lass dich vor einem Wechsel vom BAföG-Amt beraten."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/baf_g/__7.html"
+        },
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/baf%C3%B6g/kontakt"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "Beratungsstelle bestätigt, Rechtslage noch offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "04-11",
+      "frage": "Bekomme ich BAföG im Urlaubssemester?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Während einer Beurlaubung besteht grundsätzlich kein regulärer Anspruch auf Studierenden-BAföG, wenn das Studium nicht betrieben wird. Besondere Situationen müssen individuell geprüft werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Beratung (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/baf%C3%B6g/kontakt"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "Beratungsstelle bestätigt, Förderregelung offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "04-12",
+      "frage": "Was passiert, wenn ich die Regelstudienzeit überschreite?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Unter bestimmten Voraussetzungen kann BAföG über die reguläre Förderungshöchstdauer hinaus gewährt werden. Dazu können gesetzlich anerkannte Verzögerungsgründe und das Flexibilitätssemester gehören."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle zur weiteren Prüfung (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/baf_g/__15.html"
+        }
+      ],
+      "pruefdatum": "",
+      "status": "ungeprueft",
+      "offene_punkte": "Prüfstatus: offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "04-13",
+      "frage": "Was ist der Leistungsnachweis nach dem vierten Semester?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Für die weitere BAföG-Förderung ab dem fünften Fachsemester muss grundsätzlich ein Nachweis über den erforderlichen Studienfortschritt vorgelegt werden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Welche Leistungen konkret nachzuweisen sind, muss anhand der studiengangsspezifischen Anforderungen geprüft werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle zur weiteren Prüfung (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/baf_g/__48.html"
+        }
+      ],
+      "pruefdatum": "",
+      "status": "ungeprueft",
+      "offene_punkte": "Prüfstatus: offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "04-14",
+      "frage": "Bekomme ich BAföG für ein Auslandssemester?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ein Auslandssemester kann unter bestimmten Voraussetzungen durch Auslands-BAföG gefördert werden. Auch Studierende ohne regulären BAföG-Anspruch im Inland können möglicherweise anspruchsberechtigt sein."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle zur weiteren Prüfung (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/baf_g/__5.html"
+        }
+      ],
+      "pruefdatum": "",
+      "status": "ungeprueft",
+      "offene_punkte": "Prüfstatus: offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "04-15",
+      "frage": "Wer hilft mir, wenn mein Antrag abgelehnt wurde?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Wende dich zunächst an deine zuständige BAföG-Sachbearbeitung."
+        },
+        {
+          "typ": "absatz",
+          "text": "Adresse: Munstermannskamp 3 21335 Lüneburg"
+        },
+        {
+          "typ": "absatz",
+          "text": "Telefon Sekretariat: 04131 9927-600"
+        },
+        {
+          "typ": "absatz",
+          "text": "Die zuständige Sachbearbeitung findest du anhand deines Nachnamens auf der Kontaktseite."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/baf%C3%B6g/kontakt"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die konkreten Rechtsbehelfsfristen müssen anhand des Ablehnungsbescheids geprüft werden.",
+      "geprueft_von": ""
+    }
+  ]
+}

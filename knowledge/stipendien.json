@@ -1,0 +1,342 @@
+{
+  "kurzname": "stipendien",
+  "name": "Stipendien",
+  "fragen": [
+    {
+      "id": "05-01",
+      "frage": "Welche Stipendien gibt es für Studierende der Leuphana?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Stipendien werden von unterschiedlichen Förderwerken und Stiftungen angeboten. Die Auswahlkriterien können sich auf Studienleistungen, Engagement, berufliche Vorerfahrungen oder besondere persönliche Lebensumstände beziehen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studieninteressierte/studienfinanzierung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Eine vollständige aktuelle Liste der Förderprogramme wurde noch nicht ausgewertet.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "05-02",
+      "frage": "Was ist das Deutschlandstipendium, und wie bewerbe ich mich?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das Deutschlandstipendium ist ein Förderprogramm für Studierende, bei dem neben Leistungen auch weitere persönliche Kriterien berücksichtigt werden können."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die aktuelle Ausschreibung, Förderhöhe und das Bewerbungsverfahren der Leuphana müssen noch überprüft werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Weiterführende Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studieninteressierte/studienfinanzierung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "programmspezifische Informationen offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "05-03",
+      "frage": "Was sind Begabtenförderungswerke?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Begabtenförderungswerke unterstützen Studierende durch finanzielle und ideelle Förderung. Die einzelnen Werke unterscheiden sich in ihren Auswahlkriterien und gesellschaftlichen beziehungsweise weltanschaulichen Ausrichtungen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Weiterführende Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studieninteressierte/studienfinanzierung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "vollständige Beschreibung der Förderwerke offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "05-04",
+      "frage": "Kann ich mich auch mit durchschnittlichen Noten bewerben?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ja. Förderorganisationen berücksichtigen unterschiedliche Kriterien. Neben Studienleistungen können gesellschaftliches Engagement, berufliche Qualifikationen und besondere Lebensumstände relevant sein."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienstart/vor-semesterbeginn/finanzen-semesterbeitrag-wohnen.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "05-05",
+      "frage": "Welche Rolle spielt ehrenamtliches Engagement?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Gesellschaftliches Engagement kann bei der Stipendienauswahl berücksichtigt werden. Seine Bedeutung hängt von den Auswahlkriterien der jeweiligen Stiftung ab."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studieninteressierte/studienfinanzierung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "05-06",
+      "frage": "Gibt es Stipendien schon für Erstsemester?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Viele Förderorganisationen nehmen Studierende bereits früh im Studium in ihre Programme auf. Die Leuphana empfiehlt daher eine frühzeitige Bewerbung."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die konkreten Voraussetzungen unterscheiden sich zwischen den Programmen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studieninteressierte/studienfinanzierung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "05-07",
+      "frage": "Gibt es Stipendien für Studierende aus nicht-akademischen Familien?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Bei einigen Förderprogrammen wird die soziale Herkunft berücksichtigt. Eine konkrete Liste von Programmen für Erstakademiker*innen muss noch recherchiert werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Weiterführende Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienstart/vor-semesterbeginn/finanzen-semesterbeitrag-wohnen.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "konkrete Programme offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "05-08",
+      "frage": "Gibt es Stipendien für internationale Studierende?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Für internationale Studierende kommen abhängig von Herkunft, Aufenthaltsstatus und Studienphase verschiedene Förderprogramme infrage."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die konkreten Angebote der Leuphana und ihre Voraussetzungen müssen noch geprüft werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Weiterführende Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studieninteressierte/studienfinanzierung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "konkrete Programme offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "05-09",
+      "frage": "Gibt es Stipendien für ein Auslandssemester?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Auslandsaufenthalte können beispielsweise durch Erasmus+, PROMOS oder andere Förderprogramme unterstützt werden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die aktuelle Verfügbarkeit und das Bewerbungsverfahren an der Leuphana müssen noch geprüft werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Weiterführende Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "International Office als Anlaufstelle bestätigt, Förderprogramme offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "05-10",
+      "frage": "Darf ich BAföG und ein Stipendium gleichzeitig bekommen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das hängt von der jeweiligen Förderung ab. Das Deutschlandstipendium kann grundsätzlich mit BAföG kombiniert werden. Bei anderen Programmen können Anrechnungen oder Ausschlüsse gelten."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle zur weiteren Prüfung (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/stipg/__5.html"
+        }
+      ],
+      "pruefdatum": "",
+      "status": "ungeprueft",
+      "offene_punkte": "Prüfstatus: offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "05-11",
+      "frage": "Wie schreibe ich ein gutes Motivationsschreiben?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Erkläre nachvollziehbar, warum du dich für das konkrete Förderprogramm bewirbst."
+        },
+        {
+          "typ": "absatz",
+          "text": "Redaktionelle Empfehlung: Stelle deine Motivation, bisherigen Erfahrungen, Ziele und die Verbindung zu den Auswahlkriterien der Stiftung anhand konkreter Beispiele dar."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studieninteressierte/studienfinanzierung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "05-12",
+      "frage": "Welche Unterlagen brauche ich für eine Bewerbung?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Häufig werden ein Motivationsschreiben, ein Lebenslauf und Zeugnisse verlangt. Manche Förderorganisationen verlangen zusätzlich Gutachten von Lehrkräften oder Hochschuldozierenden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die verbindliche Unterlagenliste ergibt sich aus der jeweiligen Ausschreibung."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienstart/vor-semesterbeginn/finanzen-semesterbeitrag-wohnen.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "05-13",
+      "frage": "Wann sind die Bewerbungsfristen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Fristen werden von den einzelnen Förderorganisationen festgelegt. Eine einheitliche Bewerbungsfrist gibt es nicht."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studieninteressierte/studienfinanzierung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die aktuellen Fristen einzelner Förderprogramme wurden noch nicht erhoben.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "05-14",
+      "frage": "Wo finde ich eine Übersicht über passende Stipendien?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Leuphana stellt Informationen zur Studienfinanzierung und zu Stipendien bereit."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Direkter Link (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studieninteressierte/studienfinanzierung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "05-15",
+      "frage": "Wer berät mich bei der Stipendienbewerbung?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Sozial- und Studienfinanzierungsberatung ist eine Anlaufstelle für Fragen zur Finanzierung deines Studiums."
+        },
+        {
+          "typ": "absatz",
+          "text": "Adresse: Munstermannskamp 3 21335 Lüneburg"
+        },
+        {
+          "typ": "absatz",
+          "text": "Telefon: 04131 9927-401"
+        },
+        {
+          "typ": "absatz",
+          "text": "E-Mail: k.hanelt@stw-on.de"
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Ob dort auch individuelle Motivationsschreiben für Stipendienbewerbungen geprüft werden, ist nicht bestätigt.",
+      "geprueft_von": ""
+    }
+  ]
+}

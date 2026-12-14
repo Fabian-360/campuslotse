@@ -1,0 +1,367 @@
+{
+  "kurzname": "campusleben",
+  "name": "Campusleben",
+  "fragen": [
+    {
+      "id": "09-01",
+      "frage": "Wo kann ich auf dem Campus essen, und wann hat die Mensa geöffnet?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Mensa des Studierendenwerks befindet sich auf dem Zentralen Campus, Scharnhorststraße 1, 21335 Lüneburg."
+        },
+        {
+          "typ": "absatz",
+          "text": "Mittagsmensa:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Montag bis Donnerstag: 11:20–14:15 Uhr.",
+            "Freitag: 11:20–14:00 Uhr."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Abendmensa:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Montag bis Donnerstag: 15:30–19:00 Uhr.",
+            "Freitag geschlossen."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Während der Ferien können abweichende Öffnungszeiten gelten."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle und Speiseplan (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/essen/mensa"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "09-02",
+      "frage": "Wie bezahle ich in der Mensa?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die konkreten Zahlungsmöglichkeiten, die Nutzung der Leuphana Card und das Aufladeverfahren wurden noch nicht überprüft."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/essen/mensa"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "Zahlungsmöglichkeiten offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "09-03",
+      "frage": "Gibt es täglich vegane und vegetarische Gerichte?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ob an jedem Öffnungstag vegane und vegetarische Hauptgerichte angeboten werden, wurde noch nicht bestätigt."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die jeweils angebotenen Gerichte findest du im aktuellen Speiseplan."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/essen/mensa"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "09-04",
+      "frage": "Welche Cafés gibt es auf dem Campus, z. B. das PlanB?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Leuphana nennt unter anderem die Eateria im Zentralgebäude und das Valinta Café in der Ladenzeile."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Der aktuelle Standort und die Öffnungszeiten des PlanB sowie weiterer Cafés wurden noch nicht überprüft.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "09-05",
+      "frage": "Wo bekomme ich meine Leuphana Card, und wofür brauche ich sie?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das aktuelle Ausgabe- beziehungsweise Bestellverfahren und der vollständige Funktionsumfang der Leuphana Card müssen noch recherchiert werden."
+        }
+      ],
+      "quellen": [],
+      "pruefdatum": "",
+      "status": "ungeprueft",
+      "offene_punkte": "Quelle: Konkrete Informationsseite zur Leuphana Card noch zu ermitteln. Prüfstatus: offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "09-06",
+      "frage": "Wie nutze ich die Bibliothek, und wie leihe ich Bücher aus?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Universitätsbibliothek bietet verschiedene Ausleihmöglichkeiten, darunter die Kurzausleihe besonders stark nachgefragter Literatur und die Fernleihe."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/services/miz/lernen-arbeiten/faq-bibliotheksnutzung.html"
+        },
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/services/miz/lernen-arbeiten/ausleihe/kurzausleihe.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Das vollständige Anmeldeverfahren, die regulären Leihfristen und die Nutzung der Selbstverbuchungsgeräte müssen noch ergänzt werden.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "09-07",
+      "frage": "Wann hat die Bibliothek geöffnet?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Bibliothek veröffentlicht ihre Öffnungszeiten auf einer eigenen Informationsseite."
+        },
+        {
+          "typ": "absatz",
+          "text": "Ab 20 Uhr, samstags ab 14 Uhr und sonntags steht die Bibliothek nur als Lernort mit eingeschränktem Service zur Verfügung. An gesetzlichen Feiertagen bleibt sie geschlossen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services/miz/ueber-das-miz/oeffnungszeiten-des-miz.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die vollständigen aktuellen täglichen Öffnungszeiten wurden noch nicht ausgewertet.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "09-08",
+      "frage": "Wie buche ich einen Gruppenarbeitsraum?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das konkrete Buchungsverfahren, die verfügbaren Gruppenarbeitsräume und die Buchungsbedingungen müssen noch recherchiert werden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Anlaufstelle: Universitätsbibliothek, Informationsdienste"
+        },
+        {
+          "typ": "absatz",
+          "text": "Telefon: 04131 677-1100"
+        },
+        {
+          "typ": "absatz",
+          "text": "E-Mail: ubinfo@leuphana.de"
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services/miz/ueber-das-miz/oeffnungszeiten-des-miz.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "Kontakt bestätigt, Buchungsverfahren offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "09-09",
+      "frage": "Wo kann ich auf dem Campus lernen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Universitätsbibliothek steht Studierenden als Lernort zur Verfügung. Sie ist auch während bestimmter Zeiten mit eingeschränktem bibliothekarischem Service zum Lernen geöffnet."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services/miz/ueber-das-miz/oeffnungszeiten-des-miz.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Eine vollständige Übersicht weiterer Lernorte auf dem Campus wurde noch nicht erstellt.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "09-10",
+      "frage": "Wie kann ich drucken, scannen und kopieren?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Standorte der Geräte, das Druckverfahren, die Kosten und die Zahlungsmöglichkeiten wurden noch nicht überprüft."
+        },
+        {
+          "typ": "absatz",
+          "text": "Anlaufstelle: IT Counter im Bibliotheksfoyer"
+        },
+        {
+          "typ": "absatz",
+          "text": "Telefon: 04131 677-1222"
+        },
+        {
+          "typ": "absatz",
+          "text": "E-Mail: it-tutor@leuphana.de"
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services/miz/ueber-das-miz/oeffnungszeiten-des-miz.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "Kontakt bestätigt, Verfahren offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "09-11",
+      "frage": "Welche Sportangebote gibt es, und wie melde ich mich an?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Leuphana verfügt über einen Hochschulsport."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Zugang über die universitäre Serviceübersicht (leuphana.de)",
+          "url": "https://www.leuphana.de/services.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Das aktuelle Sportprogramm, die Preise, die Anmeldefristen und das Buchungsverfahren wurden noch nicht ausgewertet.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "09-12",
+      "frage": "Wie kann ich mich in Initiativen und Hochschulgruppen engagieren?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "An der Leuphana bestehen studentische Initiativen, Fachschaften und weitere Beteiligungsmöglichkeiten."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die aktuelle Liste der Initiativen und ihre Kontaktmöglichkeiten müssen noch ergänzt werden.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "09-13",
+      "frage": "Was macht der AStA, und wo finde ich meine Fachschaft?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Der AStA bietet unter anderem Beratungsangebote zu Studienfinanzierung, rechtlichen Fragen und besonderen Studiensituationen an."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die vollständige Aufgabenbeschreibung des AStA, sein Standort und die direkten Kontakte der einzelnen Fachschaften müssen noch ergänzt werden.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "09-14",
+      "frage": "Was kann ich mit dem Semesterticket nutzen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das Deutschlandsemesterticket ermöglicht grundsätzlich die Nutzung des öffentlichen Nah- und Regionalverkehrs in Deutschland."
+        },
+        {
+          "typ": "absatz",
+          "text": "Fernverkehrszüge sind normalerweise nicht enthalten. Ausnahmen, Sonderverbindungen und die konkreten Aktivierungsbedingungen müssen noch überprüft werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle zur weiteren Prüfung (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/kosten.html"
+        }
+      ],
+      "pruefdatum": "",
+      "status": "ungeprueft",
+      "offene_punkte": "Prüfstatus: aktuelle Ticketbedingungen offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "09-15",
+      "frage": "Welche Kultur- und Freizeitangebote gibt es für Studierende?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Leuphana verweist auf musikalische Angebote wie Chor, Bigband und Festivals sowie auf Hochschulsport und studentische Initiativen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Aktuelle Veranstaltungen und die teilnehmenden Einrichtungen des Kulturtickets wurden noch nicht ermittelt.",
+      "geprueft_von": ""
+    }
+  ]
+}

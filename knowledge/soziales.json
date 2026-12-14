@@ -1,0 +1,406 @@
+{
+  "kurzname": "soziales",
+  "name": "Persönliche und soziale Herausforderungen",
+  "fragen": [
+    {
+      "id": "10-01",
+      "frage": "Gibt es eine psychologische Beratung für Studierende?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ja. Das Studierendenwerk OstNiedersachsen betreibt eine Psychotherapeutische Beratungsstelle (PBS)."
+        },
+        {
+          "typ": "absatz",
+          "text": "Adresse: Munstermannskamp 3 21335 Lüneburg"
+        },
+        {
+          "typ": "absatz",
+          "text": "Telefon: 04131 9927-601"
+        },
+        {
+          "typ": "absatz",
+          "text": "E-Mail: pbs.lg@stw-on.de"
+        },
+        {
+          "typ": "absatz",
+          "text": "Beratungsgespräche sind persönlich, telefonisch oder per Video möglich."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung/pbs/beratungsm%C3%B6glichkeiten"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "10-02",
+      "frage": "Wo bekomme ich sofort Hilfe in einer akuten Krise?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Wenn du sofort mit jemandem sprechen möchtest: Die TelefonSeelsorge ist kostenlos und rund um die Uhr erreichbar unter 0800 111 0 111 oder 0800 111 0 222."
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei unmittelbarer Lebensgefahr oder akuter Selbst- oder Fremdgefährdung wähle den Notruf 112."
+        },
+        {
+          "typ": "absatz",
+          "text": "Für dringende psychische Belastungen bietet die PBS dienstags zwischen 12 und 14 Uhr kurzfristige Beratungstermine nach vorheriger Anmeldung an."
+        },
+        {
+          "typ": "absatz",
+          "text": "Telefon: 04131 9927-601"
+        },
+        {
+          "typ": "absatz",
+          "text": "E-Mail: pbs.lg@stw-on.de"
+        },
+        {
+          "typ": "absatz",
+          "text": "Dieses Beratungsangebot ist kein rund um die Uhr verfügbarer Notfalldienst."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (telefonseelsorge.de)",
+          "url": "https://www.telefonseelsorge.de/"
+        },
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung/pbs"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "universitäres Krisenangebot bestätigt.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "10-03",
+      "frage": "Wo bekomme ich Hilfe bei Prüfungsangst?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Studienberatung bietet Workshops zum Umgang mit Prüfungsangst und zur Prüfungsvorbereitung an."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Direkter Link (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studierende.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "10-04",
+      "frage": "Was kann ich gegen Stress im Studium tun?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Studienberatung bietet Unterstützung bei Arbeitsorganisation und Stressbewältigung."
+        },
+        {
+          "typ": "absatz",
+          "text": "Redaktionelle Empfehlung: Prüfe deine Arbeitsbelastung, plane realistische Lernzeiten und regelmäßige Erholung ein. Bei starken oder anhaltenden Beschwerden solltest du professionelle Hilfe in Anspruch nehmen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studierende.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "10-05",
+      "frage": "Was mache ich, wenn ich mit dem Studium überfordert bin?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Studienberatung unterstützt dich bei schwierigen Studienphasen, Lernproblemen und der Anpassung deiner Studienplanung."
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei persönlichen oder psychischen Belastungen kannst du ergänzend die psychosozialen Beratungsangebote des Studierendenwerks nutzen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/services/studienberatung.html"
+        },
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "10-06",
+      "frage": "An wen kann ich mich wenden, wenn ich mich einsam fühle?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Psychotherapeutische Beratungsstelle unterstützt auch bei Einsamkeit und Schwierigkeiten beim Aufbau sozialer Kontakte."
+        },
+        {
+          "typ": "absatz",
+          "text": "Kontakt: pbs.lg@stw-on.de"
+        },
+        {
+          "typ": "absatz",
+          "text": "Telefon: 04131 9927-601"
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung/pbs"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "10-07",
+      "frage": "Wie finde ich im ersten Semester Anschluss und neue Leute?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Redaktionelle Empfehlung: Nutze studentische Initiativen, Fachschaften, Hochschulsport und gemeinsame Veranstaltungen, um andere Studierende kennenzulernen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die aktuell verfügbaren Kennenlernveranstaltungen und Buddyprogramme wurden noch nicht recherchiert. grundsätzliche Beteiligungsangebote bestätigt.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "10-08",
+      "frage": "Was hilft bei Heimweh?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Redaktionelle Empfehlung: Halte Kontakt zu vertrauten Menschen, entwickle Routinen an deinem neuen Wohnort und nutze Gelegenheiten für neue soziale Kontakte."
+        },
+        {
+          "typ": "absatz",
+          "text": "Wenn dich die Situation stark belastet, kannst du die Psychotherapeutische Beratungsstelle kontaktieren."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle für das Beratungsangebot (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung/pbs"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "Beratungsangebot bestätigt; Handlungsempfehlungen redaktionell.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "10-09",
+      "frage": "Wo finde ich Hilfe bei Schlafproblemen oder Erschöpfung?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Psychotherapeutische Beratungsstelle unterstützt unter anderem bei Schlafproblemen und psychischen Belastungen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei anhaltenden oder ausgeprägten Beschwerden solltest du zusätzlich eine ärztliche Abklärung in Anspruch nehmen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung/pbs"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "10-10",
+      "frage": "Wo finde ich Hilfe bei Suchtproblemen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Psychotherapeutische Beratungsstelle ist auch bei Sorgen über den eigenen Konsum von Alkohol, Drogen oder Medien eine Anlaufstelle."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung/pbs"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die konkreten spezialisierten Suchtberatungsstellen in Lüneburg wurden noch nicht recherchiert.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "10-11",
+      "frage": "An wen wende ich mich bei Diskriminierung oder Belästigung?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die unabhängige Antidiskriminierungsberatung von diversu e.V. steht Mitgliedern der Leuphana zur Verfügung."
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei psychischen Belastungen infolge solcher Erfahrungen kannst du ergänzend die PBS nutzen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        },
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung/pbs"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "10-12",
+      "frage": "Was tue ich bei Konflikten in der Gruppenarbeit oder in der WG?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Bei universitären Konflikten kannst du dich an die Ombudsperson wenden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei persönlichen Belastungen durch Konflikte unterstützt auch die Psychotherapeutische Beratungsstelle."
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei rechtlichen Streitigkeiten kommt die Rechtsberatung des Studierendenwerks und des AStA infrage."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        },
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "10-13",
+      "frage": "Welche Unterstützung gibt es für Studierende mit Kind?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Studienberatung unterstützt bei der Studienorganisation unter familiären Belastungen. Das Studierendenwerk betreibt in Lüneburg außerdem zwei Kindergärten."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studierende.html"
+        },
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/standorte"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die konkreten Betreuungsangebote, Anmeldeverfahren und familienbezogenen Nachteilsausgleiche müssen noch ausgewertet werden.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "10-14",
+      "frage": "Welche Unterstützung gibt es für Studierende mit Pflegeaufgaben?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Studienberatung unterstützt Studierende bei der individuellen Organisation ihres Studiums unter besonderen familiären Belastungen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studierende.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Spezifische Unterstützungsangebote für pflegende Angehörige, Beurlaubungsmöglichkeiten und Nachteilsausgleiche müssen noch überprüft werden.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "10-15",
+      "frage": "Wo finde ich Unterstützung beim Ankommen als internationaler Studierender?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das International Center unterstützt internationale Studierende an der Leuphana."
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei persönlichen oder finanziellen Schwierigkeiten stehen ergänzend die Beratungsangebote des Studierendenwerks zur Verfügung."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        },
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Konkrete Orientierungsprogramme, Buddyangebote und Ansprechpartner*innen müssen noch ergänzt werden.",
+      "geprueft_von": ""
+    }
+  ]
+}

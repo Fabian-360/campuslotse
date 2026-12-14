@@ -1,0 +1,393 @@
+{
+  "kurzname": "wohnen",
+  "name": "Wohnen",
+  "fragen": [
+    {
+      "id": "06-01",
+      "frage": "Wie bekomme ich einen Platz im Studierendenwohnheim?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das Studierendenwerk OstNiedersachsen betreibt mehrere Wohnanlagen in Lüneburg. Über die Wohnheimübersicht gelangst du zum Bewerbungsformular."
+        },
+        {
+          "typ": "absatz",
+          "text": "Kontakt: Servicepoint Information Wohnen Munstermannskamp 3, Raum 11 21335 Lüneburg"
+        },
+        {
+          "typ": "absatz",
+          "text": "Telefon: 04131 9927-501"
+        },
+        {
+          "typ": "absatz",
+          "text": "E-Mail: information-wohnen-nord@stw-on.de"
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Wohnheimübersicht und Bewerbung (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/wohnen/wohnheime"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "06-02",
+      "frage": "Wie lange sind die Wartezeiten für Wohnheime?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Eine verbindliche aktuelle Wartezeit konnte nicht ermittelt werden. Die Wartezeit kann von der gewünschten Wohnanlage, Zimmerart und Nachfrage abhängen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Erkundige dich direkt beim Servicepoint Information Wohnen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/wohnen"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "Kontakt bestätigt, Wartezeiten offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "06-03",
+      "frage": "Was kostet ein Wohnheimzimmer ungefähr?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Beispiele für veröffentlichte monatliche Mietpreise einschließlich Betriebskosten:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Salzbrücker Straße, möbliertes WG-Zimmer: 302,50–409,50 Euro.",
+            "Lessingstraße, unmöbliertes WG-Zimmer: 371,50–539,50 Euro.",
+            "Wichernstraße, Zimmer im Doppelapartment: 455,50–458,50 Euro."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Preise unterscheiden sich je nach Wohnanlage, Ausstattung und Zimmergröße."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/wohnen/wohnheime/salzbr%C3%BCcker-stra%C3%9Fe"
+        },
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/wohnen/wohnheime/lessingstra%C3%9Fe"
+        },
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/wohnen/wohnheime/wichernstra%C3%9Fe"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "06-04",
+      "frage": "Wo finde ich eine WG oder Wohnung in Lüneburg?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das Studierendenwerk stellt neben seinen Wohnheimen auch einen Zugang zu privaten Wohnungsangeboten bereit."
+        },
+        {
+          "typ": "absatz",
+          "text": "Weitere Möglichkeiten sind private WG-Portale und lokale Wohnungsanzeigen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Direkter Link (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/wohnen"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "Angebot des Studierendenwerks bestätigt.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "06-05",
+      "frage": "Was mache ich, wenn ich zum Semesterstart noch keine Wohnung habe?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Kontaktiere den Servicepoint Information Wohnen des Studierendenwerks:"
+        },
+        {
+          "typ": "absatz",
+          "text": "Telefon: 04131 9927-501"
+        },
+        {
+          "typ": "absatz",
+          "text": "E-Mail: information-wohnen-nord@stw-on.de"
+        },
+        {
+          "typ": "absatz",
+          "text": "Redaktionelle Empfehlung: Suche parallel nach befristeten Zimmern und privaten Wohnungsangeboten."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/wohnen"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Ob besondere Notunterkünfte zum Semesterstart angeboten werden, ist noch offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "06-06",
+      "frage": "Gibt es Zwischenlösungen für die ersten Wochen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Als vorübergehende Lösung kommen Zwischenmieten, befristete WG-Zimmer oder andere kurzfristige Unterkünfte infrage."
+        },
+        {
+          "typ": "absatz",
+          "text": "Ob das Studierendenwerk spezielle Übergangsunterkünfte bereitstellt, wurde noch nicht bestätigt."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Anlaufstelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/wohnen"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "konkrete Übergangsangebote offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "06-07",
+      "frage": "Gibt es Unterstützung bei den Wohnkosten, z. B. Wohngeld?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Studierende können unter bestimmten Voraussetzungen Wohngeld erhalten. Besteht dem Grunde nach ein BAföG-Anspruch, ist Wohngeld häufig ausgeschlossen. Ausnahmen sind möglich."
+        },
+        {
+          "typ": "absatz",
+          "text": "Lass deine persönliche Situation bei der Sozialberatung prüfen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/wogg/__20.html"
+        },
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "Beratungsstelle bestätigt, Rechtslage noch offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "06-08",
+      "frage": "Worauf muss ich beim Mietvertrag achten?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Prüfe insbesondere die Gesamtmiete, Nebenkosten, Kaution, Vertragsdauer, Kündigungsfristen und mögliche zusätzliche Verpflichtungen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei rechtlichen Unklarheiten kannst du die Rechtsberatung des Studierendenwerks und des AStA nutzen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__535.html"
+        },
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "Rechtsberatungsangebot bestätigt.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "06-09",
+      "frage": "Was ist eine Mietkaution, und wie hoch darf sie sein?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Eine Mietkaution dient der Absicherung bestimmter Ansprüche des Vermieters. Bei Wohnraummietverträgen darf sie grundsätzlich höchstens drei Nettokaltmieten betragen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle zur weiteren Prüfung (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__551.html"
+        }
+      ],
+      "pruefdatum": "",
+      "status": "ungeprueft",
+      "offene_punkte": "Prüfstatus: offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "06-10",
+      "frage": "Wie melde ich meinen Wohnsitz in Lüneburg an?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Nach einem Einzug musst du deinen Wohnsitz grundsätzlich innerhalb von zwei Wochen bei der zuständigen Meldebehörde anmelden. Dafür benötigst du unter anderem ein Ausweisdokument und eine Wohnungsgeberbestätigung."
+        },
+        {
+          "typ": "absatz",
+          "text": "Das konkrete Terminbuchungsverfahren der Hansestadt Lüneburg muss noch recherchiert werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle zur weiteren Prüfung (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/bmg/__17.html"
+        }
+      ],
+      "pruefdatum": "",
+      "status": "ungeprueft",
+      "offene_punkte": "Prüfstatus: offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "06-11",
+      "frage": "Muss ich in Lüneburg Zweitwohnsitzsteuer zahlen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ob und in welcher Höhe eine Zweitwohnungssteuer anfällt, richtet sich nach der kommunalen Satzung und deiner persönlichen Wohnsituation."
+        },
+        {
+          "typ": "absatz",
+          "text": "Eine konkrete aktuelle Unterseite der Hansestadt Lüneburg wurde noch nicht ermittelt."
+        }
+      ],
+      "quellen": [],
+      "pruefdatum": "",
+      "status": "ungeprueft",
+      "offene_punkte": "Quelle: offen. Prüfstatus: offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "06-12",
+      "frage": "Wie komme ich gut zur Uni, wenn ich pendle?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Vom Bahnhof Lüneburg fahren unter anderem die Linien 5051/X51, 5001, 5009 und 5600 in Richtung Zentraler Campus."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Universität empfiehlt auch die Anreise mit dem Fahrrad. Am Bahnhof und an der Universität stehen Fahrradangebote zur Verfügung."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/universitaet/lageplaene/anfahrt.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "06-13",
+      "frage": "Gibt es Wohnangebote für Studierende mit Kind oder Beeinträchtigung?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Wohnanlage Salzbrücker Straße verfügt über zwei rollstuhlgerechte Einzelapartments. Eine Kindertagesstätte des Studierendenwerks befindet sich in unmittelbarer Nähe."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/wohnen/wohnheime/salzbr%C3%BCcker-stra%C3%9Fe"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Weitere familiengerechte Wohnungen, Vergabeprioritäten und besondere Angebote für Studierende mit Beeinträchtigungen wurden noch nicht vollständig ermittelt.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "06-14",
+      "frage": "Wo bekomme ich Hilfe bei Problemen mit dem Vermieter?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das Studierendenwerk OstNiedersachsen bietet in Lüneburg gemeinsam mit dem AStA eine Rechtsberatung an."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Informationen zum Beratungsangebot (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "06-15",
+      "frage": "Wie finde ich eine Zwischenmiete für ein Auslandssemester?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Wenn du dein eigenes Zimmer während eines Auslandssemesters untervermieten möchtest, kläre zunächst die vertraglichen Voraussetzungen und eine gegebenenfalls erforderliche Zustimmung des Vermieters."
+        },
+        {
+          "typ": "absatz",
+          "text": "Für Wohnheimzimmer solltest du dich direkt an die Wohnheimverwaltung wenden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__553.html"
+        },
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/wohnen"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "Wohnheimverwaltung bestätigt, Untervermietungsbedingungen offen.",
+      "geprueft_von": ""
+    }
+  ]
+}

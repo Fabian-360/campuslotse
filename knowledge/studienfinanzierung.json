@@ -1,0 +1,638 @@
+{
+  "kurzname": "studienfinanzierung",
+  "name": "Studienfinanzierung",
+  "fragen": [
+    {
+      "id": "03-01",
+      "frage": "Welche Möglichkeiten gibt es, mein Studium zu finanzieren?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Für die Finanzierung deines Studiums kommen unterschiedliche Möglichkeiten infrage:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "BAföG.",
+            "Stipendien.",
+            "Unterstützung durch die Familie.",
+            "Eigene Ersparnisse.",
+            "Nebenjobs und Werkstudententätigkeiten.",
+            "Studienkredite.",
+            "Darlehen des Studierendenwerks."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Welche Finanzierungsmöglichkeiten für dich geeignet sind, hängt von deiner persönlichen und finanziellen Situation ab."
+        },
+        {
+          "typ": "absatz",
+          "text": "Informiere dich zunächst über Förderungen, die nicht oder nur teilweise zurückgezahlt werden müssen. Die Sozial- und Studienfinanzierungsberatung des Studierendenwerks unterstützt dich bei der Auswahl geeigneter Finanzierungsmöglichkeiten."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studieninteressierte/studienfinanzierung.html"
+        },
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung/sb/finanzierungsm%C3%B6glichkeiten"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "03-02",
+      "frage": "Wo finde ich Beratung zur Studienfinanzierung?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das Studierendenwerk OstNiedersachsen bietet in Lüneburg eine Sozial- und Studienfinanzierungsberatung an."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Beratung unterstützt dich unter anderem bei Fragen zu Fördermöglichkeiten, Beschäftigung, Versicherungen, Sozialleistungen und besonderen finanziellen Belastungen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Ansprechpartnerin: Kerstin Hanelt"
+        },
+        {
+          "typ": "absatz",
+          "text": "Adresse: Munstermannskamp 3 21335 Lüneburg"
+        },
+        {
+          "typ": "absatz",
+          "text": "Telefon: 04131 9927-401"
+        },
+        {
+          "typ": "absatz",
+          "text": "E-Mail: k.hanelt@stw-on.de"
+        },
+        {
+          "typ": "absatz",
+          "text": "Offene persönliche und telefonische Sprechzeiten:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Dienstag: 10:00–14:00 Uhr.",
+            "Donnerstag: 09:30–12:30 Uhr.",
+            "Weitere Termine nach Vereinbarung."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung/sb"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "03-03",
+      "frage": "Mit welchen monatlichen Kosten muss ich im Studium rechnen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Leuphana empfiehlt, für die monatlichen Lebenshaltungskosten ungefähr 1.000 Euro einzuplanen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Als Orientierung nennt die Universität folgende Ausgaben:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Miete: 350–500 Euro.",
+            "Lebensmittel: 200–300 Euro.",
+            "Kleidung, Freizeit und sonstige Ausgaben: 80–250 Euro."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Hinzu kommen abhängig von deiner Situation beispielsweise Krankenversicherung, Lernmaterialien und weitere persönliche Ausgaben."
+        },
+        {
+          "typ": "absatz",
+          "text": "Der Semesterbeitrag beträgt im Wintersemester 2026/27 insgesamt 484,24 Euro. Umgerechnet entspricht das rund 80,71 Euro pro Monat."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die tatsächlichen Lebenshaltungskosten hängen insbesondere von deiner Wohnsituation und deinem Lebensstil ab."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studieninteressierte/studienfinanzierung.html"
+        },
+        {
+          "titel": "Quellen (studierendenwerke.de)",
+          "url": "https://www.studierendenwerke.de/themen/studienfinanzierung/kosten-des-studiums"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "03-04",
+      "frage": "Darf ich neben dem Studium arbeiten, und wie viel?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ja. Studierende können neben ihrem Studium beispielsweise einen Minijob, eine Werkstudententätigkeit oder eine kurzfristige Beschäftigung ausüben."
+        },
+        {
+          "typ": "absatz",
+          "text": "Für den sozialversicherungsrechtlichen Werkstudentenstatus gilt grundsätzlich, dass während der Vorlesungszeit nicht mehr als 20 Stunden pro Woche gearbeitet wird."
+        },
+        {
+          "typ": "absatz",
+          "text": "Diese Grenze ist kein allgemeines Arbeitsverbot. Wer mehr arbeitet, kann jedoch seinen sozialversicherungsrechtlichen Werkstudentenstatus verlieren."
+        },
+        {
+          "typ": "absatz",
+          "text": "Informiere deine Krankenkasse vor Aufnahme einer Beschäftigung."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (studierendenwerke.de)",
+          "url": "https://www.studierendenwerke.de/themen/finanzierungsmoeglichkeiten/uebersicht-jobben/jobben"
+        },
+        {
+          "titel": "Quellen (studierendenwerke.de)",
+          "url": "https://www.studierendenwerke.de/themen/finanzierungsmoeglichkeiten/uebersicht-jobben/werkstudenten"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Besondere Ausnahmeregelungen zur Arbeitszeit sowie aufenthaltsrechtliche Beschäftigungsgrenzen für internationale Studierende wurden noch nicht vollständig ausgewertet.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "03-05",
+      "frage": "Was muss ich bei einem Minijob zu Steuern und Versicherung beachten?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die monatliche Verdienstgrenze für einen Minijob beträgt im Jahr 2026 grundsätzlich 603 Euro."
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei einem Minijob mit Verdienstgrenze gelten für Studierende folgende Regelungen:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Keine eigenen Beiträge zur Kranken-, Pflege- und Arbeitslosenversicherung aus dem Minijob.",
+            "Grundsätzlich besteht Rentenversicherungspflicht.",
+            "Bei einem gewerblichen Minijob beträgt der eigene Rentenversicherungsanteil normalerweise 3,6 Prozent.",
+            "Eine Befreiung von der Rentenversicherungspflicht kann beantragt werden."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Ein Minijob begründet keine eigenständige Krankenversicherung. Du musst deshalb weiterhin anderweitig krankenversichert sein."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Besteuerung erfolgt entweder pauschal mit zwei Prozent oder individuell nach deinen Lohnsteuermerkmalen. Welche Variante angewendet wird, entscheidet grundsätzlich der Arbeitgeber."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (minijob-zentrale.de)",
+          "url": "https://www.minijob-zentrale.de/DE/die-minijobs/studenten/detailseite"
+        },
+        {
+          "titel": "Quellen (minijob-zentrale.de)",
+          "url": "https://www.minijob-zentrale.de/DE/die-minijobs/minijob-mit-verdienstgrenze"
+        },
+        {
+          "titel": "Quellen (minijob-zentrale.de)",
+          "url": "https://www.minijob-zentrale.de/DE/meta/faq-bereich/steuer/27_was_ist_die_einheitliche_pauschsteuer/faq_27_was_ist_die_einheitliche_pauschsteuer.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "03-06",
+      "frage": "Bekomme ich im Studium noch Kindergeld?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Während eines Studiums kann grundsätzlich bis zum 25. Geburtstag Anspruch auf Kindergeld bestehen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei einem Erststudium kann der Anspruch während der Ausbildung beziehungsweise des Studiums bestehen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Wenn du bereits eine erste Berufsausbildung oder ein erstes Studium abgeschlossen hast, gelten zusätzliche Voraussetzungen. Bei einer weiteren Ausbildung oder einem weiteren Studium darfst du grundsätzlich nicht mehr als 20 Stunden pro Woche arbeiten. Eine geringfügige Beschäftigung ist ebenfalls möglich."
+        },
+        {
+          "typ": "absatz",
+          "text": "Zuständig für die Prüfung und Beantragung ist die Familienkasse der Bundesagentur für Arbeit."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (arbeitsagentur.de)",
+          "url": "https://www.arbeitsagentur.de/familie-und-kinder/infos-rund-um-kindergeld/kindergeld-ab-18-jahren"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "03-07",
+      "frage": "Wie bin ich im Studium krankenversichert?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Für Studierende besteht eine Kranken- und Pflegeversicherungspflicht."
+        },
+        {
+          "typ": "absatz",
+          "text": "Je nach persönlicher Situation kommen unterschiedliche Versicherungsformen infrage:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Beitragsfreie Familienversicherung.",
+            "Gesetzliche studentische Krankenversicherung.",
+            "Private Krankenversicherung.",
+            "Krankenversicherung als Arbeitnehmer*in."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Eine Familienversicherung über die Eltern ist unter bestimmten Voraussetzungen grundsätzlich bis zum 25. Geburtstag möglich. Dabei gelten auch Einkommensgrenzen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Wenn keine Familienversicherung mehr möglich ist, können Studierende häufig die studentische Krankenversicherung nutzen. Diese steht grundsätzlich bis zum 30. Geburtstag zur Verfügung, wobei Ausnahmen möglich sind."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Aufnahme einer Beschäftigung kann deinen Versicherungsstatus verändern. Kläre deshalb deine individuelle Situation mit deiner Krankenkasse."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (studierendenwerke.de)",
+          "url": "https://www.studierendenwerke.de/themen/studienfinanzierung/kosten-des-studiums/versicherungen/studienvoraussetzung-kranken-und-pflegeversicherung"
+        },
+        {
+          "titel": "Quellen (studierendenwerke.de)",
+          "url": "https://www.studierendenwerke.de/themen/studieren-mit-behinderung/finanzierung/krankenversicherung/nachteilsausgleiche-in-der-gesetzlichen-krankenversicherung"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "03-08",
+      "frage": "Was ist ein Studienkredit, und für wen lohnt er sich?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ein Studienkredit ist eine Finanzierungsmöglichkeit, bei der du während deines Studiums Geld erhältst, das du später entsprechend den Vertragsbedingungen zurückzahlen musst."
+        },
+        {
+          "typ": "absatz",
+          "text": "Ein Beispiel ist der KfW-Studienkredit."
+        },
+        {
+          "typ": "absatz",
+          "text": "Dieser richtet sich unter bestimmten Voraussetzungen an Studierende zwischen 18 und 44 Jahren und ist grundsätzlich unabhängig vom Einkommen der Eltern."
+        },
+        {
+          "typ": "absatz",
+          "text": "Vor dem Abschluss eines Studienkredits solltest du insbesondere folgende Punkte prüfen:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Zinshöhe.",
+            "Feste oder variable Verzinsung.",
+            "Rückzahlungsbedingungen.",
+            "Voraussichtliche Gesamtverschuldung.",
+            "Alternative Finanzierungsmöglichkeiten."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Das Studierendenwerk empfiehlt ausdrücklich, vor der Kreditaufnahme eine Finanzierungsberatung in Anspruch zu nehmen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Ob ein Studienkredit für dich sinnvoll ist, hängt von deiner individuellen Situation ab."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung/sb/finanzierungsm%C3%B6glichkeiten"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "03-09",
+      "frage": "Wo bekomme ich Hilfe, wenn ich kurzfristig in finanzielle Not gerate?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Wende dich an die Sozial- und Studienfinanzierungsberatung des Studierendenwerks in Lüneburg."
+        },
+        {
+          "typ": "absatz",
+          "text": "Dort kannst du deine finanzielle Situation besprechen und klären, welche Unterstützungsmöglichkeiten infrage kommen. Unter bestimmten Voraussetzungen kann auch ein Darlehen des Studierendenwerks beantragt werden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Kontakt:"
+        },
+        {
+          "typ": "absatz",
+          "text": "Kerstin Hanelt Munstermannskamp 3 21335 Lüneburg"
+        },
+        {
+          "typ": "absatz",
+          "text": "Telefon: 04131 9927-401"
+        },
+        {
+          "typ": "absatz",
+          "text": "E-Mail: k.hanelt@stw-on.de"
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung/sb"
+        },
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung/sb/finanzierungsm%C3%B6glichkeiten"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "03-10",
+      "frage": "Gibt es Notfallfonds oder Darlehen für Studierende?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das Studierendenwerk OstNiedersachsen verfügt über einen Darlehensfonds."
+        },
+        {
+          "typ": "absatz",
+          "text": "Ein Darlehen kann unter bestimmten Voraussetzungen beantragt werden, insbesondere wenn keine anderen geeigneten Finanzierungsmöglichkeiten zur Verfügung stehen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Beratung, Prüfung der Voraussetzungen und Antragstellung erfolgen über die Sozialberatung des Studierendenwerks."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung/sb/finanzierungsm%C3%B6glichkeiten"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die maximale Darlehenshöhe, die konkreten Rückzahlungsbedingungen sowie die Verfügbarkeit weiterer Notfallfonds der Leuphana oder des AStA wurden noch nicht überprüft.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "03-11",
+      "frage": "Kann ich vom Semesterbeitrag befreit werden oder ihn später zahlen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Während einer genehmigten Beurlaubung entfällt automatisch der Verwaltungs- und Studierendenschaftsbeitrag."
+        },
+        {
+          "typ": "absatz",
+          "text": "Es verbleibt grundsätzlich der Studierendenwerksbeitrag von derzeit 150 Euro. Eine Befreiung von diesem Beitrag kann direkt beim Studierendenwerk beantragt werden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei einer regulären Rückmeldung muss der Semesterbeitrag fristgerecht eingehen. Bei verspäteter Zahlung erhebt die Universität derzeit eine Mahngebühr von 15 Euro. Wird auch die anschließende Frist versäumt, droht die Exmatrikulation."
+        },
+        {
+          "typ": "absatz",
+          "text": "Kontaktiere bei Zahlungsschwierigkeiten frühzeitig den Studierendenservice und die Sozialberatung."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/kosten.html"
+        },
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung/sb"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Ob bei finanziellen Schwierigkeiten eine Stundung, Ratenzahlung oder weitere Befreiung vom regulären Semesterbeitrag möglich ist, konnte noch nicht bestätigt werden.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "03-12",
+      "frage": "Gibt es Ermäßigungen für Studierende in Lüneburg?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Im Semesterbeitrag der Leuphana sind bereits ein Deutschlandticket und ein Kulturticket für den jeweiligen Gültigkeitszeitraum enthalten."
+        },
+        {
+          "typ": "absatz",
+          "text": "Damit stehen Studierenden Angebote in den Bereichen Mobilität und Kultur zur Verfügung."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studieninteressierte/studienfinanzierung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Welche konkreten kulturellen Einrichtungen am Kulturticket teilnehmen und welche weiteren studentischen Ermäßigungen beispielsweise in Museen, Kinos, Schwimmbädern oder Geschäften bestehen, wurde noch nicht vollständig recherchiert.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "03-13",
+      "frage": "Wie werde ich vom Rundfunkbeitrag befreit?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Wenn du BAföG erhältst und nicht bei deinen Eltern wohnst, kannst du eine Befreiung vom Rundfunkbeitrag beantragen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Befreiung erfolgt nicht automatisch."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Befreiung kann auch für Ehepartnerinnen oder eingetragene Lebenspartnerinnen gelten, jedoch nicht automatisch für andere Mitbewohner*innen einer WG."
+        },
+        {
+          "typ": "absatz",
+          "text": "Wenn du kein BAföG erhältst, besteht allein aufgrund deines Studierendenstatus grundsätzlich kein Anspruch auf eine Befreiung. Unter besonderen Voraussetzungen kann eine Härtefallbefreiung möglich sein."
+        },
+        {
+          "typ": "absatz",
+          "text": "Informationen zur Beantragung und zu den Voraussetzungen findest du beim Beitragsservice."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Direkter Link (rundfunkbeitrag.de)",
+          "url": "https://www.rundfunkbeitrag.de/buergerinnen-und-buerger/informationen/informationen-fuer-studierende"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "03-14",
+      "frage": "Was ist eine Langzeitstudiengebühr, und wann fällt sie an?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Studierende in Niedersachsen verfügen über ein persönliches Studienguthaben. Dieses umfasst grundsätzlich die Regelstudienzeit des grundständigen Studiengangs zuzüglich sechs weiterer Semester."
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei einem Bachelorstudium mit sechs Semestern Regelstudienzeit ergibt sich beispielsweise ein Studienguthaben von zwölf Semestern, sofern keine früheren Studienzeiten anzurechnen sind."
+        },
+        {
+          "typ": "absatz",
+          "text": "Nach Verbrauch des Studienguthabens erhebt die Leuphana zusätzlich zum Semesterbeitrag eine Langzeitstudiengebühr von 500 Euro pro Semester."
+        },
+        {
+          "typ": "absatz",
+          "text": "Frühere Studienzeiten an deutschen Hochschulen können das verfügbare Studienguthaben verringern."
+        },
+        {
+          "typ": "absatz",
+          "text": "Unter bestimmten Voraussetzungen gelten Ausnahmen, beispielsweise bei:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Beurlaubung.",
+            "Betreuung eines Kindes unter 14 Jahren.",
+            "Pflege naher Angehöriger.",
+            "Vorgeschriebenen Auslands- oder Praxissemestern."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei besonderen Härtefällen kann ein vollständiger oder teilweiser Erlass beantragt werden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Antragsformulare und detaillierten Regelungen findest du im Abschnitt „Langzeitstudiengebühren“."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/kosten.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "03-15",
+      "frage": "Wie plane ich mein Budget im Studium?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Leuphana nennt monatliche Lebenshaltungskosten von ungefähr 1.000 Euro als Orientierung."
+        },
+        {
+          "typ": "absatz",
+          "text": "Auf Grundlage der veröffentlichten Kostenübersichten kannst du dein persönliches Budget folgendermaßen planen:"
+        },
+        {
+          "typ": "nummeriert",
+          "punkte": [
+            "Erfasse deine regelmäßigen monatlichen Einnahmen.",
+            "Ermittle deine festen Ausgaben, beispielsweise Miete und Versicherungen.",
+            "Plane variable Ausgaben für Lebensmittel, Kleidung und Freizeit.",
+            "Berücksichtige unregelmäßige Ausgaben wie den Semesterbeitrag.",
+            "Vergleiche deine Einnahmen mit deinen gesamten Ausgaben.",
+            "Plane nach Möglichkeit eine finanzielle Rücklage ein."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei einer Finanzierungslücke kannst du dich an die Sozial- und Studienfinanzierungsberatung des Studierendenwerks wenden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Hinweis: Die genannten Planungsschritte sind eine redaktionelle Handlungsempfehlung auf Grundlage der veröffentlichten Kosteninformationen und keine offizielle Budgetanleitung der Leuphana."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studieninteressierte/studienfinanzierung.html"
+        },
+        {
+          "titel": "Quellen (studierendenwerke.de)",
+          "url": "https://www.studierendenwerke.de/themen/studienfinanzierung/kosten-des-studiums"
+        },
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung/sb"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    }
+  ]
+}

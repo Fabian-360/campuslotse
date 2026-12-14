@@ -1,0 +1,601 @@
+{
+  "kurzname": "studienorganisation",
+  "name": "Studienorganisation",
+  "fragen": [
+    {
+      "id": "01-01",
+      "frage": "Wie ist mein Bachelorstudium mit Major, Minor und Komplementärstudium aufgebaut?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Der reguläre Leuphana Bachelor umfasst sechs Semester mit insgesamt 180 Credit Points (CP). Das Studium gliedert sich in vier Bereiche:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Leuphana Semester: 30 CP",
+            "Major (Hauptfach): 90 CP",
+            "Minor (Nebenfach): 30 CP",
+            "Komplementärstudium: 30 CP"
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Während das erste Semester dem gemeinsamen wissenschaftlichen Einstieg dient, stehen ab dem zweiten Semester die fachliche Vertiefung und das fachübergreifende Studium im Mittelpunkt."
+        },
+        {
+          "typ": "absatz",
+          "text": "Für Studiengänge der Lehrkräftebildung gelten teilweise abweichende Studienstrukturen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/fileadmin/user_upload/college/Startwoche/Startwoche_2023/20231006_Praesentation_Kurswahltutorium_23_24.pdf"
+        },
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/ks.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "01-02",
+      "frage": "Was passiert im Leuphana Semester, und welche Module sind Pflicht?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das Leuphana Semester ist das gemeinsame erste Semester am College. Es vermittelt wissenschaftliche Grundlagen und verbindet fachliche Inhalte mit gesellschaftlichen Fragestellungen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Zu den fachübergreifenden Modulen gehören:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Methoden: Wissenschaftstheorie und Forschungsmethoden.",
+            "AI Literacy: Grundlagen der Datenkompetenz und künstlichen Intelligenz.",
+            "Transformation: Auseinandersetzung mit gesellschaftlichen Veränderungsprozessen."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Hinzu kommen fachspezifische Module deines Studiengangs. Das Semester beginnt mit der Startwoche und beinhaltet zum Abschluss die Konferenzwoche, in der studentische Forschungsergebnisse präsentiert werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienmodell/leuphana-semester.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "01-03",
+      "frage": "Was ist die Startwoche, und ist die Teilnahme verpflichtend?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Startwoche, auch Opening Week genannt, bildet den gemeinsamen Studienauftakt am College. Du lernst andere Studierende kennen, arbeitest in Projektgruppen und beschäftigst dich mit gesellschaftlichen Fragestellungen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Universität empfiehlt ausdrücklich, das gesamte Programm wahrzunehmen. Wenn du ausnahmsweise an einem Tag nicht teilnehmen kannst, sollst du deine Projektgruppe und deine Tutor*innen informieren."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienstart/startwoche.html"
+        },
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienstart/startwoche/faq.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Ob für sämtliche Veranstaltungen eine formale Anwesenheitspflicht besteht und welche prüfungsrechtlichen Folgen eine Nichtteilnahme hat, geht aus den ausgewerteten Quellen nicht eindeutig hervor.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "01-04",
+      "frage": "Was ist der Unterschied zwischen College, Graduate School und Professional School?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Leuphana organisiert ihre Studienangebote in drei Schools:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "College: Bachelorstudiengänge und grundlegende wissenschaftliche Ausbildung.",
+            "Graduate School: Masterstudiengänge und Promotionen mit stärkerer wissenschaftlicher Spezialisierung.",
+            "Professional School: Berufsbegleitende Bachelor- und Masterangebote sowie berufliche Weiterbildung."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Schools richten sich damit an unterschiedliche Zielgruppen und Ausbildungsphasen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/studium.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "01-05",
+      "frage": "Wie funktioniert das Komplementärstudium, und wie viele CP brauche ich dort?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das Komplementärstudium ergänzt dein Haupt- und Nebenfach durch fachübergreifende Lehrveranstaltungen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Für Studierende des regulären Leuphana Bachelor mit Studienbeginn ab dem Wintersemester 2025/26 gelten folgende Regeln:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Teilnahme ab dem zweiten Semester.",
+            "Insgesamt 30 CP.",
+            "Sechs Module mit jeweils 5 CP.",
+            "Jedes Modul muss erfolgreich abgeschlossen werden und kann nur einmal notenwirksam belegt werden.",
+            "Eine zusätzliche Wiederholung als Zusatzleistung ist bei verfügbaren Plätzen unter bestimmten Voraussetzungen möglich."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Für frühere Studienjahrgänge gelten Übergangsregelungen. Studiengänge mit Lehramtsoption können abweichende Vorgaben haben."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/ks.html"
+        },
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/fileadmin/user_upload/college/Studium/Komplementaerstudium/files/Praesentation_Infoveranstaltung_zum_Komplementaerstudium.pdf"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "01-06",
+      "frage": "Kann ich Major oder Minor nach dem ersten Semester noch wechseln?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ein Majorwechsel ist grundsätzlich möglich. Ob du einen Studienplatz im gewünschten Major erhältst, hängt unter anderem von verfügbaren Studienplätzen und den Voraussetzungen für die Einstufung ab."
+        },
+        {
+          "typ": "absatz",
+          "text": "Beim Wechsel vom ersten in das zweite Fachsemester musst du die ansonsten für die Anerkennung eines Fachsemesters erforderlichen 20 CP nicht nachweisen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Bewerbungsfristen für höhere Fachsemester sind:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Sommersemester: 15. Januar.",
+            "Wintersemester: 15. Juli."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Wende dich vor einem Wechsel an den Studierendenservice."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die konkreten Voraussetzungen, Fristen und das Antragsverfahren für einen Minorwechsel wurden noch nicht ausreichend überprüft.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "01-07",
+      "frage": "Wann muss ich mich für die Seminare im nächsten Semester anmelden?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Anmeldung zu Lehrveranstaltungen erfolgt während der vorgesehenen Anmeldezeiträume über myStudy."
+        },
+        {
+          "typ": "absatz",
+          "text": "Dort kannst du das Veranstaltungsangebot einsehen, deinen Stundenplan zusammenstellen und dich für Lehrveranstaltungen anmelden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Direkter Zugang (mystudy.leuphana.de)",
+          "url": "https://mystudy.leuphana.de/"
+        },
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/fileadmin/user_upload/services/miz/Info_fuer/Studienanfaenger_innen/DieDienstedesMIZ_Stud_DE.pdf"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die konkreten Anmeldefristen und Termine der Losverfahren für das kommende Semester wurden noch nicht überprüft.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "01-08",
+      "frage": "Wann und wie funktioniert die Rückmeldung?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Wenn du dein Studium fortsetzen möchtest, musst du dich für jedes weitere Semester zurückmelden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Rückmeldezeiträume liegen grundsätzlich:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Für das Sommersemester im Januar und Februar.",
+            "Für das Wintersemester im Juni und Juli."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Der Studierendenservice schickt dir eine Aufforderung zur Rückmeldung an deine universitäre E-Mail-Adresse. Überweise den Semesterbeitrag erst, nachdem du diese Aufforderung erhalten hast."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Zahlungsinformationen findest du in myCampus. Entscheidend für die Einhaltung der Frist ist der Eingang des vollständigen Beitrags bei der Universität."
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei verspäteter Zahlung kann eine kostenpflichtige Erinnerung erfolgen. Die derzeit ausgewiesene Gebühr beträgt 15 Euro. Wird auch die anschließende Frist versäumt, erfolgt die Exmatrikulation."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "01-09",
+      "frage": "Wie hoch ist der Semesterbeitrag, und was ist darin enthalten?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Der auf der Webseite der Leuphana aktuell ausgewiesene Semesterbeitrag beträgt 484,24 Euro."
+        },
+        {
+          "typ": "absatz",
+          "text": "Er setzt sich wie folgt zusammen:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Studierendenwerksbeitrag: 150,00 Euro.",
+            "Verwaltungskostenbeitrag: 75,00 Euro.",
+            "Semesterticket: 226,80 Euro.",
+            "Studentische Selbstverwaltung: 22,00 Euro.",
+            "StadtRad und weitere Angebote: 10,44 Euro."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Gesamt: 484,24 Euro."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Höhe kann sich zwischen den Semestern ändern. Maßgeblich ist der für dich ausgewiesene Betrag in myCampus beziehungsweise in der Rückmeldeaufforderung."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/kosten.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "01-10",
+      "frage": "Wie beantrage ich ein Urlaubssemester, und bekomme ich den Semesterbeitrag erstattet?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ein Urlaubssemester beantragst du schriftlich beim Studierendenservice. Das Antragsformular findest du im Abschnitt „Beurlaubung“ auf der unten verlinkten Webseite."
+        },
+        {
+          "typ": "absatz",
+          "text": "Der Antrag muss grundsätzlich bis zum Ende der Rückmeldefrist eingereicht werden. In Ausnahmefällen ist eine spätere Beantragung bis einen Monat nach Vorlesungsbeginn möglich."
+        },
+        {
+          "typ": "absatz",
+          "text": "Während der Beurlaubung:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Bleibst du immatrikuliert.",
+            "Wird das Semester nicht als Fachsemester gezählt.",
+            "Darfst du grundsätzlich keine Studien- und Prüfungsleistungen erbringen."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Eine Beurlaubung im ersten Fachsemester ist nicht zulässig. Üblicherweise werden maximal zwei aufeinanderfolgende Semester bewilligt. Bei insgesamt mehr als vier Urlaubssemestern ist ein wichtiger Grund nachzuweisen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Während der Beurlaubung fällt grundsätzlich nur der Studierendenwerksbeitrag an. Unter bestimmten Voraussetzungen kann auch hierfür eine Befreiung beantragt werden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Eine Erstattung bereits gezahlter Beiträge ist bei rechtzeitiger Antragstellung und Erfüllung der Rückgabebedingungen möglich."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle und Antragsformular (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "01-11",
+      "frage": "Wo lade ich meine Immatrikulationsbescheinigung herunter?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Deine Immatrikulationsbescheinigung kannst du über myCampus abrufen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Melde dich mit deiner Leuphana-E-Mail-Adresse und deinem Cloud-Passwort an. Dort stehen dir Studienbescheinigungen und weitere Studiendokumente zur Verfügung."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Direkter Zugang (mycampus.leuphana.de)",
+          "url": "https://mycampus.leuphana.de/"
+        },
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/fileadmin/user_upload/services/miz/Info_fuer/Studienanfaenger_innen/DieDienstedesMIZ_Stud_DE.pdf"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "01-12",
+      "frage": "Wo sitzt der Studierendenservice, und wann hat er Sprechzeiten?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Für erste Fragen zur Studien- und Prüfungsverwaltung kannst du dich an das Infoportal des Studierendenservice wenden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Standort: Zentraler Campus, Universitätsallee, Gebäude 8, Erdgeschoss."
+        },
+        {
+          "typ": "absatz",
+          "text": "Telefon: 04131 677-2277"
+        },
+        {
+          "typ": "absatz",
+          "text": "E-Mail: studierendenservice@leuphana.de"
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Direkter Link (leuphana.de)",
+          "url": "https://www.leuphana.de/infoportal"
+        },
+        {
+          "titel": "Quelle (anleitungen-mycampus.leuphana.de)",
+          "url": "https://anleitungen-mycampus.leuphana.de/doku.php?id=support_und_kontakte"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die aktuellen persönlichen und telefonischen Sprechzeiten wurden noch nicht überprüft.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "01-13",
+      "frage": "Wofür brauche ich myStudy und wofür myCampus?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "myStudy ist das Lehrorganisationssystem der Leuphana."
+        },
+        {
+          "typ": "absatz",
+          "text": "Du nutzt es für:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Anmeldung zu Lehrveranstaltungen.",
+            "Erstellung deines Stundenplans.",
+            "Abruf von Lehrmaterialien.",
+            "Informationen zu Veranstaltungen und Lehrenden."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "myCampus ist das System zur Verwaltung deines Studiums."
+        },
+        {
+          "typ": "absatz",
+          "text": "Du nutzt es für:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Prüfungsanmeldungen.",
+            "Einsicht in Prüfungsergebnisse.",
+            "Abruf von Studienbescheinigungen.",
+            "Überprüfung des Zahlungsstatus des Semesterbeitrags.",
+            "Aktualisierung deiner Adressdaten.",
+            "Digitale Abgabe deiner Abschlussarbeit."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Anmeldung zu einer Lehrveranstaltung in myStudy ersetzt nicht die Prüfungsanmeldung in myCampus."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Direkte Zugänge (mystudy.leuphana.de)",
+          "url": "https://mystudy.leuphana.de/"
+        },
+        {
+          "titel": "Direkte Zugänge (mycampus.leuphana.de)",
+          "url": "https://mycampus.leuphana.de/"
+        },
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/fileadmin/user_upload/services/miz/Info_fuer/Studienanfaenger_innen/DieDienstedesMIZ_Stud_DE.pdf"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "01-14",
+      "frage": "Wie melde ich mich in myStudy für Lehrveranstaltungen an?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Melde dich mit deiner Leuphana-E-Mail-Adresse und deinem Cloud-Passwort bei myStudy an."
+        },
+        {
+          "typ": "absatz",
+          "text": "Dort kannst du das Lehrangebot einsehen, deinen Stundenplan erstellen und dich innerhalb des vorgesehenen Anmeldezeitraums für Veranstaltungen registrieren."
+        },
+        {
+          "typ": "absatz",
+          "text": "Ausführliche Anleitungen und Videotutorials findest du im Ressourcenbereich von myStudy."
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei technischen Problemen: mystudy@leuphana.de"
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Direkter Zugang (mystudy.leuphana.de)",
+          "url": "https://mystudy.leuphana.de/"
+        },
+        {
+          "titel": "Anleitungen (mystudy.leuphana.de)",
+          "url": "https://mystudy.leuphana.de/portal/resources"
+        },
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/fileadmin/user_upload/services/miz/Info_fuer/Studienanfaenger_innen/DieDienstedesMIZ_Stud_DE.pdf"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die genaue Klickfolge innerhalb des angemeldeten Bereichs und die aktuellen Regeln der Losverfahren wurden noch nicht vollständig überprüft.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "01-15",
+      "frage": "Wo bekomme ich Hilfe bei Problemen mit Account, Passwort oder WLAN?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Bei Problemen mit deinem Leuphana-Account oder der Anmeldung an universitären Systemen kannst du dich an die IT-Tutor*innen des Medien- und Informationszentrums wenden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Standort: Bibliotheksfoyer, Zentraler Campus, Universitätsallee."
+        },
+        {
+          "typ": "absatz",
+          "text": "Erreichbarkeit: Montag bis Freitag, 10:00–18:00 Uhr."
+        },
+        {
+          "typ": "absatz",
+          "text": "Telefon: 04131 677-1222"
+        },
+        {
+          "typ": "absatz",
+          "text": "E-Mail: it-tutor@leuphana.de"
+        },
+        {
+          "typ": "absatz",
+          "text": "Für technische Fehlfunktionen der einzelnen Plattformen stehen zusätzliche Kontakte zur Verfügung:"
+        },
+        {
+          "typ": "absatz",
+          "text": "myStudy: mystudy@leuphana.de"
+        },
+        {
+          "typ": "absatz",
+          "text": "myCampus: mycampus@leuphana.de"
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (anleitungen-mycampus.leuphana.de)",
+          "url": "https://anleitungen-mycampus.leuphana.de/doku.php?id=support_und_kontakte"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Eine konkrete Anleitung zur Einrichtung des WLANs und zur eigenständigen Wiederherstellung des Passworts wurde noch nicht ausgewertet.",
+      "geprueft_von": ""
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "kurzname": "campus",
+  "name": "Campus und Orientierung",
+  "fragen": [
+    {
+      "id": "11-01",
+      "frage": "Wie finde ich mich auf dem Campus zurecht, und wo gibt es einen Lageplan?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Der Zentrale Campus der Leuphana befindet sich an folgender Adresse:"
+        },
+        {
+          "typ": "absatz",
+          "text": "Universitätsallee 1 21335 Lüneburg"
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Universität stellt einen offiziellen Lageplan als Bild und PDF sowie einen virtuellen Campusrundgang zur Verfügung."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Direkter Link (leuphana.de)",
+          "url": "https://www.leuphana.de/universitaet/lageplaene.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "11-02",
+      "frage": "Wie lese ich die Raumnummern (C, W, V, VA)?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Raumnummern setzen sich aus Standort, Gebäude, Stockwerk und Raum zusammen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Buchstaben stehen für folgende Standorte:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "C: Zentraler Campus, Universitätsallee 1.",
+            "W: Rotes Feld, Wilschenbrucher Weg 84.",
+            "V: Volgershall, Neubau.",
+            "VA: Volgershall, Altbau."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/universitaet/lageplaene.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "11-03",
+      "frage": "Wie finde ich einen bestimmten Raum, z. B. C 7.209?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Raumbezeichnung C 7.209 bedeutet:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "C: Zentraler Campus.",
+            "7: Gebäude 7.",
+            "2: Zweites Stockwerk.",
+            "09: Raum 9."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Suche zunächst Gebäude 7 auf dem Campuslageplan und orientiere dich anschließend innerhalb des Gebäudes."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/universitaet/lageplaene.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "11-04",
+      "frage": "Wo ist das Infoportal für Erstauskünfte?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das Infoportal befindet sich auf dem Zentralen Campus:"
+        },
+        {
+          "typ": "absatz",
+          "text": "Universitätsallee 1 Gebäude 8, Erdgeschoss, Raum C8.018"
+        },
+        {
+          "typ": "absatz",
+          "text": "Telefon: 04131 677-2277"
+        },
+        {
+          "typ": "absatz",
+          "text": "E-Mail: studierendenservice@leuphana.de"
+        },
+        {
+          "typ": "absatz",
+          "text": "Öffnungszeiten:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Montag bis Donnerstag: 9–16 Uhr.",
+            "Freitag: 9–12 Uhr."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "11-05",
+      "frage": "Wo ist das Zentralgebäude, und was befindet sich dort?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das Zentralgebäude befindet sich auf dem Zentralen Campus an der Universitätsallee. Dort befindet sich unter anderem die Eateria."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/universitaet/lageplaene.html"
+        },
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/services.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die vollständige Raumübersicht und die genaue Zuordnung der Einrichtungen innerhalb des Zentralgebäudes wurden noch nicht ausgewertet.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "11-06",
+      "frage": "Wo sind die großen Hörsäle und das Auditorium?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die konkreten Gebäudenummern und Standorte der einzelnen Hörsäle sowie des Auditoriums müssen noch anhand des Campuslageplans überprüft werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Offizieller Lageplan (leuphana.de)",
+          "url": "https://www.leuphana.de/universitaet/lageplaene.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "Lageplan verfügbar, genaue Zuordnung offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "11-07",
+      "frage": "Wo ist die Mensa?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Mensa befindet sich auf dem Zentralen Campus."
+        },
+        {
+          "typ": "absatz",
+          "text": "Adresse: Scharnhorststraße 1 21335 Lüneburg"
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Öffnungszeiten und Speiseplan (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/essen/mensa"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "11-08",
+      "frage": "Wo liegt die Bibliothek?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Universitätsbibliothek befindet sich auf dem Zentralen Campus an der Universitätsallee 1."
+        },
+        {
+          "typ": "absatz",
+          "text": "Kontakt Informationsdienste: 04131 677-1100"
+        },
+        {
+          "typ": "absatz",
+          "text": "E-Mail: ubinfo@leuphana.de"
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/services/miz/lernen-arbeiten/faq-bibliotheksnutzung.html"
+        },
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/universitaet/lageplaene.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die konkrete Gebäudenummer wurde noch nicht anhand des Lageplans bestätigt.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "11-09",
+      "frage": "Wo ist das AStA-Gebäude?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die genaue Gebäudenummer und der Standort des AStA-Büros müssen noch überprüft werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Informationen zu den Beratungsangeboten (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        },
+        {
+          "titel": "Campuslageplan (leuphana.de)",
+          "url": "https://www.leuphana.de/universitaet/lageplaene.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "Standort offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "11-10",
+      "frage": "Wie komme ich vom Zentralen Campus zum Campus Rotes Feld?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Der Standort Rotes Feld befindet sich am Wilschenbrucher Weg 84."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Uni-Buslinie 5051/X51 verbindet den Zentralen Campus mit dem Standort Rotes Feld. Die dortige Haltestelle heißt Feldstraße/Universität."
+        },
+        {
+          "typ": "absatz",
+          "text": "Prüfe vor der Fahrt den aktuellen Fahrplan."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/universitaet/lageplaene/anfahrt.html"
+        },
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/universitaet/lageplaene.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "11-11",
+      "frage": "Wie komme ich mit Bus und Bahn zum Campus?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Vom Bahnhof Lüneburg erreichst du den Zentralen Campus mit folgenden Busverbindungen:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "5051/X51: Haltestelle Leuphana.",
+            "5001: Haltestelle Universitätsallee.",
+            "5009: Haltestelle Blücherstraße.",
+            "5600: Haltestelle Universitätsallee."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Universität gibt für die direkte Fahrt mit dem Uni-Bus eine ungefähre Fahrzeit von zwölf Minuten an."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/universitaet/lageplaene/anfahrt.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "11-12",
+      "frage": "Wo kann ich parken, und gibt es E-Ladesäulen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Auf dem Zentralen Campus gibt es folgende ausgewiesene Parkmöglichkeiten:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "P1: Zufahrt über die Universitätsallee beim Zentralgebäude.",
+            "P2: Zufahrt über die Scharnhorststraße bei Gebäude 12; derzeit wegen Bauarbeiten gesperrt.",
+            "P3: Parkhaus, Zufahrt über die Scharnhorststraße bei Gebäude 1.",
+            "P4: Zufahrt über die Scharnhorststraße bei Gebäude 1.",
+            "P5: Temporärer Parkplatz südlich des Zentralgebäudes."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Elektroladestationen befinden sich laut Universität auf P1 und P2. Die Zugänglichkeit von P2 ist aufgrund der aktuellen Sperrung gesondert zu prüfen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/universitaet/lageplaene/anfahrt.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "11-13",
+      "frage": "Welche Gebäude sind barrierefrei und haben einen Aufzug?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Nach Angaben der Leuphana wurde der gesamte Zentrale Campus barrierefrei erschlossen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Zur Ausstattung gehören:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Reservierte Behindertenparkplätze.",
+            "Barrierefreie Sanitäranlagen.",
+            "Rampen.",
+            "Automatische Türöffner.",
+            "Aufzüge in allen Gebäuden."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Dadurch soll der Zugang zu sämtlichen Seminar- und Arbeitsräumen gewährleistet werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/universitaet/lageplaene.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "11-14",
+      "frage": "Wo finde ich Schließfächer, die Fahrradwerkstatt und die Fundgrube?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die studentische Fahrradwerkstatt heißt KonRad. Dort können Fahrräder repariert werden. Außen an der Werkstatt befindet sich außerdem ein Kompressor zum Aufpumpen von Reifen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/universitaet/lageplaene/anfahrt.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die genaue Gebäudenummer von KonRad sowie die Standorte der Schließfächer und der Fundgrube wurden noch nicht überprüft.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "11-15",
+      "frage": "Gibt es einen Eltern-Kind-Raum auf dem Campus?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ob und wo aktuell ein Eltern-Kind-Raum zur Verfügung steht, konnte noch nicht bestätigt werden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Für Unterstützung bei der Organisation des Studiums mit familiären Verpflichtungen kannst du dich an die Studienberatung wenden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Anlaufstelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studierende.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "konkreter Eltern-Kind-Raum offen.",
+      "geprueft_von": ""
+    }
+  ]
+}

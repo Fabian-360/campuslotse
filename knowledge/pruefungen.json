@@ -1,0 +1,561 @@
+{
+  "kurzname": "pruefungen",
+  "name": "Prüfungen",
+  "hinweis": "Bachelorstudium am Leuphana College. Abweichende Regelungen einzelner Studiengänge und Rahmenprüfungsordnungen sind zu beachten.",
+  "fragen": [
+    {
+      "id": "02-01",
+      "frage": "Wie melde ich mich zu Prüfungen an?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Prüfungsanmeldung erfolgt über myCampus. Dort meldest du dich für die gewünschte Prüfungsleistung an. Eine Veranstaltungsanmeldung in myStudy ersetzt die Prüfungsanmeldung nicht."
+        },
+        {
+          "typ": "absatz",
+          "text": "Nach erfolgreicher Anmeldung erhältst du eine Bestätigung per E-Mail."
+        },
+        {
+          "typ": "absatz",
+          "text": "Sollte die Anmeldung nicht funktionieren, kontaktiere unbedingt noch innerhalb der Anmeldefrist die zuständige Prüfungsadministration des Studierendenservice."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Direkter Zugang (mycampus.leuphana.de)",
+          "url": "https://mycampus.leuphana.de/"
+        },
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/pruefungen.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "02-02",
+      "frage": "Bis wann kann ich mich von einer Prüfung wieder abmelden?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ein Rücktritt ohne Angabe von Gründen ist bis spätestens drei Werktage vor dem Prüfungstermin beziehungsweise vor Beginn des Prüfungszeitraums möglich."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Abmeldung erfolgt online über myCampus."
+        },
+        {
+          "typ": "absatz",
+          "text": "Wenn du fristgerecht von einer Prüfung zurücktrittst, wirst du nicht automatisch zum Wiederholungstermin angemeldet."
+        },
+        {
+          "typ": "absatz",
+          "text": "Nach Ablauf der Rücktrittsfrist ist ein Rücktritt nur unter bestimmten Voraussetzungen möglich, beispielsweise bei nachgewiesener Prüfungsunfähigkeit."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Direkter Zugang (mycampus.leuphana.de)",
+          "url": "https://mycampus.leuphana.de/"
+        },
+        {
+          "titel": "Quelle (leuphana.de) – Dokumentstand Oktober 2026",
+          "url": "https://www.leuphana.de/fileadmin/user_upload/services/studierendenservice/informationen/Infobroschuere_fuer_Studierende_C_GS_DE.pdf"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "02-03",
+      "frage": "Was mache ich, wenn ich am Prüfungstag krank bin?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Wenn du krankheitsbedingt nicht an einer angemeldeten Prüfung teilnehmen kannst, musst du deine Prüfungsunfähigkeit unverzüglich melden und ärztlich nachweisen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Gehe folgendermaßen vor:"
+        },
+        {
+          "typ": "nummeriert",
+          "punkte": [
+            "Lass deine gesundheitlichen Einschränkungen ärztlich bescheinigen.",
+            "Beantrage schriftlich den Prüfungsrücktritt beziehungsweise begründe dein Versäumnis.",
+            "Reiche den Nachweis bei der für deine Prüfungsform zuständigen Stelle ein."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Wird das Versäumnis nicht rechtzeitig gemeldet oder werden die Gründe nicht anerkannt, kann die Prüfung als nicht bestanden gewertet werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de) – Dokumentstand Oktober 2026",
+          "url": "https://www.leuphana.de/fileadmin/user_upload/services/studierendenservice/informationen/Infos_Attest_C_GS.pdf"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "02-04",
+      "frage": "Wo reiche ich mein ärztliches Attest ein?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die zuständige Stelle hängt von der Prüfungsform ab."
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei schriftlichen Prüfungen unter Aufsicht sowie Bachelor- und Masterarbeiten reichst du das Attest beim Studierendenservice ein. Alternativ kannst du es als eingescanntes PDF von deiner universitären E-Mail-Adresse an folgende Adresse senden:"
+        },
+        {
+          "typ": "absatz",
+          "text": "studierendenservice@leuphana.de"
+        },
+        {
+          "typ": "absatz",
+          "text": "Bei schriftlichen wissenschaftlichen Arbeiten ohne Aufsicht und kombinierten wissenschaftlichen Arbeiten reichst du den Nachweis unmittelbar bei der prüfenden Person ein."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de) – Dokumentstand Oktober 2026",
+          "url": "https://www.leuphana.de/fileadmin/user_upload/services/studierendenservice/informationen/Infos_Attest_C_GS.pdf"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "02-05",
+      "frage": "Reicht eine normale Krankschreibung für den Rücktritt von einer Prüfung?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Nein. Eine gewöhnliche Arbeitsunfähigkeitsbescheinigung reicht nicht aus."
+        },
+        {
+          "typ": "absatz",
+          "text": "Das ärztliche Attest muss erkennen lassen, welche gesundheitlichen Beeinträchtigungen vorliegen und inwiefern diese deine Fähigkeit einschränken, die betreffende Prüfung abzulegen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de) – Dokumentstand Oktober 2026",
+          "url": "https://www.leuphana.de/fileadmin/user_upload/services/studierendenservice/informationen/Infos_Attest_C_GS.pdf"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "02-06",
+      "frage": "Wie oft darf ich eine Prüfung wiederholen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Nicht bestandene Prüfungen können grundsätzlich zweimal wiederholt werden. Damit stehen insgesamt drei reguläre Prüfungsversuche zur Verfügung."
+        },
+        {
+          "typ": "absatz",
+          "text": "Im Bachelorstudium besteht zusätzlich die Möglichkeit, für eine einzelne Prüfung einen weiteren Prüfungsversuch in Anspruch zu nehmen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Für Abschlussarbeiten gilt eine abweichende Regelung: Eine nicht bestandene Abschlussarbeit kann nur einmal wiederholt werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de) – Dokumentstand Oktober 2026",
+          "url": "https://www.leuphana.de/fileadmin/user_upload/services/studierendenservice/informationen/Infobroschuere_fuer_Studierende_C_GS_DE.pdf"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "02-07",
+      "frage": "Was passiert, wenn ich eine Prüfung endgültig nicht bestehe?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die konkreten Folgen des endgültigen Nichtbestehens richten sich nach der geltenden Rahmenprüfungsordnung und den studiengangsspezifischen Bestimmungen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Ob und unter welchen Voraussetzungen dadurch der Prüfungsanspruch oder die Möglichkeit zur Fortsetzung des Studiengangs verloren geht, wurde noch nicht abschließend überprüft."
+        },
+        {
+          "typ": "absatz",
+          "text": "Wende dich bei einem drohenden endgültigen Nichtbestehen unmittelbar an die zuständige Prüfungsadministration."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Übersicht der Prüfungsordnungen (leuphana.de)",
+          "url": "https://www.leuphana.de/lehre/pruefen/pruefungsorganisation-fuer-lehrende/rpo-und-fsa.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "konkrete Rechtsfolgen noch offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "02-08",
+      "frage": "Wann ist der zweite Prüfungstermin?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Klausuren werden grundsätzlich zweimal pro Semester angeboten."
+        },
+        {
+          "typ": "absatz",
+          "text": "Wenn du eine Klausur nicht bestehst, erfolgt die Anmeldung zum zweiten Prüfungstermin automatisch. Bei einem fristgerechten Rücktritt ohne Angabe von Gründen erfolgt hingegen keine automatische Anmeldung."
+        },
+        {
+          "typ": "absatz",
+          "text": "Andere Prüfungsformen werden meistens im folgenden Semester wiederholt. Veranstaltungsgebundene Prüfungsleistungen können häufig erst dann wiederholt werden, wenn die betreffende Lehrveranstaltung erneut angeboten wird. Dies kann etwa ein Jahr später sein."
+        },
+        {
+          "typ": "absatz",
+          "text": "Deinen konkreten Prüfungstermin findest du in myCampus."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Direkter Zugang (mycampus.leuphana.de)",
+          "url": "https://mycampus.leuphana.de/"
+        },
+        {
+          "titel": "Quelle (leuphana.de) – Dokumentstand Oktober 2026",
+          "url": "https://www.leuphana.de/fileadmin/user_upload/services/studierendenservice/informationen/Infobroschuere_fuer_Studierende_C_GS_DE.pdf"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "02-09",
+      "frage": "Welche Prüfungsformen gibt es?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die offiziellen Informationen des Studierendenservice unterscheiden unter anderem folgende Prüfungsformen:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Schriftliche wissenschaftliche Arbeiten unter Aufsicht.",
+            "Schriftliche wissenschaftliche Arbeiten ohne Aufsicht.",
+            "Kombinierte wissenschaftliche Arbeiten.",
+            "Bachelor- und Masterarbeiten."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Welche Prüfungsform für dein Modul vorgesehen ist, richtet sich nach den jeweiligen Prüfungsbestimmungen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/fileadmin/user_upload/services/studierendenservice/informationen/Infos_Attest_C_GS.pdf"
+        },
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/lehre/pruefen/pruefungsorganisation-fuer-lehrende/rpo-und-fsa.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die vollständige Aufzählung aller zulässigen Prüfungsformen wurde noch nicht anhand der aktuellen Rahmenprüfungsordnungen überprüft.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "02-10",
+      "frage": "Wo finde ich meine Noten?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Deine Prüfungsergebnisse findest du grundsätzlich im Studienverwaltungssystem myCampus. Die genaue Navigation zur Notenübersicht wurde noch nicht anhand einer vollständigen aktuellen Anleitung überprüft."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Direkter Zugang (mycampus.leuphana.de)",
+          "url": "https://mycampus.leuphana.de/"
+        },
+        {
+          "titel": "Offizielle Anleitungen und häufig gestellte Fragen (anleitungen-mycampus.leuphana.de)",
+          "url": "https://anleitungen-mycampus.leuphana.de/doku.php?id=faq_studierende"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "genaue Navigation noch offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "02-11",
+      "frage": "Was ist die Rahmenprüfungsordnung, und wo finde ich sie?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Rahmenprüfungsordnung (RPO) ist die verbindliche rechtliche Grundlage für die Organisation und Durchführung von Prüfungen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Sie enthält unter anderem Regelungen zu:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Studienablauf und Prüfungszulassung.",
+            "Anerkennung von Studienleistungen.",
+            "Prüfungsanmeldung und Prüfungsterminen.",
+            "Rücktritt und Versäumnis.",
+            "Täuschungsversuchen.",
+            "Bewertung und Wiederholung von Prüfungen."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Ergänzend können Fachspezifische Anlagen (FSA) weitere Bestimmungen für einzelne Studiengänge enthalten."
+        },
+        {
+          "typ": "absatz",
+          "text": "Achte darauf, die für deinen Studiengang und deinen Studienjahrgang geltende Fassung zu verwenden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Direkter Link zur Übersicht der Prüfungsordnungen (leuphana.de)",
+          "url": "https://www.leuphana.de/lehre/pruefen/pruefungsorganisation-fuer-lehrende/rpo-und-fsa.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "02-12",
+      "frage": "Was ist ein Nachteilsausgleich, und wie beantrage ich ihn?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ein Nachteilsausgleich ermöglicht es Studierenden, individuelle Benachteiligungen bei Studien- und Prüfungsleistungen auszugleichen. Die fachlichen Leistungsanforderungen und Bewertungsmaßstäbe bleiben unverändert."
+        },
+        {
+          "typ": "zwischenueberschrift",
+          "text": "Voraussetzungen"
+        },
+        {
+          "typ": "absatz",
+          "text": "Einen Antrag können insbesondere Studierende mit Behinderungen, chronischen körperlichen oder psychischen Erkrankungen sowie Studierende mit Kindern oder Pflegeverantwortung stellen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Entscheidend ist, wie sich die individuelle Beeinträchtigung auf das Studium beziehungsweise die Prüfungsleistung auswirkt."
+        },
+        {
+          "typ": "zwischenueberschrift",
+          "text": "Mögliche Maßnahmen"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Verlängerte Schreib- und Bearbeitungszeiten.",
+            "Zusätzliche Pausen.",
+            "Separate Prüfungsräume.",
+            "Angepasste Prüfungsformen.",
+            "Technische Hilfsmittel.",
+            "Verschiebung von Prüfungsterminen."
+          ]
+        },
+        {
+          "typ": "zwischenueberschrift",
+          "text": "Geeignete Nachweise"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Ärztliche Atteste.",
+            "Stellungnahmen approbierter psychologischer Psychotherapeut*innen.",
+            "Krankenhaus- oder Rehabilitationsberichte.",
+            "Diagnostische Tests, beispielsweise bei Legasthenie oder Dyskalkulie.",
+            "Schwerbehindertenausweis oder entsprechender Feststellungsbescheid."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Nachweise sollen den Zusammenhang zwischen der Beeinträchtigung und der konkreten Studienerschwernis verdeutlichen. Eine Diagnose muss nicht zwingend genannt werden."
+        },
+        {
+          "typ": "zwischenueberschrift",
+          "text": "Antragstellung"
+        },
+        {
+          "typ": "nummeriert",
+          "punkte": [
+            "Lass dich möglichst frühzeitig beraten.",
+            "Erstelle einen formlosen schriftlichen Antrag.",
+            "Beschreibe deine Einschränkungen und schlage geeignete Ausgleichsmaßnahmen vor.",
+            "Füge die erforderlichen Nachweise bei.",
+            "Reiche den Antrag über deine zuständige Prüfungsadministration beim Studierendenservice ein.",
+            "Der zuständige Prüfungsausschuss entscheidet und stellt einen schriftlichen Bescheid aus."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Gegen eine Ablehnung kann Widerspruch eingelegt werden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Jeder Antrag wird individuell geprüft und vertraulich behandelt. Ein bewilligter Nachteilsausgleich wird nicht im Zeugnis vermerkt."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/nachteilsausgleich.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "02-13",
+      "frage": "Kann ich eine Abgabefrist verlängern?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Bei krankheitsbedingten Einschränkungen können Abgabefristen für schriftliche wissenschaftliche Arbeiten ohne Aufsicht sowie schriftliche Bestandteile kombinierter wissenschaftlicher Arbeiten verlängert werden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Verlängerung orientiert sich an der Dauer der Erkrankung und wird mit der prüfenden Person abgestimmt. Der erforderliche ärztliche Nachweis muss unverzüglich eingereicht werden."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Verlängerung ist normalerweise auf vier Wochen begrenzt."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de) – Dokumentstand Oktober 2026",
+          "url": "https://www.leuphana.de/fileadmin/user_upload/services/studierendenservice/informationen/Infos_Attest_C_GS.pdf"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Für Abschlussarbeiten und Fristverlängerungen aus anderen Gründen können abweichende Bestimmungen gelten. Diese wurden noch nicht vollständig überprüft.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "02-14",
+      "frage": "Was gilt als Plagiat, und darf ich KI-Tools bei Hausarbeiten nutzen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ein Plagiat liegt vor, wenn du fremde Inhalte übernimmst, ohne ihre Herkunft ausreichend kenntlich zu machen, und sie dadurch als eigene Leistung ausgibst."
+        },
+        {
+          "typ": "absatz",
+          "text": "Das betrifft sowohl wörtliche Übernahmen als auch sinngemäß übernommene Inhalte."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Verwendung von KI-Tools bei Prüfungsleistungen ist nicht pauschal erlaubt oder verboten. Entscheidend sind die für die jeweilige Prüfungsleistung festgelegten Bedingungen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Beachte insbesondere:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Kläre vor der Nutzung, welche KI-Werkzeuge und Anwendungsformen erlaubt sind.",
+            "Dokumentiere und kennzeichne die KI-Nutzung entsprechend den geltenden Vorgaben.",
+            "Überprüfe KI-generierte Inhalte eigenständig.",
+            "Du bleibst für die Richtigkeit deiner Arbeit verantwortlich.",
+            "Die Anforderungen an die eigenständige Erbringung der Prüfungsleistung gelten weiterhin."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Eine unzulässige oder nicht ordnungsgemäß offengelegte KI-Nutzung kann prüfungsrechtliche Konsequenzen haben."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/institute/idd/studium/plagiate.html"
+        },
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/lehre/kuenstliche-intelligenz/ki-empfehlungen.html"
+        },
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/lehre/kuenstliche-intelligenz/ki-kennzeichnung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "02-15",
+      "frage": "Wie lasse ich Leistungen aus einem anderen Studium oder dem Ausland anerkennen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Anerkennung bereits erbrachter Studien- und Prüfungsleistungen wird durch die für deinen Studiengang geltende Rahmenprüfungsordnung geregelt."
+        },
+        {
+          "typ": "absatz",
+          "text": "Das konkrete Antragsverfahren, die zuständigen Personen, die notwendigen Unterlagen und mögliche Fristen wurden noch nicht vollständig überprüft."
+        },
+        {
+          "typ": "absatz",
+          "text": "Insbesondere muss zwischen der Anerkennung von Leistungen aus einem früheren Studium und der Anerkennung von Leistungen aus einem Auslandssemester unterschieden werden."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Übersicht der geltenden Prüfungsordnungen (leuphana.de)",
+          "url": "https://www.leuphana.de/lehre/pruefen/pruefungsorganisation-fuer-lehrende/rpo-und-fsa.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "konkretes Anerkennungsverfahren noch offen.",
+      "geprueft_von": ""
+    }
+  ]
+}

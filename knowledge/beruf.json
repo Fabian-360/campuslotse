@@ -1,0 +1,337 @@
+{
+  "kurzname": "beruf",
+  "name": "Beruf und Karriere",
+  "fragen": [
+    {
+      "id": "08-01",
+      "frage": "Wie finde ich ein Praktikum, das zu meinem Studium passt?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Der Career Service bietet individuelle Beratung zur Praktikumssuche und beruflichen Orientierung."
+        },
+        {
+          "typ": "absatz",
+          "text": "Terminvereinbarung: careerservice@leuphana.de"
+        },
+        {
+          "typ": "absatz",
+          "text": "Gib dabei deinen Studiengang, dein Anliegen, mögliche Zeitfenster und deine Telefonnummer an."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services/career-service/beratung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "08-02",
+      "frage": "Muss ich in meinem Studiengang ein Pflichtpraktikum machen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ob ein Pflichtpraktikum vorgesehen ist, hängt von deinem Studiengang und den geltenden Studienbestimmungen ab."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Die zuständige Sachbearbeitung im Studierendenservice findest du hier (leuphana.de)",
+          "url": "https://www.leuphana.de/services/studierendenservice/ansprechpersonen-im-studierendenservice/college.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "Kontaktstelle bestätigt, Studiengangsvorgaben offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "08-03",
+      "frage": "Gibt es einen Career Service an der Leuphana?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ja. Der Career Service unterstützt Bachelor- und Masterstudierende bei der beruflichen Orientierung, der Praktikumssuche, Bewerbungen und dem Berufseinstieg."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services/career-service/beratung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "08-04",
+      "frage": "Wo finde ich Nebenjobs in Lüneburg?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Nebenjobs kannst du über Stellenportale, lokale Arbeitgeber und universitäre Stellenangebote suchen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Ein konkretes Stellenportal für Studierende der Leuphana wurde noch nicht überprüft."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Anlaufstelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services/career-service/beratung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "Beratungsstelle bestätigt, Stellenportal offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "08-05",
+      "frage": "Wie werde ich studentische Hilfskraft?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Studentische Hilfskräfte werden unter anderem von Professuren, Forschungsprojekten und universitären Einrichtungen beschäftigt."
+        },
+        {
+          "typ": "absatz",
+          "text": "Du kannst nach ausgeschriebenen Stellen suchen oder dich direkt bei einer Einrichtung nach Beschäftigungsmöglichkeiten erkundigen."
+        }
+      ],
+      "quellen": [],
+      "pruefdatum": "",
+      "status": "ungeprueft",
+      "offene_punkte": "Quelle: Konkrete Stellenausschreibungsseite noch zu ermitteln. Prüfstatus: offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "08-06",
+      "frage": "Wo kann ich meine Bewerbungsunterlagen prüfen lassen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Der Career Service berät zu Bewerbungsunterlagen und Vorstellungsgesprächen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Terminvereinbarung per E-Mail: careerservice@leuphana.de"
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services/career-service/beratung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "08-07",
+      "frage": "Gibt es Karrieremessen oder Veranstaltungen mit Unternehmen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Leuphana nennt unter anderem die Jobmesse FOR YOUR CAREER, das Recruiting Dinner und das Mentoringprogramm enterJOB."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die nächsten Veranstaltungstermine und Anmeldefristen wurden noch nicht ermittelt.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "08-08",
+      "frage": "Wie plane ich ein Auslandssemester mit Erasmus?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das International Center unterstützt Studierende bei Auslandsaufenthalten. Für Austauschplätze an Partneruniversitäten werden Bewerbungsverfahren durchgeführt."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/einrichtungen/international-center/aktuell/ansicht/2026/11/05/studieren-an-partneruniversitaeten-im-ausland.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die vollständigen Erasmus-Voraussetzungen, Förderbeträge und Bewerbungsfristen müssen noch ausgewertet werden.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "08-09",
+      "frage": "Wie finde ich ein Auslandspraktikum?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das International Center berät zu Auslandspraktika. Der Career Service unterstützt bei der beruflichen Orientierung und Praktikumssuche."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        },
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/services/career-service/beratung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "08-10",
+      "frage": "Wird mein Praktikum im Studium angerechnet?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Anerkennung eines Praktikums hängt von deinem Studiengang und den geltenden Studienbestimmungen ab."
+        },
+        {
+          "typ": "absatz",
+          "text": "Kläre die Anerkennung möglichst vor Beginn des Praktikums mit der zuständigen Stelle."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Kontaktübersicht (leuphana.de)",
+          "url": "https://www.leuphana.de/services/studierendenservice/ansprechpersonen-im-studierendenservice/college.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "Anerkennungsvoraussetzungen offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "08-11",
+      "frage": "Wie kann ich mich neben dem Studium weiterqualifizieren, z. B. mit Sprachkursen?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das International Center bietet Sprachkurse, Sprachberatung und Möglichkeiten zum Erwerb von Sprachzertifikaten an."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Das aktuelle Kursprogramm und die Anmeldebedingungen müssen noch ergänzt werden.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "08-12",
+      "frage": "Gibt es Unterstützung, wenn ich ein Unternehmen gründen möchte?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Leuphana bietet Beratungsangebote zu Unternehmensgründungen und beruflicher Selbstständigkeit an."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services/career-service/beratung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die genaue Kontaktstelle und die verfügbaren Förderprogramme wurden noch nicht ermittelt.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "08-13",
+      "frage": "Welche Master-Möglichkeiten habe ich nach dem Bachelor?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Graduate School berät zu konsekutiven Masterstudiengängen. Für Masterstudiengänge der Lehrkräftebildung ist die Studienberatung College zuständig."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services/studienberatung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Welche konkreten Masterprogramme für deinen Bachelor infrage kommen, muss individuell anhand der Zulassungsvoraussetzungen geprüft werden.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "08-14",
+      "frage": "Kann ich meine Bachelorarbeit mit einem Unternehmen schreiben?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Eine Zusammenarbeit mit einem Unternehmen kann grundsätzlich möglich sein. Die Zulässigkeit, Betreuung und wissenschaftlichen Anforderungen richten sich nach den geltenden Prüfungsbestimmungen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Kläre dein Vorhaben vorab mit einer geeigneten prüfungsberechtigten Person."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Anlaufstelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services/studierendenservice/ansprechpersonen-im-studierendenservice/college.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "ungeprueft",
+      "offene_punkte": "konkrete Regelungen offen.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "08-15",
+      "frage": "Wie baue ich im Studium ein berufliches Netzwerk auf?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Der Career Service unterstützt Studierende beim beruflichen Networking und bietet Zugang zu Karriereveranstaltungen und Mentoringangeboten."
+        },
+        {
+          "typ": "absatz",
+          "text": "Redaktionelle Empfehlung: Nutze zusätzlich Praktika und Kontakte zu Lehrenden, Mitstudierenden und potenziellen Arbeitgebern."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    }
+  ]
+}

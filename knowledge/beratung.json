@@ -1,0 +1,388 @@
+{
+  "kurzname": "beratung",
+  "name": "Beratungsangebote",
+  "fragen": [
+    {
+      "id": "07-01",
+      "frage": "Wo finde ich die Studienberatung, und wobei hilft sie mir?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Studienberatung College unterstützt Bachelorstudierende und Masterstudierende der Lehrkräftebildung bei studienbezogenen Entscheidungen und Schwierigkeiten."
+        },
+        {
+          "typ": "absatz",
+          "text": "Standort: Zentraler Campus, Gebäude 8, Erdgeschoss."
+        },
+        {
+          "typ": "absatz",
+          "text": "Offene Beratung:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Mittwoch, 11–13 Uhr, vor Ort.",
+            "Donnerstag, 16–18 Uhr, online."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "07-02",
+      "frage": "Wer hilft mir bei der Planung meines Studiums?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Studienberatung College unterstützt dich bei der Gestaltung deines Studienverlaufs, der Schwerpunktwahl und der Organisation des Studiums unter besonderen persönlichen Belastungen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studierende.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "07-03",
+      "frage": "An wen wende ich mich bei einem Studienwechsel oder Abbruch?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Studienberatung hilft dir, deine Studienentscheidung zu reflektieren. Für die berufliche Neuorientierung kannst du ergänzend den Career Service nutzen."
+        },
+        {
+          "typ": "absatz",
+          "text": "Für administrative Fragen zum Fachwechsel ist die zuständige Sachbearbeitung im Studierendenservice verantwortlich."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/services/career-service/beratung/orientierung-bei-studienzweifel.html"
+        },
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/services/studierendenservice/ansprechpersonen-im-studierendenservice/college.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "07-04",
+      "frage": "Gibt es Beratung für internationale Studierende?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ja. Das International Center unterstützt internationale Studierende während ihres Aufenthalts an der Leuphana."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die konkreten Sprechzeiten, Räume und zielgruppenspezifischen Beratungsangebote müssen noch ergänzt werden.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "07-05",
+      "frage": "Wo finde ich das Schreibzentrum?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das Schreibzentrum bietet individuelle Schreibberatungen, Workshops und Schreibwerkstätten in deutscher und englischer Sprache an."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Zugang über die Beratungsübersicht (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Der genaue Standort und der direkte Buchungslink wurden noch nicht ermittelt.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "07-06",
+      "frage": "Gibt es Beratung für Studierende mit Behinderung oder chronischer Erkrankung?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ja. Der Beauftragte für Studierende mit Behinderungen oder chronischen Erkrankungen ist Dr. Klaus-Ulrich Guder."
+        },
+        {
+          "typ": "absatz",
+          "text": "Die vertrauliche Beratung umfasst unter anderem Studienorganisation, Nachteilsausgleiche und individuelle Unterstützungsmöglichkeiten."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "07-07",
+      "frage": "Gibt es eine Rechtsberatung für Studierende?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Ja. Das Studierendenwerk OstNiedersachsen bietet in Zusammenarbeit mit dem AStA eine Rechtsberatung an."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Informationen und Zugang (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "07-08",
+      "frage": "Wer berät mich zu Gleichstellung und Diskriminierung?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Mitglieder der Universität können die unabhängige Antidiskriminierungsberatung von diversu e.V. nutzen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Die genauen Kontaktinformationen des Gleichstellungsbüros und der Antidiskriminierungsberatung müssen noch ergänzt werden.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "07-09",
+      "frage": "Wo finde ich die Sozialberatung von AStA oder Studierendenwerk?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Sozial- und Studienfinanzierungsberatung des Studierendenwerks befindet sich am Munstermannskamp 3, 21335 Lüneburg."
+        },
+        {
+          "typ": "absatz",
+          "text": "Telefon: 04131 9927-401"
+        },
+        {
+          "typ": "absatz",
+          "text": "E-Mail: k.hanelt@stw-on.de"
+        },
+        {
+          "typ": "absatz",
+          "text": "Auch der AStA bietet Beratungsangebote zu sozialen und finanziellen Themen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (stw-on.de)",
+          "url": "https://stw-on.de/l%C3%BCneburg/beratung"
+        },
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "07-10",
+      "frage": "Was ist das Infoportal, und welche Fragen beantwortet es?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Das Infoportal ist die zentrale Erstauskunft des Studierendenservice für Fragen zu Studium und Bewerbung."
+        },
+        {
+          "typ": "absatz",
+          "text": "Standort: Gebäude C8, Erdgeschoss, Raum 018."
+        },
+        {
+          "typ": "absatz",
+          "text": "Telefon: 04131 677-2277"
+        },
+        {
+          "typ": "absatz",
+          "text": "E-Mail: studierendenservice@leuphana.de"
+        },
+        {
+          "typ": "absatz",
+          "text": "Öffnungszeiten:"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Montag bis Donnerstag: 9–16 Uhr.",
+            "Freitag: 9–12 Uhr."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "07-11",
+      "frage": "Gibt es Mentoring oder Tutoring für Erstsemester?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Während der Starttage und Startwoche unterstützen College-Tutor*innen Erstsemester bei Fragen zur Stundenplanerstellung."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studierende.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Weitere Mentoringprogramme für Erstsemester wurden noch nicht vollständig ermittelt.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "07-12",
+      "frage": "Wer hilft mir bei Problemen mit einer Lehrperson?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Ombudsperson der Leuphana ist eine Anlaufstelle für Konflikte, Beschwerden und Schwierigkeiten im universitären Kontext."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studium/service.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "07-13",
+      "frage": "Wo bekomme ich Hilfe beim Lernen und beim Zeitmanagement?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Die Studienberatung College bietet regelmäßig Workshops zu Lernstrategien, Arbeitsorganisation und Prüfungsvorbereitung an."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Angebote (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung/studierende.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "07-14",
+      "frage": "Gibt es Unterstützung für Studierende, die als Erste in ihrer Familie studieren?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Der Career Service verweist in seiner Beratungsübersicht auf externe Beratungsangebote für Erstakademiker*innen."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quelle (leuphana.de)",
+          "url": "https://www.leuphana.de/services/career-service/beratung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "teilweise_geprueft",
+      "offene_punkte": "Ein konkretes universitätseigenes Programm wurde noch nicht bestätigt.",
+      "geprueft_von": ""
+    },
+    {
+      "id": "07-15",
+      "frage": "Wie vereinbare ich einen Beratungstermin?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Für eine individuelle Beratung am College vereinbarst du telefonisch einen Termin über das Infoportal:"
+        },
+        {
+          "typ": "absatz",
+          "text": "04131 677-2277"
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Beratung ist vor Ort, telefonisch oder per Zoom möglich."
+        },
+        {
+          "typ": "absatz",
+          "text": "Für konsekutive Masterstudiengänge außerhalb der Lehrkräftebildung ist die Studienberatung der Graduate School zuständig."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/college/studienberatung.html"
+        },
+        {
+          "titel": "Quellen (leuphana.de)",
+          "url": "https://www.leuphana.de/services/studienberatung.html"
+        }
+      ],
+      "pruefdatum": "14.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    }
+  ]
+}
