@@ -1,5 +1,5 @@
 /* static/css/style.css */
-/* CampusLotse – Design & Benutzerführung (Bauschritt 2: Korrekturen) */
+/* CampusLotse – Design & Benutzerführung (Bauschritt 2: Korrekturen + Campus-Thema) */
 
 /* =========================================
    DESIGN SYSTEM – CSS-VARIABLEN
@@ -204,6 +204,52 @@ body {
 
 .page-content p {
     color: var(--color-text-light);
+}
+
+/* =========================================
+   BILDER IN THEMA-SEITEN
+   ========================================= */
+.thema-bild {
+    margin: var(--spacing-large) 0;
+    text-align: center;
+}
+
+.thema-bild img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.thema-bild img:hover {
+    transform: scale(1.02);
+}
+
+.bild-legend {
+    font-size: var(--font-size-small);
+    color: var(--color-text-light);
+    margin-top: var(--spacing-small);
+    font-style: italic;
+}
+
+.thema-links {
+    margin-top: var(--spacing-medium);
+}
+
+.thema-links p {
+    margin-bottom: var(--spacing-small);
+}
+
+.thema-links a {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.thema-links a:hover {
+    text-decoration: underline;
 }
 
 /* =========================================
