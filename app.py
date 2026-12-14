@@ -21,6 +21,7 @@ THEMEN = [
     ("Beruf und Karriere", "beruf"),
     ("Campusleben", "campusleben"),
     ("Persönliche und soziale Herausforderungen", "soziales"),
+    ("Campus und Orientierung", "campus"),
 ]
 
 # Route für die Startseite
