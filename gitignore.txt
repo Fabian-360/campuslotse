@@ -1,0 +1,19 @@
+# .gitignore
+# CampusLotse – Dateien, die nicht ins Repository gelangen (Bauschritt 1)
+
+# Umgebungsvariablen
+.env
+
+# Virtual Environment
+venv/
+
+# Python-Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor-Dateien
+.vscode/
+.idea/
+*.swp
+*.swo
