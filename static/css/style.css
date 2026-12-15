@@ -1133,3 +1133,339 @@ input[type="radio"][name^="vertrauen-"]:checked + .stern-label {
 .ki-transparenz-inhalt a {
     color: var(--color-primary);
 }
+
+/* Projektbereich (Bauschritte 9–11) */
+
+/* Container für Fortschrittsanzeige beim Testlauf */
+.testlauf-progress {
+    margin-bottom: var(--spacing-large);
+    padding: var(--spacing-medium);
+    background-color: var(--color-background);
+    border: 1px solid var(--color-secondary);
+    border-radius: 4px;
+}
+
+.testlauf-progress p {
+    margin: 0 0 var(--spacing-small) 0;
+}
+
+.testlauf-progress ul {
+    margin: 0;
+    padding-left: var(--spacing-medium);
+}
+
+.testlauf-progress li {
+    margin-bottom: var(--spacing-small);
+}
+
+/* Testlauf-Kürzel-Feld oben */
+.testlauf-kuerzel {
+    margin-bottom: var(--spacing-large);
+}
+
+.testlauf-kuerzel label {
+    display: block;
+    margin-bottom: var(--spacing-small);
+    font-weight: bold;
+}
+
+.testlauf-kuerzel input {
+    width: 100%;
+    max-width: 300px;
+    padding: var(--spacing-small);
+    border: 1px solid var(--color-secondary);
+    border-radius: 4px;
+    font-size: var(--font-size-normal);
+}
+
+/* Testlauf-Antworten */
+.testlauf-antworten {
+    margin-top: var(--spacing-large);
+}
+
+.testlauf-antwort {
+    margin-bottom: var(--spacing-large);
+    padding: var(--spacing-medium);
+    background-color: var(--color-background);
+    border: 1px solid var(--color-secondary);
+    border-radius: 4px;
+}
+
+.testlauf-antwort h3 {
+    margin-top: 0;
+    margin-bottom: var(--spacing-medium);
+}
+
+.testlauf-frage,
+.testlauf-erwartet,
+.testlauf-ki,
+.testlauf-treffer {
+    margin-bottom: var(--spacing-medium);
+}
+
+.testlauf-frage p,
+.testlauf-erwartet p,
+.testlauf-ki p {
+    margin: 0;
+}
+
+/* Texte mit Zeilenumbruch */
+.tl-text {
+    white-space: pre-wrap;
+}
+
+/* Fragetext über den Sternen */
+.tl-frage-text {
+    margin-bottom: var(--spacing-small);
+    font-weight: bold;
+}
+
+/* Sterne-Reihe */
+.tl-sterne {
+    display: flex;
+    gap: var(--spacing-small);
+}
+
+/* Einzelner Stern */
+.tl-stern {
+    background: none;
+    border: none;
+    font-size: var(--font-size-normal);
+    cursor: pointer;
+    color: gray;
+    transition: color 0.2s;
+}
+
+.tl-stern:hover {
+    color: gold;
+}
+
+/* Bewertungsformular */
+.bewertung-form {
+    margin-top: var(--spacing-medium);
+}
+
+/* Dashboard-Grid */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-large);
+}
+
+/* Dashboard-Card */
+.dashboard-card {
+    padding: var(--spacing-medium);
+    background-color: var(--color-background);
+    border: 1px solid var(--color-secondary);
+    border-radius: 4px;
+}
+
+.dashboard-card h4 {
+    margin-top: 0;
+    margin-bottom: var(--spacing-medium);
+}
+
+.dashboard-card p {
+    margin: var(--spacing-small) 0;
+}
+
+/* Dashboard-Section */
+.dashboard-section {
+    margin-bottom: var(--spacing-large);
+}
+
+/* Dashboard-Table */
+.dashboard-table {
+    display: block;
+    overflow-x: auto;
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: var(--spacing-medium);
+}
+
+.dashboard-table th,
+.dashboard-table td {
+    padding: var(--spacing-small);
+    border: 1px solid var(--color-secondary);
+    text-align: left;
+}
+
+.dashboard-table th {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    font-weight: bold;
+}
+
+/* Anfragen-Themen und Stichworte */
+.anfragen-themen,
+.anfragen-stichworte {
+    margin-top: var(--spacing-medium);
+    padding-left: var(--spacing-medium);
+}
+
+.anfragen-themen li,
+.anfragen-stichworte li {
+    margin-bottom: var(--spacing-small);
+}
+
+/* Projekt-Nav */
+.projekt-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-small);
+    margin-bottom: var(--spacing-large);
+}
+
+.projekt-nav .btn {
+    padding: var(--spacing-small) var(--spacing-medium);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: var(--font-size-normal);
+}
+
+.projekt-nav .btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.projekt-nav .btn-primary:hover {
+    background-color: var(--color-primary-dark);
+}
+
+.projekt-nav .btn-secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+}
+
+.projekt-nav .btn-secondary:hover {
+    opacity: 0.9;
+}
+
+.projekt-nav .btn-danger {
+    background-color: var(--color-warning);
+    color: var(--color-white);
+}
+
+.projekt-nav .btn-danger:hover {
+    background-color: var(--color-warning-bg);
+}
+
+/* Login-Formular */
+.form-login {
+    max-width: 300px;
+    margin-top: var(--spacing-large);
+}
+
+.form-login label {
+    display: block;
+    margin-bottom: var(--spacing-small);
+    font-weight: bold;
+}
+
+.form-login input {
+    width: 100%;
+    padding: var(--spacing-small);
+    border: 1px solid var(--color-secondary);
+    border-radius: 4px;
+    font-size: var(--font-size-normal);
+}
+
+.form-login button {
+    margin-top: var(--spacing-medium);
+    width: 100%;
+    padding: var(--spacing-small);
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: var(--font-size-normal);
+}
+
+.form-login button:hover {
+    background-color: var(--color-primary-dark);
+}
+
+/* Alert */
+.alert {
+    padding: var(--spacing-medium);
+    border-radius: 4px;
+    margin-bottom: var(--spacing-large);
+}
+
+.alert.alert-warning {
+    background-color: var(--color-warning-bg);
+    color: var(--color-text);
+    border: 1px solid var(--color-warning);
+}
+
+.alert.alert-danger {
+    background-color: #ffebee;
+    color: #c62828;
+    border: 1px solid #ef5350;
+}
+
+/* Testlauf-Bewertung */
+.testlauf-bewertung {
+    margin-top: var(--spacing-medium);
+}
+
+.testlauf-bewertet {
+    margin-top: var(--spacing-medium);
+    padding: var(--spacing-small);
+    background-color: var(--color-success-bg);
+    color: var(--color-success);
+    border-radius: 4px;
+}
+
+/* Kürzel-Feld in Bewertungsformular */
+.bewertung-kuerzel {
+    margin-top: var(--spacing-medium);
+}
+
+.bewertung-kuerzel label {
+    display: block;
+    margin-bottom: var(--spacing-small);
+    font-weight: bold;
+}
+
+.bewertung-kuerzel input {
+    width: 100%;
+    max-width: 200px;
+    padding: var(--spacing-small);
+    border: 1px solid var(--color-secondary);
+    border-radius: 4px;
+    font-size: var(--font-size-normal);
+}
+
+/* Button für Bewertung absenden */
+.btn-bewertung-absenden {
+    margin-top: var(--spacing-medium);
+    padding: var(--spacing-small) var(--spacing-medium);
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: var(--font-size-normal);
+}
+
+.btn-bewertung-absenden:hover {
+    background-color: var(--color-primary-dark);
+}
+
+/* Responsive: auf kleinen Bildschirmen eine Spalte */
+@media (max-width: 768px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projekt-nav {
+        flex-direction: column;
+    }
+
+    .projekt-nav .btn {
+        width: 100%;
+    }
+}
