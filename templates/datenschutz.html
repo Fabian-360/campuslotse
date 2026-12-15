@@ -1,5 +1,5 @@
 <!-- templates/datenschutz.html -->
-<!-- CampusLotse – Datenschutz (Bauschritt 2: Korrekturen) -->
+<!-- CampusLotse – Datenschutz (Bauschritt 5: Bewertungssystem) -->
 
 {% extends "base.html" %}
 
@@ -9,7 +9,24 @@
 <section class="page-content">
     <div class="container">
         <h2>Datenschutzerklärung</h2>
-        <p>Die Datenschutzerklärung wird derzeit erstellt.</p>
+        
+        <h3>Datenverarbeitung bei Bewertungen</h3>
+        <p>Wenn du eine Antwort bewertest, speichern wir folgende Daten:</p>
+        <ul>
+            <li>Die Frage-ID (z. B. "01-01")</li>
+            <li>Die Sternwerte (1–5) für hilfreich, anliegen und vertrauen</li>
+            <li>Das Datum der Bewertung (nur Tag, keine Uhrzeit)</li>
+        </ul>
+        <p>Es werden <strong>keine</strong> personenbezogenen Daten gespeichert (keine IP-Adresse, kein User-Agent, keine Cookies).</p>
+        
+        <h3>Speicherort</h3>
+        <p>Die Bewertungsdaten werden in einem privaten GitHub-Repository gespeichert (GitHub Inc., USA). Sie werden ausschließlich für die Evaluation des Studienprojekts "CampusLotse" genutzt.</p>
+        
+        <h3>Browser-Speicherung</h3>
+        <p>Im Browser (localStorage) wird nur gespeichert, welche Fragen du bereits bewertet hast. Damit verhindern wir, dass du dieselbe Frage doppelt bewerten kannst. Diese Daten bleiben nur auf deinem Gerät gespeichert und werden nicht an uns übertragen.</p>
+        
+        <h3>Aktualisierung</h3>
+        <p>Diese Datenschutzerklärung wird derzeit erstellt.</p>
     </div>
 </section>
 {% endblock %}

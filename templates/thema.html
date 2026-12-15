@@ -1,5 +1,5 @@
 <!-- templates/thema.html -->
-<!-- CampusLotse – Einzelnes Thema (Bauschritt 4: Quellen-Katalog und Suche) -->
+<!-- CampusLotse – Einzelnes Thema (Bauschritt 5: Bewertungssystem) -->
 
 {% extends "base.html" %}
 
@@ -61,13 +61,13 @@
                                 <ul>
                                     {% for punkt in block.punkte %}
                                     <li>{{ punkt }}</li>
-                                    {% endfor %}
+                                {% endfor %}
                                 </ul>
                                 {% elif block.typ == 'nummeriert' %}
                                 <ol>
                                     {% for punkt in block.punkte %}
                                     <li>{{ punkt }}</li>
-                                    {% endfor %}
+                                {% endfor %}
                                 </ol>
                                 {% elif block.typ == 'zwischenueberschrift' %}
                                 <h4>{{ block.text }}</h4>
@@ -108,6 +108,50 @@
                         <p><strong>Offen:</strong> {{ frage.offene_punkte }}</p>
                     </div>
                     {% endif %}
+
+                    {# BEWERTUNGSBLOCK (Bauschritt 5) #}
+                    <div class="bewertung-block" data-frage-id="{{ frage.id }}" data-kurzname="{{ kurzname }}">
+                        <h4 class="bewertung-ueberschrift">Wie fandest du diese Antwort?</h4>
+                        
+                        <div class="bewertung-fragen">
+                            <div class="bewertung-einzel">
+                                <label for="bewertung-hilfreich-{{ frage.id }}">Wie hilfreich war die Antwort insgesamt?</label>
+                                <div class="sterne" role="radiogroup" aria-label="Wie hilfreich war die Antwort insgesamt?">
+                                    {% for i in range(1, 6) %}
+                                    <input type="radio" id="bewertung-hilfreich-{{ frage.id }}-{{ i }}" name="hilfreich-{{ frage.id }}" value="{{ i }}" aria-label="{{ i }} Sterne">
+                                    <label for="bewertung-hilfreich-{{ frage.id }}-{{ i }}" class="stern-label" aria-hidden="true">★</label>
+                                    {% endfor %}
+                                </div>
+                                <p class="sterne-hilfe">1 = gar nicht, 5 = voll und ganz</p>
+                            </div>
+                            
+                            <div class="bewertung-einzel">
+                                <label for="bewertung-anliegen-{{ frage.id }}">Wie gut wurde dein Anliegen gelöst?</label>
+                                <div class="sterne" role="radiogroup" aria-label="Wie gut wurde dein Anliegen gelöst?">
+                                    {% for i in range(1, 6) %}
+                                    <input type="radio" id="bewertung-anliegen-{{ frage.id }}-{{ i }}" name="anliegen-{{ frage.id }}" value="{{ i }}" aria-label="{{ i }} Sterne">
+                                    <label for="bewertung-anliegen-{{ frage.id }}-{{ i }}" class="stern-label" aria-hidden="true">★</label>
+                                    {% endfor %}
+                                </div>
+                                <p class="sterne-hilfe">1 = gar nicht, 5 = voll und ganz</p>
+                            </div>
+                            
+                            <div class="bewertung-einzel">
+                                <label for="bewertung-vertrauen-{{ frage.id }}">Wie sehr vertraust du der Antwort?</label>
+                                <div class="sterne" role="radiogroup" aria-label="Wie sehr vertraust du der Antwort?">
+                                    {% for i in range(1, 6) %}
+                                    <input type="radio" id="bewertung-vertrauen-{{ frage.id }}-{{ i }}" name="vertrauen-{{ frage.id }}" value="{{ i }}" aria-label="{{ i }} Sterne">
+                                    <label for="bewertung-vertrauen-{{ frage.id }}-{{ i }}" class="stern-label" aria-hidden="true">★</label>
+                                    {% endfor %}
+                                </div>
+                                <p class="sterne-hilfe">1 = gar nicht, 5 = voll und ganz</p>
+                            </div>
+                        </div>
+                        
+                        <button type="button" class="bewertung-absenden" data-frage-id="{{ frage.id }}">Bewertung abschicken</button>
+                        
+                        <div class="bewertung-ergebnis" style="display: none;"></div>
+                    </div>
                 </div>
             </article>
             {% endfor %}
@@ -133,5 +177,97 @@ function toggleFrage(button) {
     inhalt.hidden = isExpanded;
     icon.textContent = isExpanded ? '+' : '−';
 }
+
+// Bewertungslogik
+document.addEventListener('DOMContentLoaded', function() {
+    const bewertungBlöcke = document.querySelectorAll('.bewertung-block');
+    
+    bewertungBlöcke.forEach(block => {
+        const frageId = block.dataset.frageId;
+        const kurzname = block.dataset.kurzname;
+        const absendenBtn = block.querySelector('.bewertung-absenden');
+        const ergebnisDiv = block.querySelector('.bewertung-ergebnis');
+        
+        // Prüfen, ob bereits bewertet (localStorage)
+        try {
+            const bewerteteFragen = JSON.parse(localStorage.getItem('campuslotse_bewertungen') || '[]');
+            if (bewerteteFragen.includes(frageId)) {
+                block.style.display = 'none';
+                return;
+            }
+        } catch (e) {
+            // localStorage nicht verfügbar – ignorieren
+        }
+        
+        // Absenden-Button
+        absendenBtn.addEventListener('click', function() {
+            // Werte sammeln
+            const hilfreich = document.querySelector(`input[name="hilfreich-${frageId}"]:checked`)?.value || '';
+            const anliegen = document.querySelector(`input[name="anliegen-${frageId}"]:checked`)?.value || '';
+            const vertrauen = document.querySelector(`input[name="vertrauen-${frageId}"]:checked`)?.value || '';
+            
+            if (!hilfreich && !anliegen && !vertrauen) {
+                ergebnisDiv.textContent = 'Bitte wähle mindestens eine Bewertung aus.';
+                ergebnisDiv.style.color = '#d32f2f';
+                ergebnisDiv.style.display = 'block';
+                return;
+            }
+            
+            // JSON-Daten
+            const daten = {
+                frage_id: frageId,
+                kurzname: kurzname,
+                hilfreich: hilfreich,
+                anliegen: anliegen,
+                vertrauen: vertrauen
+            };
+            
+            // Fetch
+            fetch('/bewertung', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(daten)
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.ok) {
+                    // Erfolg
+                    ergebnisDiv.textContent = 'Danke für deine Bewertung!';
+                    ergebnisDiv.style.color = '#27ae60';
+                    ergebnisDiv.style.display = 'block';
+                    
+                    // Block ausblenden
+                    setTimeout(() => {
+                        block.style.display = 'none';
+                        
+                        // In localStorage merken
+                        try {
+                            const bewerteteFragen = JSON.parse(localStorage.getItem('campuslotse_bewertungen') || '[]');
+                            if (!bewerteteFragen.includes(frageId)) {
+                                bewerteteFragen.push(frageId);
+                                localStorage.setItem('campuslotse_bewertungen', JSON.stringify(bewerteteFragen));
+                            }
+                        } catch (e) {
+                            // localStorage nicht verfügbar – ignorieren
+                        }
+                    }, 2000);
+                } else {
+                    // Fehler
+                    ergebnisDiv.textContent = 'Speichern hat gerade nicht geklappt.';
+                    ergebnisDiv.style.color = '#d32f2f';
+                    ergebnisDiv.style.display = 'block';
+                }
+            })
+            .catch(() => {
+                // Netzwerkfehler
+                ergebnisDiv.textContent = 'Speichern hat gerade nicht geklappt.';
+                ergebnisDiv.style.color = '#d32f2f';
+                ergebnisDiv.style.display = 'block';
+            });
+        });
+    });
+});
 </script>
 {% endblock %}
