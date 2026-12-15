@@ -1,9 +1,10 @@
 # app.py
-# CampusLotse – Hauptanwendung (Bauschritt 4: Quellen-Katalog und Suche)
+# CampusLotse – Hauptanwendung (Bauschritt 5: Bewertungssystem)
 
-from flask import Flask, render_template, request, abort
+from flask import Flask, render_template, request, abort, jsonify
 import config
 from wissensbasis import alle_fragen, quellen_katalog, suche, lade_json_datei
+from bewertung import pruefe_eingabe, speichere_bewertung
 
 app = Flask(__name__)
 app.config['SECRET_KEY'] = config.FLASK_SECRET_KEY
@@ -103,6 +104,27 @@ def suche_route():
     suchbegriff = request.args.get('q', '').strip()
     treffer = suche(suchbegriff)
     return render_template('suche.html', suchbegriff=suchbegriff, treffer=treffer)
+
+# Route für Bewertung (POST)
+@app.route('/bewertung', methods=['POST'])
+def bewertung():
+    """Speichert eine Bewertung."""
+    # JSON-Daten auslesen
+    daten = request.get_json()
+
+    if not daten:
+        return jsonify({"ok": False, "fehler": "Keine JSON-Daten empfangen"}), 400
+
+    # Eingabe prüfen
+    ok, ergebnis = pruefe_eingabe(daten)
+    if not ok:
+        return jsonify({"ok": False, "fehler": ergebnis}), 400
+
+    # Bewertung speichern
+    if not speichere_bewertung(ergebnis):
+        return jsonify({"ok": False, "fehler": "Speichern ist fehlgeschlagen"}), 503
+
+    return jsonify({"ok": True})
 
 # 404-Fehlerbehandlung
 @app.errorhandler(404)
