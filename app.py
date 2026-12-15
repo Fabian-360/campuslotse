@@ -7,10 +7,16 @@ import uuid
 from wissensbasis import alle_fragen, quellen_katalog, suche, lade_json_datei
 from bewertung import pruefe_eingabe, speichere_bewertung
 import ki  # Import für KI-Funktionen
+import projekt  # Import für Projekt-Blueprint
 
 app = Flask(__name__)
 app.config['SECRET_KEY'] = config.FLASK_SECRET_KEY
 app.config['DEBUG'] = config.FLASK_DEBUG
+
+# Session-Cookie Einstellungen (Bauschritt 9–11)
+app.config['SESSION_COOKIE_SAMESITE'] = 'Lax'
+app.config['SESSION_COOKIE_SECURE'] = True
+app.config['SESSION_COOKIE_HTTPONLY'] = True
 
 # ZENTRALE THEMEN-LISTE – nur HIER definieren!
 THEMEN = [
@@ -26,6 +32,9 @@ THEMEN = [
     ("Persönliche und soziale Herausforderungen", "soziales"),
     ("Campus und Orientierung", "campus"),
 ]
+
+# Blueprint registrieren
+app.register_blueprint(projekt.projekt_bp)
 
 # Route für die Startseite
 @app.route('/')
