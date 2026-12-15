@@ -1,5 +1,5 @@
 # app.py
-# CampusLotse – Hauptanwendung (Bauschritt 6: KI-Assistent mit SAIA-Anbindung)
+# CampusLotse – Hauptanwendung (Bauschritt 7: Chat mit Verlauf und autom. Hinweisen)
 
 from flask import Flask, render_template, request, abort, jsonify
 import config
@@ -85,7 +85,7 @@ def ki_assistent():
 def ki_frage():
     """
     POST /ki-assistent/frage
-    Nimmt JSON {"frage": "..."} an.
+    Nimmt JSON {"frage": "...", "verlauf": [...]} an.
     Gibt JSON {"ok": true/false, "antwort": "...", "krise": true/false, ...} zurück.
     """
     # JSON-Daten auslesen
@@ -102,16 +102,39 @@ def ki_frage():
     if len(frage) > 500:
         return jsonify({"ok": False, "fehler": "Frage ist zu lang (max. 500 Zeichen)"}), 400
 
-    # 1. Krise prüfen (vor der KI-Anfrage)
+    # 1. Verlauf prüfen (Bauschritt 7, A2)
+    # Muss Liste sein, höchstens 3 Einträge, frage je höchstens 500 Zeichen, antwort je höchstens 2000 Zeichen
+    verlauf = daten.get('verlauf', [])
+    if not isinstance(verlauf, list):
+        verlauf = []
+    else:
+        # Max 3 Einträge
+        verlauf = verlauf[:3]
+        # Jeden Eintrag prüfen
+        verlauf_geprueft = []
+        for eintrag in verlauf:
+            if isinstance(eintrag, dict):
+                frage_eintrag = eintrag.get('frage', '')
+                antwort_eintrag = eintrag.get('antwort', '')
+                if isinstance(frage_eintrag, str) and len(frage_eintrag) <= 500 and \
+                   isinstance(antwort_eintrag, str) and len(antwort_eintrag) <= 2000:
+                    verlauf_geprueft.append({
+                        'frage': frage_eintrag,
+                        'antwort': antwort_eintrag
+                    })
+        verlauf = verlauf_geprueft
+
+    # 2. Krise prüfen (vor der KI-Anfrage)
     ist_krise = ki.krise_erkannt(frage)
 
-    # 2. Kontext finden
-    kontext = ki.finde_kontext(frage)
+    # 3. Kontext finden (mit letzter Frage für Nachfragen)
+    letzte_frage = verlauf[-1]['frage'] if verlauf else None
+    kontext = ki.finde_kontext(frage, letzte_frage)
 
-    # 3. KI fragen
-    ergebnis = ki.frage_ki(frage, kontext)
+    # 4. KI fragen (mit Verlauf)
+    ergebnis = ki.frage_ki(frage, kontext, verlauf)
 
-    # 4. Ergebnis prüfen
+    # 5. Ergebnis prüfen
     if ergebnis:
         ergebnis = ki.pruefe_ki_ergebnis(ergebnis, kontext)
     else:
@@ -129,7 +152,7 @@ def ki_frage():
                 "fehler": "KI ist gerade nicht erreichbar."
             }), 503
 
-    # 5. Speichern (nur wenn keine Krise erkannt wurde)
+    # 6. Speichern (nur wenn keine Krise erkannt wurde)
     antwort_id = None
     if not ist_krise and ergebnis:
         # UUID für antwort_id erzeugen
@@ -152,7 +175,7 @@ def ki_frage():
         # Speichern
         ki.speichere_anfrage(datensatz)
 
-    # 6. Links für verwendete_ids erstellen
+    # 7. Links für verwendete_ids erstellen
     links = []
     for id in ergebnis['verwendete_ids']:
         # Finde die Frage in kontext
@@ -165,13 +188,26 @@ def ki_frage():
                 })
                 break
 
+    # 8. Automatische Hinweise bestimmen (Bauschritt 7, C7)
+    ohne_quelle = False
+    if not ergebnis['rueckfrage'] and len(ergebnis['verwendete_ids']) == 0:
+        ohne_quelle = True
+
+    gesundheit = ki.hat_gesundheitsbegriffe(frage)
+
+    ort = ki.hat_ortsbegriffe(frage, ergebnis['themen'])
+
     # Antwort zurückgeben
     return jsonify({
         "ok": True,
         "antwort": ergebnis['antwort'],
         "krise": ist_krise,
         "antwort_id": antwort_id,
-        "links": links
+        "links": links,
+        "rueckfrage": ergebnis['rueckfrage'],
+        "ohne_quelle": ohne_quelle,
+        "gesundheit": gesundheit,
+        "ort": ort
     })
 
 # Route für Impressum

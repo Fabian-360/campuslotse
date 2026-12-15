@@ -1,5 +1,5 @@
 # ki.py
-# CampusLotse – KI-Assistent (Bauschritt 6)
+# CampusLotse – KI-Assistent (Bauschritt 7)
 # Anbindung an SAIA API der GWDG
 
 import json
@@ -31,12 +31,33 @@ KRISEN_BEGRIFFE = [
     "will sterben", "hoffnungslos"
 ]
 
+# Gesundheitsbegriffe für automatische Erkennung (Bauschritt 7)
+# Liste von Begriffen, die auf gesundheitliche Beschwerden hinweisen
+# Teilstring-Suche, aber mit Ausnahmeliste für Fehlalarme
+GESUNDHEIT_BEGRIFFE = [
+    "schmerz", "krank", "fieber", "arzt", "ärztin", "medikament", "übelkeit",
+    "verletzt", "allergie", "symptom", "erkältung", "grippe", "corona"
+]
+
+# Ausnahmen für Gesundheitsbegriffe (Fehlalarme vermeiden)
+GESUNDHEIT_AUSNAHMEN = [
+    "krankenversicherung", "krankenversichert", "krankenkasse"
+]
+
+# Ortswörter/Begriffe für automatische Erkennung (Bauschritt 7)
+# Liste von Begriffen, die auf Standort- oder Campus-Fragen hinweisen
+# Wortanfang-Suche für Einzelwörter, Teilstring-Suche für mehrwortige Begriffe
+ORT_BEGRIFFE = [
+    "gebäude", "raum", "hörsaal", "wo ist", "wo finde", "lageplan", "anfahrt",
+    "anreise", "bus", "bahnhof", "parkplatz", "weg zu", "wie komme"
+]
+
 # SAIA API Konfiguration
 SAIA_BASE_URL = "https://chat-ai.academiccloud.de/v1"
 SAIA_MODELL_DEFAULT = "qwen3-30b-a3b-instruct-2507"
 
-# System-Anweisung für die KI
-SYSTEM_ANWEISUNG = """Du bist CampusLotse, ein Assistent für Studierende der Leuphana Universität Lüneburg. Du antwortest ausschließlich auf Grundlage der mitgelieferten geprüften Einträge. Erfinde keine Fakten, Fristen, Beträge, Telefonnummern oder Links. Wenn die Einträge die Frage nicht beantworten, sag das ehrlich und empfiehl das Infoportal der Leuphana oder die passende Beratungsstelle aus den Einträgen. Antworte auf Deutsch, in Du-Form, freundlich, klar und kurz (höchstens 150 Wörter), als reiner Text ohne Markdown. Wenn jemand von einer Krise, Suizidgedanken oder Selbstverletzung schreibt: Reagiere einfühlsam, nenne die TelefonSeelsorge (0800 111 0 111 oder 0800 111 0 222, kostenlos, rund um die Uhr), bei akuter Gefahr den Notruf 112 und die Psychologische Beratung des Studierendenwerks. Erstelle zusätzlich eine anonyme Zusammenfassung: themen (nur aus der vorgegebenen Liste), höchstens 3 kurze neutrale stichworte und eine neutral formulierte kernfrage. Die Zusammenfassung darf KEINE persönlichen Angaben enthalten. Gib NUR dieses JSON zurück: {"antwort": "...", "verwendete_ids": [...], "themen": [...], "stichworte": [...], "kernfrage": "..."}"""
+# System-Anweisung für die KI (Bauschritt 7 erweitert)
+SYSTEM_ANWEISUNG = """Du bist CampusLotse, ein Assistent für Studierende der Leuphana Universität Lüneburg. Du antwortest ausschließlich auf Grundlage der mitgelieferten geprüften Einträge. Erfinde keine Fakten, Fristen, Beträge, Telefonnummern oder Links. Wenn die Einträge die Frage nicht beantworten, sag das ehrlich und empfiehl das Infoportal der Leuphana oder die passende Beratungsstelle aus den Einträgen. Antworte auf Deutsch, in Du-Form, freundlich, klar und kurz (höchstens 200 Wörter), als reiner Text ohne Markdown. Wenn die Frage unklar ist oder mehrere Dinge gemeint sein können, stelle EINE kurze Rückfrage statt zu raten. Bei Abläufen verwende nummerierte Schritte als Text (1. ..., 2. ..., ...). Fragen außerhalb von Studium und Campus (z. B. Gesundheit, Rechtsfragen) beantworte nicht inhaltlich, sondern verweise freundlich auf passende Stellen (bei Gesundheit: Arzt bzw. ärztlicher Bereitschaftsdienst 116 117, bei Notfall 112). Wenn jemand von einer Krise, Suizidgedanken oder Selbstverletzung schreibt: Reagiere einfühlsam, nenne die TelefonSeelsorge (0800 111 0 111 oder 0800 111 0 222, kostenlos, rund um die Uhr), bei akuter Gefahr den Notruf 112 und die Psychologische Beratung des Studierendenwerks. Erstelle zusätzlich eine anonyme Zusammenfassung: themen (nur aus der vorgegebenen Liste), höchstens 3 kurze neutrale stichworte und eine neutrale kernfrage. Die Zusammenfassung darf KEINE persönlichen Angaben enthalten. Gib NUR dieses JSON zurück: {"antwort": "...", "verwendete_ids": [...], "themen": [...], "stichworte": [...], "kernfrage": "...", "rueckfrage": true/false}"""
 
 # Gültige Themen-Kurznamen
 GUELTIGE_THEMEN = [
@@ -51,10 +72,59 @@ def wort_stamm(wort, laenge=6):
     """
     return wort[:laenge] if len(wort) >= laenge else wort
 
-def finde_kontext(frage):
+def ist_wort_anfang(text, begriff):
+    """
+    Prüft, ob 'begriff' als Wortanfang in 'text' vorkommt.
+    Nur bei mehrwortigen Begriffen (wie "wo ist") wird Teilstring-Suche verwendet.
+    """
+    if " " in begriff:
+        # Mehrwortiger Begriff: Teilstring-Suche
+        return begriff in text
+    else:
+        # Einwortiger Begriff: Wortanfang-Suche
+        # Text in Wörter zerlegen
+        worte = re.sub(r'[^\w\s]', '', text.lower()).split()
+        for w in worte:
+            if w.startswith(begriff):
+                return True
+        return False
+
+def hat_gesundheitsbegriffe(text):
+    """
+    Prüft, ob die Frage Gesundheitsbegriffe enthält.
+    True, wenn mindestens ein Begriff aus GESUNDHEIT_BEGRIFFE als Teilstring vorkommt.
+    Ausnahmen aus GESUNDHEIT_AUSNAHMEN werden vor der Prüfung entfernt.
+    """
+    text = text.lower()
+    # Ausnahmen entfernen
+    for ausnahme in GESUNDHEIT_AUSNAHMEN:
+        text = text.replace(ausnahme, " ")
+    # Prüfen auf Gesundheitsbegriffe
+    for begriff in GESUNDHEIT_BEGRIFFE:
+        if begriff in text:
+            return True
+    return False
+
+def hat_ortsbegriffe(text, themen):
+    """
+    Prüft, ob die Frage Ortswörter enthält oder "campus" in themen ist.
+    True, wenn mindestens ein Begriff aus ORT_BEGRIFFE als Wortanfang vorkommt
+    oder "campus" in der themen-Liste ist.
+    """
+    text = text.lower()
+    for begriff in ORT_BEGRIFFE:
+        if ist_wort_anfang(text, begriff):
+            return True
+    if "campus" in themen:
+        return True
+    return False
+
+def finde_kontext(frage, letzte_frage=None):
     """
     Finde passende Fragen aus der Wissensbasis für die gegebene Frage.
     Verwendet Wortstamm-Vergleich (erste 6 Buchstaben) für bessere Treffer.
+    Wenn letzte_frage angegeben ist, wird diese auch in die Suche einbezogen,
+    damit Nachfragen wie "Und wann hat das offen?" passende Einträge finden.
     """
     # Frage bereinigen
     frage = frage.lower()
@@ -66,6 +136,15 @@ def finde_kontext(frage):
     for w in worte:
         if w not in FUELLWOERTER and len(w) >= 4:
             relevante_staemme.add(wort_stamm(w))
+    
+    # Wenn letzte Frage vorhanden ist, auch deren Stämme hinzufügen
+    if letzte_frage:
+        letzte_frage = letzte_frage.lower()
+        letzte_frage = re.sub(r'[^\w\s]', '', letzte_frage)
+        letzte_worte = letzte_frage.split()
+        for w in letzte_worte:
+            if w not in FUELLWOERTER and len(w) >= 4:
+                relevante_staemme.add(wort_stamm(w))
     
     if not relevante_staemme:
         return []
@@ -113,12 +192,14 @@ def krise_erkannt(text):
             return True
     return False
 
-def frage_ki(frage, kontext):
+def frage_ki(frage, kontext, verlauf=None):
     """
     Fragt die SAIA API an.
     Gibt bei Erfolg ein dict zurück:
-      {antwort, verwendete_ids, themen, stichworte, kernfrage}
+      {antwort, verwendete_ids, themen, stichworte, kernfrage, rueckfrage}
     Bei Fehler: None
+    
+    verlauf: Liste von dicts mit "frage" und "antwort" für die letzten 3 Wechsel
     """
     # Kontext als Text vorbereiten
     kontext_text = ""
@@ -135,6 +216,14 @@ def frage_ki(frage, kontext):
         kontext_text += f"Antwort: {antwort_text}\n"
         kontext_text += f"Quellen: {[q.get('titel', '') for q in f.get('quellen', [])]}\n\n"
     
+    # Verlauf als vorherige user/assistant-Nachrichten vorbereiten (nur Antworttexte)
+    verlauf_nachrichten = []
+    if verlauf and isinstance(verlauf, list):
+        for eintrag in verlauf:
+            if isinstance(eintrag, dict) and 'frage' in eintrag and 'antwort' in eintrag:
+                verlauf_nachrichten.append({"role": "user", "content": eintrag['frage']})
+                verlauf_nachrichten.append({"role": "assistant", "content": eintrag['antwort']})
+    
     # API-Key aus Umgebungsvariablen
     api_key = os.getenv('SAIA_API_KEY')
     if not api_key:
@@ -147,12 +236,13 @@ def frage_ki(frage, kontext):
     prompt = f"Frage: {frage}\n\nGeprüfte Einträge:\n{kontext_text}"
     
     # Request vorbereiten
+    messages = [{"role": "system", "content": SYSTEM_ANWEISUNG}]
+    messages.extend(verlauf_nachrichten)
+    messages.append({"role": "user", "content": prompt})
+    
     data = {
         "model": modell,
-        "messages": [
-            {"role": "system", "content": SYSTEM_ANWEISUNG},
-            {"role": "user", "content": prompt}
-        ],
+        "messages": messages,
         "temperature": 0.2
     }
     
@@ -179,12 +269,16 @@ def frage_ki(frage, kontext):
                 json_str = json_match.group(0)
                 try:
                     ergebnis = json.loads(json_str)
+                    # rueckfrage: nur True, wenn Wert True ist (nicht bool("false"))
+                    rueckfrage_wert = ergebnis.get('rueckfrage', False)
+                    rueckfrage = rueckfrage_wert is True
                     return {
                         'antwort': ergebnis.get('antwort', ''),
                         'verwendete_ids': ergebnis.get('verwendete_ids', []),
                         'themen': ergebnis.get('themen', []),
                         'stichworte': ergebnis.get('stichworte', []),
-                        'kernfrage': ergebnis.get('kernfrage', '')
+                        'kernfrage': ergebnis.get('kernfrage', ''),
+                        'rueckfrage': rueckfrage
                     }
                 except json.JSONDecodeError:
                     return None
@@ -240,12 +334,18 @@ def pruefe_ki_ergebnis(ergebnis, kontext):
     if len(kernfrage) > 200:
         kernfrage = kernfrage[:200]
     
+    # rueckfrage: bool, nur True wenn Wert True ist
+    rueckfrage = ergebnis.get('rueckfrage', False)
+    if rueckfrage is not True:
+        rueckfrage = False
+    
     return {
         'antwort': antwort,
         'verwendete_ids': verwendete_ids,
         'themen': themen,
         'stichworte': stichworte,
-        'kernfrage': kernfrage
+        'kernfrage': kernfrage,
+        'rueckfrage': rueckfrage
     }
 
 def speichere_anfrage(datensatz):
