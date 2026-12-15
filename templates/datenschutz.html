@@ -1,5 +1,5 @@
 <!-- templates/datenschutz.html -->
-<!-- CampusLotse – Datenschutz (Bauschritt 5: Bewertungssystem) -->
+<!-- CampusLotse – Datenschutz (Bauschritt 6: KI-Assistent) -->
 
 {% extends "base.html" %}
 
@@ -10,10 +10,21 @@
     <div class="container">
         <h2>Datenschutzerklärung</h2>
         
+        <h3 id="ki-assistent">KI-Assistent</h3>
+        <p>Wenn du den KI-Assistenten nutzt, geschieht Folgendes:</p>
+        <ul>
+            <li>Deine Frage wird an die KI der GWDG (Gesellschaft für wissenschaftliche Datenverarbeitung mbH Göttingen) über die Academic-Cloud-KI-Schnittstelle gesendet. Dort werden ausschließlich Open-Weight-Modelle auf GWDG-Servern verwendet.</li>
+            <li>Die Originalfrage und die KI-Antwort werden von uns <strong>nicht</strong> gespeichert.</li>
+            <li>Es wird nur eine von der KI erzeugte anonyme Zusammenfassung gespeichert: Themen (aus einer festen Liste), bis zu 3 neutrale Stichworte und eine neutrale Kernfrage. Diese Daten werden in einem privaten GitHub-Repository gespeichert.</li>
+            <li>Bei erkannten Krisenbegriffen (z. B. Suizidgedanken) wird <strong>gar nichts</strong> gespeichert.</li>
+            <li>Bitte gib keine persönlichen Daten wie Name, Matrikelnummer oder Gesundheitsdetails ein.</li>
+        </ul>
+        <p>Der Zweck der Speicherung ist ausschließlich die Evaluation des Studienprojekts "CampusLotse".</p>
+        
         <h3>Datenverarbeitung bei Bewertungen</h3>
         <p>Wenn du eine Antwort bewertest, speichern wir folgende Daten:</p>
         <ul>
-            <li>Die Frage-ID (z. B. "01-01")</li>
+            <li>Die Frage-ID (z. B. "01-01") oder die Antwort-ID (KI-Antworten)</li>
             <li>Die Sternwerte (1–5) für hilfreich, anliegen und vertrauen</li>
             <li>Das Datum der Bewertung (nur Tag, keine Uhrzeit)</li>
         </ul>
@@ -26,7 +37,7 @@
         <p>Im Browser (localStorage) wird nur gespeichert, welche Fragen du bereits bewertet hast. Damit verhindern wir, dass du dieselbe Frage doppelt bewerten kannst. Diese Daten bleiben nur auf deinem Gerät gespeichert und werden nicht an uns übertragen.</p>
         
         <h3>Aktualisierung</h3>
-        <p>Diese Datenschutzerklärung wird derzeit erstellt.</p>
+        <p>Diese Datenschutzerklärung wurde zuletzt am 15.12.2026 aktualisiert.</p>
     </div>
 </section>
 {% endblock %}

@@ -1,5 +1,5 @@
 <!-- templates/ki-assistent.html -->
-<!-- CampusLotse – KI-Assistent (Bauschritt 2) -->
+<!-- CampusLotse – KI-Assistent (Bauschritt 6: KI mit SAIA-Anbindung) -->
 
 {% extends "base.html" %}
 
@@ -9,8 +9,256 @@
 <section class="page-content">
     <div class="container">
         <h2>KI-Assistent</h2>
-        <p>Der KI-Assistent ist noch in Entwicklung.</p>
-        <p>Er wird in Bauschritt 6 mit der SAIA API der GWDG integriert.</p>
+        <p>Stelle eine Frage zu deinem Studium an der Leuphana. Die KI antwortet ausschließlich auf Grundlage unserer geprüften Einträge.</p>
+        
+        <form id="ki-frage-form" class="ki-frage-form">
+            <label for="ki-frage-input" class="ki-frage-label">Deine Frage:</label>
+            <textarea id="ki-frage-input" name="frage" maxlength="500" rows="4" placeholder="z. B. Wie melde ich mich für Prüfungen an?" required></textarea>
+            <div class="ki-zeichenzaehler">
+                <span id="ki-zeichenanzahl">0</span> / 500 Zeichen
+            </div>
+            <button type="submit" id="ki-absenden-btn" class="btn btn-primary">Frage stellen</button>
+        </form>
+        
+        <details class="ki-hinweis-details">
+            <summary>ℹ️ Wie wir deine Frage verarbeiten</summary>
+            <div class="ki-hinweis-inhalt">
+                <p>Deine Frage wird an die KI der GWDG (Gesellschaft für wissenschaftliche Datenverarbeitung mbH Göttingen) geschickt. Wir speichern deine Frage nicht, nur eine anonyme Zusammenfassung (Thema und Stichworte) für unsere Projektauswertung. Bitte gib keine persönlichen Daten wie Name oder Matrikelnummer ein.</p>
+                <p><a href="{{ url_for('datenschutz') }}#ki-assistent">Mehr dazu im Datenschutz</a></p>
+            </div>
+        </details>
+        
+        <div id="ki-status" class="ki-status" style="display: none;"></div>
+        
+        <div id="ki-ergebnis" class="ki-ergebnis" style="display: none;">
+            <h3>Antwort der KI:</h3>
+            <div id="ki-antwort-text" class="ki-antwort-text"></div>
+            
+            <h4>Passende geprüfte Antworten:</h4>
+            <ul id="ki-links-liste" class="ki-links-liste"></ul>
+            
+            <p class="ki-hinweis-fehler">KI-Antworten können Fehler enthalten. Prüfe wichtige Infos in den verlinkten geprüften Antworten.</p>
+            
+            <div id="ki-bewertung-block" class="bewertung-block" style="display: none;" data-antwort-id="">
+                <h4 class="bewertung-ueberschrift">Wie fandest du diese KI-Antwort?</h4>
+                
+                <div class="bewertung-fragen">
+                    <div class="bewertung-einzel">
+                        <label for="bewertung-hilfreich-ki">Wie hilfreich war die Antwort insgesamt?</label>
+                        <div class="sterne" role="radiogroup" aria-label="Wie hilfreich war die Antwort insgesamt?">
+                            {% for i in range(1, 6) %}
+                            <input type="radio" id="bewertung-hilfreich-ki-{{ i }}" name="hilfreich-ki" value="{{ i }}" aria-label="{{ i }} Sterne">
+                            <label for="bewertung-hilfreich-ki-{{ i }}" class="stern-label" aria-hidden="true">★</label>
+                            {% endfor %}
+                        </div>
+                        <p class="sterne-hilfe">1 = gar nicht, 5 = voll und ganz</p>
+                    </div>
+                    
+                    <div class="bewertung-einzel">
+                        <label for="bewertung-anliegen-ki">Wie gut wurde dein Anliegen gelöst?</label>
+                        <div class="sterne" role="radiogroup" aria-label="Wie gut wurde dein Anliegen gelöst?">
+                            {% for i in range(1, 6) %}
+                            <input type="radio" id="bewertung-anliegen-ki-{{ i }}" name="anliegen-ki" value="{{ i }}" aria-label="{{ i }} Sterne">
+                            <label for="bewertung-anliegen-ki-{{ i }}" class="stern-label" aria-hidden="true">★</label>
+                            {% endfor %}
+                        </div>
+                        <p class="sterne-hilfe">1 = gar nicht, 5 = voll und ganz</p>
+                    </div>
+                    
+                    <div class="bewertung-einzel">
+                        <label for="bewertung-vertrauen-ki">Wie sehr vertraust du der Antwort?</label>
+                        <div class="sterne" role="radiogroup" aria-label="Wie sehr vertraust du der Antwort?">
+                            {% for i in range(1, 6) %}
+                            <input type="radio" id="bewertung-vertrauen-ki-{{ i }}" name="vertrauen-ki" value="{{ i }}" aria-label="{{ i }} Sterne">
+                            <label for="bewertung-vertrauen-ki-{{ i }}" class="stern-label" aria-hidden="true">★</label>
+                            {% endfor %}
+                        </div>
+                        <p class="sterne-hilfe">1 = gar nicht, 5 = voll und ganz</p>
+                    </div>
+                </div>
+                
+                <button type="button" class="bewertung-absenden" id="ki-bewertung-absenden">Bewertung abschicken</button>
+                
+                <div class="bewertung-ergebnis" id="ki-bewertung-ergebnis" style="display: none;"></div>
+            </div>
+        </div>
+        
+        <div id="ki-krise-kasten" class="ki-krise-kasten" style="display: none;">
+            <h3>Du bist nicht allein.</h3>
+            <p>TelefonSeelsorge: <a href="tel:08001110111">0800 111 0 111</a> oder <a href="tel:08001110222">0800 111 0 222</a> (kostenlos, rund um die Uhr).</p>
+            <p>Bei akuter Gefahr: <a href="tel:112">Notruf 112</a>.</p>
+            <p>Psychologische Beratung des Studierendenwerks OstNiedersachsen:</p>
+            <p><a href="https://stw-on.de/lüneburg/beratung/pbs" target="_blank">https://stw-on.de/lüneburg/beratung/pbs</a></p>
+        </div>
     </div>
 </section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('ki-frage-form');
+    const input = document.getElementById('ki-frage-input');
+    const zeichenzaehler = document.getElementById('ki-zeichenanzahl');
+    const absendenBtn = document.getElementById('ki-absenden-btn');
+    const statusDiv = document.getElementById('ki-status');
+    const ergebnisDiv = document.getElementById('ki-ergebnis');
+    const antwortTextDiv = document.getElementById('ki-antwort-text');
+    const linksListe = document.getElementById('ki-links-liste');
+    const kriseKasten = document.getElementById('ki-krise-kasten');
+    const bewertungBlock = document.getElementById('ki-bewertung-block');
+    const bewertungAbsendenBtn = document.getElementById('ki-bewertung-absenden');
+    const bewertungErgebnis = document.getElementById('ki-bewertung-ergebnis');
+    
+    // Zeichenzähler
+    input.addEventListener('input', function() {
+        zeichenzaehler.textContent = this.value.length;
+    });
+    
+    // Formular absenden
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const frage = input.value.trim();
+        if (!frage) {
+            statusDiv.textContent = 'Bitte gib eine Frage ein.';
+            statusDiv.style.color = '#d32f2f';
+            statusDiv.style.display = 'block';
+            return;
+        }
+        
+        // UI vorbereiten
+        absendenBtn.disabled = true;
+        absendenBtn.textContent = 'Die KI sucht in unseren geprüften Antworten … das kann bis zu 30 Sekunden dauern.';
+        statusDiv.style.display = 'none';
+        ergebnisDiv.style.display = 'none';
+        kriseKasten.style.display = 'none';
+        bewertungBlock.style.display = 'none';
+        bewertungErgebnis.style.display = 'none';
+        
+        // Radio-Buttons im Bewertungsblock zurücksetzen
+        const radioButtons = bewertungBlock.querySelectorAll('input[type="radio"]');
+        radioButtons.forEach(radio => {
+            radio.checked = false;
+        });
+        
+        // Fetch
+        fetch('/ki-assistent/frage', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({ frage: frage })
+        })
+        .then(response => response.json())
+        .then(data => {
+            // Button wieder aktivieren
+            absendenBtn.disabled = false;
+            absendenBtn.textContent = 'Frage stellen';
+            
+            if (data.ok) {
+                // Erfolg
+                antwortTextDiv.textContent = data.antwort;
+                ergebnisDiv.style.display = 'block';
+                
+                // Links anzeigen (ohne innerHTML)
+                linksListe.innerHTML = '';
+                if (data.links && data.links.length > 0) {
+                    data.links.forEach(link => {
+                        const li = document.createElement('li');
+                        const a = document.createElement('a');
+                        a.href = link.url;
+                        a.textContent = link.frage;
+                        li.appendChild(a);
+                        linksListe.appendChild(li);
+                    });
+                } else {
+                    const li = document.createElement('li');
+                    li.textContent = 'Keine passenden geprüften Antworten gefunden.';
+                    linksListe.appendChild(li);
+                }
+                
+                // Krisen-Kasten anzeigen?
+                if (data.krise) {
+                    kriseKasten.style.display = 'block';
+                }
+                
+                // Bewertung anzeigen?
+                if (data.antwort_id) {
+                    bewertungBlock.style.display = 'block';
+                    bewertungBlock.dataset.antwortId = data.antwort_id;
+                }
+            } else {
+                // Fehler
+                statusDiv.textContent = data.fehler || 'Ein Fehler ist aufgetreten.';
+                statusDiv.style.color = '#d32f2f';
+                statusDiv.style.display = 'block';
+                
+                // Bei Krise trotzdem Kasten anzeigen
+                if (data.krise) {
+                    kriseKasten.style.display = 'block';
+                }
+            }
+        })
+        .catch(() => {
+            // Netzwerkfehler
+            absendenBtn.disabled = false;
+            absendenBtn.textContent = 'Frage stellen';
+            statusDiv.textContent = 'Netzwerkfehler. Bitte versuche es später erneut.';
+            statusDiv.style.color = '#d32f2f';
+            statusDiv.style.display = 'block';
+        });
+    });
+    
+    // Bewertungslogik für KI-Antwort
+    bewertungAbsendenBtn.addEventListener('click', function() {
+        const hilfreich = document.querySelector(`input[name="hilfreich-ki"]:checked`)?.value || '';
+        const anliegen = document.querySelector(`input[name="anliegen-ki"]:checked`)?.value || '';
+        const vertrauen = document.querySelector(`input[name="vertrauen-ki"]:checked`)?.value || '';
+        
+        if (!hilfreich && !anliegen && !vertrauen) {
+            bewertungErgebnis.textContent = 'Bitte wähle mindestens eine Bewertung aus.';
+            bewertungErgebnis.style.color = '#d32f2f';
+            bewertungErgebnis.style.display = 'block';
+            return;
+        }
+        
+        const antwortId = bewertungBlock.dataset.antwortId;
+        
+        const daten = {
+            antwort_id: antwortId,
+            hilfreich: hilfreich,
+            anliegen: anliegen,
+            vertrauen: vertrauen
+        };
+        
+        fetch('/bewertung', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(daten)
+        })
+        .then(response => response.json())
+        .then(data => {
+            if (data.ok) {
+                bewertungErgebnis.textContent = 'Danke für deine Bewertung!';
+                bewertungErgebnis.style.color = '#27ae60';
+                bewertungErgebnis.style.display = 'block';
+                
+                setTimeout(() => {
+                    bewertungBlock.style.display = 'none';
+                }, 2000);
+            } else {
+                bewertungErgebnis.textContent = 'Speichern hat gerade nicht geklappt.';
+                bewertungErgebnis.style.color = '#d32f2f';
+                bewertungErgebnis.style.display = 'block';
+            }
+        })
+        .catch(() => {
+            bewertungErgebnis.textContent = 'Speichern hat gerade nicht geklappt.';
+            bewertungErgebnis.style.color = '#d32f2f';
+            bewertungErgebnis.style.display = 'block';
+        });
+    });
+});
+</script>
 {% endblock %}

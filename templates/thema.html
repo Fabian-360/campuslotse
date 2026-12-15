@@ -1,5 +1,5 @@
 <!-- templates/thema.html -->
-<!-- CampusLotse – Einzelnes Thema (Bauschritt 5: Bewertungssystem) -->
+<!-- CampusLotse – Einzelnes Thema (Bauschritt 6: KI-Assistent) -->
 
 {% extends "base.html" %}
 
@@ -109,7 +109,7 @@
                     </div>
                     {% endif %}
 
-                    {# BEWERTUNGSBLOCK (Bauschritt 5) #}
+                    {# BEWERTUNGSBLOCK (Bauschritt 6) #}
                     <div class="bewertung-block" data-frage-id="{{ frage.id }}" data-kurzname="{{ kurzname }}">
                         <h4 class="bewertung-ueberschrift">Wie fandest du diese Antwort?</h4>
                         
@@ -268,6 +268,27 @@ document.addEventListener('DOMContentLoaded', function() {
             });
         });
     });
+});
+
+// Wenn die Seite mit #<id> in der URL geöffnet wird, automatisch aufklappen und scrollen
+window.addEventListener('load', function() {
+    const hash = window.location.hash;
+    if (hash) {
+        const frageKarte = document.querySelector(hash);
+        if (frageKarte) {
+            const button = frageKarte.querySelector('.frage-ueberschrift');
+            if (button) {
+                // Button klicken, um aufzuklappen
+                button.click();
+                
+                // Scrollen zu der Frage
+                frageKarte.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+    }
 });
 </script>
 {% endblock %}
