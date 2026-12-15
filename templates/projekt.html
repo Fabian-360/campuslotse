@@ -108,6 +108,7 @@
                     <th>Modell</th>
                     <th>Fragen</th>
                     <th>Trefferquote</th>
+                    <th>KI-Fehler</th>
                     <th>Bewertet</th>
                     <th>Aktionen</th>
                 </tr>
@@ -118,7 +119,8 @@
                     <td>{{ lauf.lauf_id }}</td>
                     <td>{{ lauf.modell }}</td>
                     <td>{{ lauf.anzahl_fragen }}</td>
-                    <td>{{ lauf.treffer_quote }}%</td>
+                    <td>{% if lauf.treffer_quote is none %}–{% else %}{{ lauf.treffer_quote }}%{% endif %}</td>
+                    <td>{{ lauf.fehler_anzahl }}</td>
                     <td>{{ lauf.bewertete_anzahl }}</td>
                     <td>
                         <a href="{{ url_for('projekt.testlauf_anzeigen', lauf_id=lauf.lauf_id) }}">Anzeigen</a>

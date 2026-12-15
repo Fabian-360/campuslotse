@@ -43,7 +43,9 @@
 
             <div class="testlauf-treffer">
                 <p><strong>Treffer:</strong>
-                    {% if f.treffer is sameas true %}
+                    {% if f.ki_fehler %}
+                        ⚠️ KI-Fehler – keine Antwort erhalten
+                    {% elif f.treffer is sameas true %}
                         ✓
                     {% elif f.treffer is sameas false %}
                         ✗
