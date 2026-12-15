@@ -11,6 +11,9 @@
         <h2>KI-Assistent</h2>
         <p>Stelle eine Frage zu deinem Studium an der Leuphana. Die KI antwortet ausschließlich auf Grundlage unserer geprüften Einträge.</p>
         
+        <!-- Chat-Verlauf -->
+        <div id="ki-chat-verlauf" class="ki-chat-verlauf"></div>
+        
         <form id="ki-frage-form" class="ki-frage-form">
             <label for="ki-frage-input" class="ki-frage-label">Deine Frage:</label>
             <textarea id="ki-frage-input" name="frage" maxlength="500" rows="4" placeholder="z. B. Wie melde ich mich für Prüfungen an?" required></textarea>
@@ -31,9 +34,6 @@
         </details>
         
         <div id="ki-status" class="ki-status" style="display: none;"></div>
-        
-        <!-- Chat-Verlauf -->
-        <div id="ki-chat-verlauf" class="ki-chat-verlauf"></div>
         
         <div id="ki-krise-kasten" class="ki-krise-kasten" style="display: none;">
             <h3>Du bist nicht allein.</h3>
@@ -98,6 +98,10 @@ document.addEventListener('DOMContentLoaded', function() {
         eigeneBlase.className = 'ki-nachricht ki-nachricht-eigen';
         eigeneBlase.textContent = frage;
         chatVerlaufDiv.appendChild(eigeneBlase);
+        
+        // Eingabefeld sofort leeren
+        input.value = '';
+        zeichenzaehler.textContent = '0';
         
         // KI-Blase für Ladezustand hinzufügen
         const ladeBlase = document.createElement('div');
@@ -196,32 +200,16 @@ document.addEventListener('DOMContentLoaded', function() {
                     telLink1.href = 'tel:116117';
                     telLink1.textContent = '116 117';
                     
-                    const text2 = document.createTextNode(' (tel:');
+                    const text2 = document.createTextNode('. Im Notfall: ');
                     
                     const telLink2 = document.createElement('a');
-                    telLink2.href = 'tel:116117';
-                    telLink2.textContent = '116117';
-                    
-                    const text3 = document.createTextNode('). Im Notfall: ');
-                    
-                    const telLink3 = document.createElement('a');
-                    telLink3.href = 'tel:112';
-                    telLink3.textContent = '112';
-                    
-                    const text4 = document.createTextNode(' (tel:');
-                    
-                    const telLink4 = document.createElement('a');
-                    telLink4.href = 'tel:112';
-                    telLink4.textContent = '112';
+                    telLink2.href = 'tel:112';
+                    telLink2.textContent = '112';
                     
                     gesundheitHinweis.appendChild(text1);
                     gesundheitHinweis.appendChild(telLink1);
                     gesundheitHinweis.appendChild(text2);
                     gesundheitHinweis.appendChild(telLink2);
-                    gesundheitHinweis.appendChild(text3);
-                    gesundheitHinweis.appendChild(telLink3);
-                    gesundheitHinweis.appendChild(text4);
-                    gesundheitHinweis.appendChild(telLink4);
                     
                     kiAntwortContainer.appendChild(gesundheitHinweis);
                 }
@@ -503,12 +491,11 @@ document.addEventListener('DOMContentLoaded', function() {
                 
                 // Automatisch nach unten scrollen
                 chatVerlaufDiv.scrollTop = chatVerlaufDiv.scrollHeight;
-                
-                // Eingabefeld leeren
-                input.value = '';
-                zeichenzaehler.textContent = '0';
             } else {
-                // Fehler
+                // Fehler: Frage wieder ins Feld zurückschreiben
+                input.value = frage;
+                zeichenzaehler.textContent = frage.length;
+                
                 statusDiv.textContent = data.fehler || 'Ein Fehler ist aufgetreten.';
                 statusDiv.style.color = '#d32f2f';
                 statusDiv.style.display = 'block';
@@ -520,7 +507,10 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         })
         .catch(() => {
-            // Netzwerkfehler
+            // Netzwerkfehler: Frage wieder ins Feld zurückschreiben
+            input.value = frage;
+            zeichenzaehler.textContent = frage.length;
+            
             absendenBtn.disabled = false;
             absendenBtn.textContent = 'Senden';
             if (ladeBlase && ladeBlase.parentNode) {
