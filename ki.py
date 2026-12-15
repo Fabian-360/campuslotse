@@ -145,11 +145,70 @@ def hat_ortsbegriffe(text, themen):
         return True
     return False
 
-def _frage_ki_api_anfrage(api_key, modell, verlauf_nachrichten, frage, kontext):
+def rette_antwort(text, modell):
+    """
+    Versucht, aus kaputtem JSON die Felder mit regulären Ausdrücken herauszuholen.
+    Gibt None zurück, wenn keine gültige Antwort extrahiert werden kann.
+    """
+    try:
+        # antwort extrahieren
+        antwort_match = re.search(r'"antwort"\s*:\s*"(.*?)"\s*,\s*"verwendete_ids"', text, re.DOTALL)
+        if not antwort_match:
+            return None
+        antwort = antwort_match.group(1)
+        if not antwort or antwort.strip() == "":
+            return None
+        # Escapings rückgängig machen
+        antwort = antwort.replace("\\n", "\n")
+        antwort = antwort.replace('\\"', '"')
+
+        # verwendete_ids extrahieren
+        ids_match = re.search(r'"verwendete_ids"\s*:\s*\[(.*?)\]', text, re.DOTALL)
+        verwendete_ids = []
+        if ids_match:
+            ids_text = ids_match.group(1)
+            verwendete_ids = re.findall(r'\d{2}-\d{2}', ids_text)
+
+        # themen extrahieren
+        themen_match = re.search(r'"themen"\s*:\s*\[(.*?)\]', text, re.DOTALL)
+        themen = []
+        if themen_match:
+            themen_text = themen_match.group(1)
+            themen = re.findall(r'"([^"]*)"', themen_text)
+
+        # stichworte extrahieren
+        stichworte_match = re.search(r'"stichworte"\s*:\s*\[(.*?)\]', text, re.DOTALL)
+        stichworte = []
+        if stichworte_match:
+            stichworte_text = stichworte_match.group(1)
+            stichworte = re.findall(r'"([^"]*)"', stichworte_text)
+
+        # kernfrage extrahieren
+        kernfrage_match = re.search(r'"kernfrage"\s*:\s*"(.*?)"', text, re.DOTALL)
+        kernfrage = kernfrage_match.group(1) if kernfrage_match else ""
+
+        # rueckfrage extrahieren
+        rueckfrage = bool(re.search(r'"rueckfrage"\s*:\s*true', text))
+
+        return {
+            'antwort': antwort,
+            'verwendete_ids': verwendete_ids,
+            'themen': themen,
+            'stichworte': stichworte,
+            'kernfrage': kernfrage,
+            'rueckfrage': rueckfrage,
+            'modell': modell
+        }
+    except Exception:
+        return None
+
+
+def _frage_ki_api_anfrage(api_key, modell, verlauf_nachrichten, frage, kontext, json_modus=True):
     """
     Führt einen einzelnen API-Aufruf durch.
-    Gibt (ergebnis, wiederholbar) zurück.
+    Gibt (ergebnis, wiederholbar, http_status) zurück.
     wiederholbar ist True nur bei "kein JSON gefunden", "JSON ungültig", HTTP 429 und HTTP 500–599.
+    http_status ist None, wenn kein HTTP-Fehler aufgetreten ist, sonst der HTTP-Statuscode.
     """
     # Kontext als Text vorbereiten
     kontext_text = ""
@@ -178,6 +237,8 @@ def _frage_ki_api_anfrage(api_key, modell, verlauf_nachrichten, frage, kontext):
         "messages": messages,
         "temperature": 0.2
     }
+    if json_modus:
+        data["response_format"] = {"type": "json_object"}
     
     try:
         req = urllib.request.Request(
@@ -211,25 +272,28 @@ def _frage_ki_api_anfrage(api_key, modell, verlauf_nachrichten, frage, kontext):
                         'kernfrage': ergebnis.get('kernfrage', ''),
                         'rueckfrage': rueckfrage,
                         'modell': modell
-                    }, False)
+                    }, False, None)
                 except json.JSONDecodeError as e:
                     print(f"[KI-Fehler] JSON ungültig (Länge: {len(antwort)}, Grund: {e.msg}, Position: {e.pos})", flush=True)
-                    return (None, True)
+                    gerettet = rette_antwort(antwort, modell)
+                    if gerettet is not None:
+                        print("[KI-Hinweis] Antwort aus fehlerhaftem JSON gerettet", flush=True)
+                        return (gerettet, False, None)
+                    return (None, True, None)
             else:
                 print(f"[KI-Fehler] kein JSON gefunden", flush=True)
-                return (None, True)
+                return (None, True, None)
                 
     except urllib.error.HTTPError as e:
         print(f"[KI-Fehler] HTTP-{e.code}", flush=True)
         wiederholbar = e.code in (429, 500, 502, 503, 504)
-        return (None, wiederholbar)
+        return (None, wiederholbar, e.code)
     except TimeoutError:
         print(f"[KI-Fehler] Timeout", flush=True)
-        return (None, False)
+        return (None, False, None)
     except Exception as e:
         print(f"[KI-Fehler] {type(e).__name__}", flush=True)
-        return (None, False)
-
+        return (None, False, None)
 
 def finde_kontext(frage, letzte_frage=None):
     """
@@ -349,13 +413,20 @@ def frage_ki(frage, kontext, verlauf=None):
                 verlauf_nachrichten.append({"role": "user", "content": eintrag['frage']})
                 verlauf_nachrichten.append({"role": "assistant", "content": eintrag['antwort']})
     
-    # Erster Versuch
-    ergebnis, wiederholbar = _frage_ki_api_anfrage(api_key, modell, verlauf_nachrichten, frage, kontext)
+    # Erster Versuch (mit JSON-Modus)
+    json_modus = True
+    ergebnis, wiederholbar, http_status = _frage_ki_api_anfrage(api_key, modell, verlauf_nachrichten, frage, kontext, json_modus=json_modus)
+    
+    # Bei HTTP 400 (JSON-Modus evtl. nicht unterstützt): genau einmal ohne JSON-Modus wiederholen
+    if ergebnis is None and http_status == 400 and json_modus:
+        print("[KI-Hinweis] JSON-Modus nicht unterstützt, Anfrage ohne JSON-Modus", flush=True)
+        json_modus = False
+        ergebnis, wiederholbar, http_status = _frage_ki_api_anfrage(api_key, modell, verlauf_nachrichten, frage, kontext, json_modus=json_modus)
     
     # Bei bestimmten Fehlern: ein weiterer Versuch nach 2 Sekunden
     if ergebnis is None and wiederholbar:
         time.sleep(2)
-        ergebnis, _ = _frage_ki_api_anfrage(api_key, modell, verlauf_nachrichten, frage, kontext)
+        ergebnis, _, _ = _frage_ki_api_anfrage(api_key, modell, verlauf_nachrichten, frage, kontext, json_modus=json_modus)
     
     return ergebnis
 
@@ -378,6 +449,16 @@ def pruefe_ki_ergebnis(ergebnis, kontext):
         verwendete_ids = []
     else:
         verwendete_ids = [str(id) for id in verwendete_ids]
+    
+    # Reine IDs aus den Einträgen herausziehen (z. B. aus "Frage-ID: 09-01" wird "09-01")
+    extrahierte_ids = []
+    for eintrag in verwendete_ids:
+        treffer = re.search(r'\d{2}-\d{2}', str(eintrag))
+        if treffer:
+            id_wert = treffer.group(0)
+            if id_wert not in extrahierte_ids:
+                extrahierte_ids.append(id_wert)
+    verwendete_ids = extrahierte_ids
     
     # Nur IDs behalten die im Kontext waren
     kontext_ids = [f['id'] for f in kontext]
