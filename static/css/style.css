@@ -834,3 +834,109 @@ input[type="radio"][name^="vertrauen-"]:checked + .stern-label {
         font-size: var(--font-size-small);
     }
 }
+
+/* KI-ASSISTENT (Bauschritt 6) */
+
+.ki-frage-form {
+    margin-bottom: var(--spacing-large);
+}
+
+.ki-frage-label {
+    display: block;
+    margin-bottom: var(--spacing-small);
+    font-weight: 600;
+}
+
+.ki-frage-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: var(--spacing-medium);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: var(--font-size-normal);
+    font-family: inherit;
+    resize: vertical;
+}
+
+.ki-zeichenzaehler {
+    text-align: right;
+    font-size: var(--font-size-small);
+    color: var(--color-text-light);
+    margin-top: 0.25rem;
+}
+
+.ki-hinweis-details {
+    margin-bottom: var(--spacing-large);
+    padding: var(--spacing-medium);
+    background-color: var(--color-background);
+    border-radius: 8px;
+}
+
+.ki-hinweis-details summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.ki-hinweis-details[open] {
+    margin-bottom: var(--spacing-large);
+}
+
+.ki-status {
+    padding: var(--spacing-medium);
+    margin-bottom: var(--spacing-medium);
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.ki-ergebnis {
+    margin-top: var(--spacing-large);
+    padding-top: var(--spacing-large);
+    border-top: 1px solid #ddd;
+}
+
+.ki-ergebnis h3 {
+    margin-top: 0;
+}
+
+.ki-antwort-text {
+    margin: var(--spacing-medium) 0;
+    line-height: 1.6;
+}
+
+.ki-links-liste {
+    margin: var(--spacing-medium) 0;
+    padding-left: 1.5rem;
+}
+
+.ki-links-liste li {
+    margin-bottom: 0.25rem;
+}
+
+.ki-links-liste a {
+    text-decoration: underline;
+}
+
+.ki-hinweis-fehler {
+    font-size: var(--font-size-small);
+    color: var(--color-text-light);
+    font-style: italic;
+    margin-top: var(--spacing-medium);
+}
+
+.ki-krise-kasten {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background-color: var(--color-warning-bg);
+    border: 1px solid var(--color-warning);
+    border-radius: 8px;
+    color: var(--color-text);
+}
+
+.ki-krise-kasten h3 {
+    margin-top: 0;
+}
+
+.ki-krise-kasten a {
+    color: var(--color-primary);
+    text-decoration: underline;
+}
