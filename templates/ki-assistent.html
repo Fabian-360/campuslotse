@@ -481,6 +481,69 @@ document.addEventListener('DOMContentLoaded', function() {
                     });
                 }
                 
+                // Transparenz-Details (Bauschritt 8) – vor dem Bewertungsknopf
+                if (data.transparenz) {
+                    const transparenzDetails = document.createElement('details');
+                    transparenzDetails.className = 'ki-transparenz-details';
+                    
+                    const transparenzSummary = document.createElement('summary');
+                    transparenzSummary.textContent = '🔍 Wie entstand diese Antwort?';
+                    transparenzDetails.appendChild(transparenzSummary);
+                    
+                    const transparenzInhalt = document.createElement('div');
+                    transparenzInhalt.className = 'ki-transparenz-inhalt';
+                    
+                    // Gefundene Einträge
+                    const gefundeneTitel = document.createElement('h4');
+                    gefundeneTitel.textContent = 'Gefundene Einträge in unserer Wissensbasis:';
+                    transparenzInhalt.appendChild(gefundeneTitel);
+                    
+                    const gefundeneListe = document.createElement('ul');
+                    if (data.transparenz.gefunden && data.transparenz.gefunden.length > 0) {
+                        data.transparenz.gefunden.forEach(eintrag => {
+                            const li = document.createElement('li');
+                            const a = document.createElement('a');
+                            a.href = eintrag.url;
+                            a.textContent = eintrag.frage;
+                            li.appendChild(a);
+                            
+                            const status = document.createElement('span');
+                            status.className = 'ki-status-zeichen';
+                            status.textContent = eintrag.verwendet ? ' ✓ verwendet' : ' – nicht verwendet';
+                            li.appendChild(status);
+                            
+                            gefundeneListe.appendChild(li);
+                        });
+                    } else {
+                        const li = document.createElement('li');
+                        li.textContent = 'Keine passenden Einträge gefunden.';
+                        gefundeneListe.appendChild(li);
+                    }
+                    transparenzInhalt.appendChild(gefundeneListe);
+                    
+                    // KI-Modell
+                    const modellText = document.createElement('p');
+                    modellText.textContent = 'KI-Modell: ' + (data.transparenz.modell || 'unbekannt') + ' (GWDG, Open-Weight)';
+                    transparenzInhalt.appendChild(modellText);
+                    
+                    // Gespeichert
+                    const gespeichertText = document.createElement('p');
+                    gespeichertText.textContent = 'Gespeichert: ' + (data.transparenz.gespeichert ? 'nur anonyme Zusammenfassung' : 'nichts');
+                    transparenzInhalt.appendChild(gespeichertText);
+                    
+                    // Link zur Transparenzansicht
+                    const transparenzLink = document.createElement('p');
+                    const a = document.createElement('a');
+                    a.href = '{{ url_for("transparenz") }}';
+                    a.textContent = 'Wie funktioniert CampusLotse?';
+                    transparenzLink.appendChild(a);
+                    transparenzInhalt.appendChild(transparenzLink);
+                    
+                    transparenzDetails.appendChild(transparenzInhalt);
+                    
+                    kiAntwortContainer.appendChild(transparenzDetails);
+                }
+                
                 // Krisen-Kasten anzeigen?
                 if (data.krise) {
                     kriseKasten.style.display = 'block';

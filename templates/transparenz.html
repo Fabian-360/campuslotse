@@ -1,0 +1,46 @@
+<!-- templates/transparenz.html -->
+<!-- CampusLotse – Transparenzansicht (Bauschritt 8) -->
+
+{% extends "base.html" %}
+
+{% block title %}So funktioniert CampusLotse{% endblock %}
+
+{% block content %}
+<section class="page-content">
+    <div class="container">
+        <h2>So funktioniert CampusLotse</h2>
+        
+        <article class="transparenz-abschnitt">
+            <h3>Woher kommen die Informationen?</h3>
+            <p>CampusLotse nutzt eine geprüfte Wissensbasis mit 165 Fragen in 11 Themen. Diese Einträge wurden aus öffentlichen Seiten der Leuphana Universität Lüneburg, des Studierendenwerks OstNiedersachsen und weiteren offiziellen Quellen erstellt. Jeder Eintrag enthält Quelle und Prüfdatum.</p>
+            <p><a href="{{ url_for('quellen_route') }}">Zum Quellen-Katalog</a></p>
+        </article>
+        
+        <article class="transparenz-abschnitt">
+            <h3>Was passiert, wenn ich der KI eine Frage stelle?</h3>
+            <ol>
+                <li>Prüfung auf Krisenbegriffe (dann sofort Hilfsangebote).</li>
+                <li>Suche der bis zu 5 passendsten Einträge in der Wissensbasis.</li>
+                <li>Die Frage und diese Einträge gehen an ein Open-Weight-KI-Modell der GWDG (Rechenzentrum der Universität Göttingen).</li>
+                <li>Die KI soll nur auf Basis dieser Einträge antworten.</li>
+                <li>Unser Programm prüft die Antwort und ergänzt automatisch Hinweise (z. B. wenn kein geprüfter Eintrag verwendet wurde, bei Gesundheits- oder Ortsfragen).</li>
+            </ol>
+        </article>
+        
+        <article class="transparenz-abschnitt">
+            <h3>Was die KI nicht kann</h3>
+            <p>Die KI kann Fehler machen und Dinge falsch zusammenfassen. Sie kennt nur unsere Einträge, keine persönlichen Daten aus myCampus. Sie ersetzt keine Beratung. Wichtige Infos immer in den verlinkten geprüften Antworten oder beim Infoportal nachprüfen.</p>
+        </article>
+        
+        <article class="transparenz-abschnitt">
+            <h3>Was wird gespeichert?</h3>
+            <p>Deine konkrete Frage und Antwort werden nicht gespeichert. Nur eine anonyme Zusammenfassung (Thema, Stichworte und Modellname) wird für die Projektauswertung gespeichert. Mehr dazu findest du in unserer <a href="{{ url_for('datenschutz') }}#ki-assistent">Datenschutzerklärung</a>.</p>
+        </article>
+        
+        <article class="transparenz-abschnitt">
+            <h3>Über das Projekt</h3>
+            <p>CampusLotse ist ein studentisches Projekt im Modul AI Literacy an der Leuphana Universität Lüneburg und kein offizielles Angebot der Universität. Der Programmcode wurde mit KI-Unterstützung (Open-Weight-Modelle der GWDG) erstellt und von der Projektgruppe geprüft.</p>
+        </article>
+    </div>
+</section>
+{% endblock %}
