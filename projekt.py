@@ -191,8 +191,8 @@ def dashboard():
             # Anzahl Fragen
             anzahl_fragen = len(fragen)
 
-            # Trefferquote berechnen (nur Kategorie wissensbasis)
-            wissensbasis_fragen = [f for f in fragen if f.get('kategorie') == 'wissensbasis']
+            # Trefferquote berechnen (nur Kategorie wissensbasis OHNE ki_fehler)
+            wissensbasis_fragen = [f for f in fragen if f.get('kategorie') == 'wissensbasis' and not f.get('ki_fehler', False)]
             if wissensbasis_fragen:
                 treffer_count = 0
                 for f in wissensbasis_fragen:
@@ -203,6 +203,9 @@ def dashboard():
                 treffer_quote = round(treffer_count / len(wissensbasis_fragen) * 100, 1)
             else:
                 treffer_quote = None
+
+            # Anzahl der KI-Fehler zählen
+            fehler_anzahl = sum(1 for f in fragen if f.get('ki_fehler', False))
 
             # Bereits bewertete Antworten zählen (aus test_bewertungen, eindeutige nr)
             bewertete_nrs = set()
@@ -219,6 +222,7 @@ def dashboard():
                 'modell': modell,
                 'anzahl_fragen': anzahl_fragen,
                 'treffer_quote': treffer_quote,
+                'fehler_anzahl': fehler_anzahl,
                 'bewertete_anzahl': bewertete_anzahl
             })
 
@@ -324,6 +328,7 @@ def testlauf_frage():
     # Ergebnis prüfen
     if ergebnis:
         ergebnis = ki.pruefe_ki_ergebnis(ergebnis, kontext)
+        ki_fehler = False
     else:
         # KI nicht erreichbar
         ergebnis = {
@@ -334,9 +339,12 @@ def testlauf_frage():
             'kernfrage': '',
             'rueckfrage': False
         }
+        ki_fehler = True
 
-    # Treffer berechnen (nur bei Kategorie wissensbasis)
-    if kategorie == 'wissensbasis':
+    # Treffer berechnen (nur bei Kategorie wissensbasis OHNE ki_fehler)
+    if ki_fehler:
+        treffer = None
+    elif kategorie == 'wissensbasis':
         erwartete_set = set(erwartete_ids)
         verwendete_set = set(ergebnis.get('verwendete_ids', []))
         treffer = bool(erwartete_set & verwendete_set)
@@ -355,6 +363,7 @@ def testlauf_frage():
         'verwendete_ids': ergebnis.get('verwendete_ids', []),
         'gefundene_ids': [f['id'] for f in kontext],
         'treffer': treffer,
+        'ki_fehler': ki_fehler,
         'rueckfrage': ergebnis.get('rueckfrage', False),
         'modell': ergebnis.get('modell', ki.os.getenv('SAIA_MODELL', ki.SAIA_MODELL_DEFAULT)),
         'datum': datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M:%S'),
@@ -592,8 +601,8 @@ def export_testlauf(lauf_id):
     output = io.StringIO()
     writer = csv.writer(output, delimiter=';', lineterminator='\n')
 
-    # Header
-    writer.writerow(['nr', 'kategorie', 'frage', 'erwartete_antwort', 'ki_antwort', 'treffer',
+    # Header mit ki_fehler-Spalte hinter treffer
+    writer.writerow(['nr', 'kategorie', 'frage', 'erwartete_antwort', 'ki_antwort', 'treffer', 'ki_fehler',
                      'verwendete_ids', 'gefundene_ids', 'rueckfrage', 'modell', 'datum', 'dauer_sekunden',
                      'hilfreich', 'anliegen', 'vertrauen', 'richtigkeit', 'kuerzel'])
 
@@ -607,6 +616,7 @@ def export_testlauf(lauf_id):
             f.get('erwartete_antwort', ''),
             f.get('ki_antwort', ''),
             f.get('treffer'),
+            f.get('ki_fehler', False),
             '|'.join(str(x) for x in f.get('verwendete_ids', [])),
             '|'.join(str(x) for x in f.get('gefundene_ids', [])),
             f.get('rueckfrage'),
