@@ -197,6 +197,21 @@ def ki_frage():
 
     ort = ki.hat_ortsbegriffe(frage, ergebnis['themen'])
 
+    # 9. Transparenz-Daten vorbereiten
+    # Alle Einträge aus kontext sammeln
+    gefundene_eintraege = []
+    for f in kontext:
+        verwendet = f['id'] in ergebnis['verwendete_ids']
+        gefundene_eintraege.append({
+            'id': f['id'],
+            'frage': f['frage'],
+            'url': f"/themen/{f['kurzname']}#{f['id']}",
+            'verwendet': verwendet
+        })
+
+    # Gespeichert: nur anonyme Zusammenfassung (true nur, wenn keine Krise und speichere_anfrage aufgerufen wurde)
+    gespeichert = not ist_krise and antwort_id is not None
+
     # Antwort zurückgeben
     return jsonify({
         "ok": True,
@@ -207,7 +222,12 @@ def ki_frage():
         "rueckfrage": ergebnis['rueckfrage'],
         "ohne_quelle": ohne_quelle,
         "gesundheit": gesundheit,
-        "ort": ort
+        "ort": ort,
+        "transparenz": {
+            "modell": ergebnis.get('modell', ki.os.getenv('SAIA_MODELL', ki.SAIA_MODELL_DEFAULT)),
+            "gefunden": gefundene_eintraege,
+            "gespeichert": gespeichert
+        }
     })
 
 # Route für Impressum
@@ -257,6 +277,12 @@ def bewertung():
         return jsonify({"ok": False, "fehler": "Speichern ist fehlgeschlagen"}), 503
 
     return jsonify({"ok": True})
+
+# Route für Transparenzansicht (Bauschritt 8)
+@app.route('/transparenz')
+def transparenz():
+    """Zeigt die Transparenzansicht an."""
+    return render_template('transparenz.html')
 
 # 404-Fehlerbehandlung
 @app.errorhandler(404)
