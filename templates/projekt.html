@@ -6,7 +6,7 @@
 {% block title %}Evaluations-Dashboard – CampusLotse{% endblock %}
 
 {% block content %}
-<div class="container">
+<div class="container page-content">
     <h2>Evaluations-Dashboard</h2>
 
     <nav class="projekt-nav">
@@ -17,6 +17,12 @@
         <a href="{{ url_for('projekt.export_anfragen') }}" class="btn btn-secondary">Anfragen CSV</a>
         <a href="{{ url_for('projekt.logout') }}" class="btn btn-danger">Logout</a>
     </nav>
+
+    <div id="testlauf-fortschritt" class="testlauf-fortschritt" hidden>
+        <p id="fortschritt-text"></p>
+        <progress id="fortschritt-balken" max="1" value="0"></progress>
+        <p id="fortschritt-fehler"></p>
+    </div>
 
     <section class="dashboard-section">
         <h3>Echte Nutzerdaten</h3>
@@ -104,7 +110,7 @@
         <table class="dashboard-table">
             <thead>
                 <tr>
-                    <th>Datum</th>
+                    <th>Start</th>
                     <th>Modell</th>
                     <th>Fragen</th>
                     <th>Trefferquote</th>
@@ -116,7 +122,7 @@
             <tbody>
                 {% for lauf in testlauf_liste %}
                 <tr>
-                    <td>{{ lauf.lauf_id }}</td>
+                    <td>{{ lauf.zeit }}<span class="tl-lauf-id">{{ lauf.lauf_id }}</span></td>
                     <td>{{ lauf.modell }}</td>
                     <td>{{ lauf.anzahl_fragen }}</td>
                     <td>{% if lauf.treffer_quote is none %}–{% else %}{{ lauf.treffer_quote }}%{% endif %}</td>
@@ -146,11 +152,12 @@ document.getElementById('btn-neuer-testlauf').addEventListener('click', function
     // Button deaktivieren
     this.disabled = true;
 
-    // Fortschrittsanzeige erstellen
-    const container = document.createElement('div');
-    container.className = 'testlauf-progress';
-    container.innerHTML = '<p>Seite bitte nicht schließen.</p><p>Fortschritt: <span id="progress-text">0 von 0</span></p><ul id="progress-list"></ul>';
-    document.querySelector('.container').insertBefore(container, document.querySelector('.container').firstChild);
+    // Fortschrittskasten anzeigen
+    const fortschrittKasten = document.getElementById('testlauf-fortschritt');
+    const fortschrittText = document.getElementById('fortschritt-text');
+    const fortschrittBalken = document.getElementById('fortschritt-balken');
+    const fortschrittFehler = document.getElementById('fortschritt-fehler');
+    fortschrittKasten.hidden = false;
 
     // POST /projekt/testlauf/start
     fetch('{{ url_for("projekt.testlauf_start") }}', {
@@ -162,14 +169,19 @@ document.getElementById('btn-neuer-testlauf').addEventListener('click', function
     .then(response => response.json())
     .then(data => {
         if (!data.ok) {
-            document.getElementById('progress-text').textContent = 'Fehler: ' + (data.fehler || 'Unbekannter Fehler');
+            fortschrittText.textContent = 'Fehler beim Start: ' + (data.fehler || 'Unbekannter Fehler');
+            this.disabled = false;
             return;
         }
 
         const lauf_id = data.lauf_id;
         const fragen_nummern = data.fragen_nummern;
         const total = fragen_nummern.length;
-        const progressList = document.getElementById('progress-list');
+        let fehlerAnzahl = 0;
+
+        // Fortschritt initialisieren
+        fortschrittBalken.max = total;
+        fortschrittBalken.value = 0;
 
         // Alle Fragen nacheinander bearbeiten
         let current = 0;
@@ -177,24 +189,17 @@ document.getElementById('btn-neuer-testlauf').addEventListener('click', function
         function naechsteFrage() {
             if (current >= total) {
                 // Fertig
-                document.getElementById('progress-text').textContent = 'Fertig!';
-                const link = document.createElement('a');
-                link.href = '{{ url_for("projekt.testlauf_anzeigen", lauf_id="") }}' + lauf_id;
-                link.textContent = 'Zum Testlauf';
-                container.appendChild(link);
+                fortschrittText.textContent = 'Fertig: ' + total + ' Fragen, ' + fehlerAnzahl + ' KI-Fehler. Das Dashboard wird neu geladen …';
+                fortschrittBalken.value = total;
+                setTimeout(function() {
+                    window.location.href = '{{ url_for("projekt.dashboard") }}';
+                }, 2000);
                 return;
             }
 
             const nr = fragen_nummern[current];
-            document.getElementById('progress-text').textContent = (current + 1) + ' von ' + total;
-
-            // Statuszeile für diese Frage
-            const li = document.createElement('li');
-            li.textContent = nr + ': ';
-            const status = document.createElement('span');
-            status.textContent = '...';
-            li.appendChild(status);
-            progressList.appendChild(li);
+            fortschrittText.textContent = 'Frage ' + (current + 1) + ' von ' + total + ' läuft … Bitte die Seite offen lassen.';
+            fortschrittBalken.value = current;
 
             // POST /projekt/testlauf/frage
             fetch('{{ url_for("projekt.testlauf_frage") }}', {
@@ -209,19 +214,16 @@ document.getElementById('btn-neuer-testlauf').addEventListener('click', function
             })
             .then(response => response.json())
             .then(data => {
-                if (data.ok) {
-                    status.textContent = '✓';
-                    status.style.color = 'green';
-                } else {
-                    status.textContent = '✗ ' + (data.fehler || 'Fehler');
-                    status.style.color = 'red';
+                if (!data.ok || (data.datensatz && data.datensatz.ki_fehler)) {
+                    fehlerAnzahl++;
                 }
+                fortschrittFehler.textContent = 'KI-Fehler bisher: ' + fehlerAnzahl;
                 current++;
                 naechsteFrage();
             })
             .catch(err => {
-                status.textContent = '✗ Netzwerkfehler';
-                status.style.color = 'red';
+                fehlerAnzahl++;
+                fortschrittFehler.textContent = 'KI-Fehler bisher: ' + fehlerAnzahl;
                 current++;
                 naechsteFrage();
             });
@@ -230,7 +232,7 @@ document.getElementById('btn-neuer-testlauf').addEventListener('click', function
         naechsteFrage();
     })
     .catch(err => {
-        document.getElementById('progress-text').textContent = 'Fehler beim Start: ' + err.message;
+        fortschrittText.textContent = 'Fehler beim Start: ' + err.message;
         this.disabled = false;
     });
 });

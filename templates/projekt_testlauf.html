@@ -6,8 +6,14 @@
 {% block title %}Testlauf {{ lauf_id }} – CampusLotse{% endblock %}
 
 {% block content %}
-<div class="container">
+<div class="container page-content">
     <h2>Testlauf {{ lauf_id }}</h2>
+
+    <nav class="projekt-nav">
+        <a href="{{ url_for('projekt.dashboard') }}" class="btn btn-secondary">← Zurück zum Dashboard</a>
+        <a href="{{ url_for('projekt.export_testlauf', lauf_id=lauf_id) }}" class="btn btn-secondary">CSV herunterladen</a>
+        <a href="{{ url_for('projekt.logout') }}" class="btn btn-danger">Logout</a>
+    </nav>
 
     {% if fehler %}
     <div class="alert alert-danger">
@@ -114,8 +120,6 @@
         {% endfor %}
     </div>
     {% endif %}
-
-    <p><a href="{{ url_for('projekt.dashboard') }}">Zurück zum Dashboard</a></p>
 </div>
 
 <script>
