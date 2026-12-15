@@ -1,0 +1,264 @@
+<!-- templates/projekt.html -->
+<!-- CampusLotse – Dashboard für den geschützten Projektbereich (Bauschritt 9–11) -->
+
+{% extends "base.html" %}
+
+{% block title %}Evaluations-Dashboard – CampusLotse{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h2>Evaluations-Dashboard</h2>
+
+    <nav class="projekt-nav">
+        <a href="{{ url_for('projekt.dashboard') }}">Dashboard</a>
+        <button type="button" class="btn btn-primary" id="btn-neuer-testlauf">Neuen Testlauf starten</button>
+        <button type="button" class="btn btn-secondary" id="btn-cache-leeren">Daten neu laden</button>
+        <a href="{{ url_for('projekt.export_bewertungen') }}" class="btn btn-secondary">Bewertungen CSV</a>
+        <a href="{{ url_for('projekt.export_anfragen') }}" class="btn btn-secondary">Anfragen CSV</a>
+        <a href="{{ url_for('projekt.logout') }}" class="btn btn-danger">Logout</a>
+    </nav>
+
+    <section class="dashboard-section">
+        <h3>Echte Nutzerdaten</h3>
+
+        <div class="dashboard-grid">
+            <div class="dashboard-card">
+                <h4>Themen-Bewertungen</h4>
+                <p>Anzahl: {{ real_themen_anzahl }}</p>
+                <p>Hilfreich: {% if real_themen_hilfreich %}{{ real_themen_hilfreich }}{% else %}–{% endif %}</p>
+                <p>Anliegen: {% if real_themen_anliegen %}{{ real_themen_anliegen }}{% else %}–{% endif %}</p>
+                <p>Vertrauen: {% if real_themen_vertrauen %}{{ real_themen_vertrauen }}{% else %}–{% endif %}</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h4>KI-Bewertungen</h4>
+                <p>Anzahl: {{ real_ki_anzahl }}</p>
+                <p>Hilfreich: {% if real_ki_hilfreich %}{{ real_ki_hilfreich }}{% else %}–{% endif %}</p>
+                <p>Anliegen: {% if real_ki_anliegen %}{{ real_ki_anliegen }}{% else %}–{% endif %}</p>
+                <p>Vertrauen: {% if real_ki_vertrauen %}{{ real_ki_vertrauen }}{% else %}–{% endif %}</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="dashboard-section">
+        <h3>Anonyme KI-Anfragen</h3>
+        <p>Anzahl: {{ anfragen_anzahl }}</p>
+
+        <h4>Häufigste Themen</h4>
+        <ul class="anfragen-themen">
+            {% for thema, anzahl in themen_sortiert %}
+            <li>{{ thema }}: {{ anzahl }}</li>
+            {% endfor %}
+        </ul>
+
+        <h4>15 häufigste Stichworte</h4>
+        <ul class="anfragen-stichworte">
+            {% for stichwort, anzahl in stichworte_top15 %}
+            <li>{{ stichwort }}: {{ anzahl }}</li>
+            {% endfor %}
+        </ul>
+    </section>
+
+    <section class="dashboard-section">
+        <h3>Testdaten</h3>
+        <p>Anzahl: {{ test_anzahl }}</p>
+        <p>Hilfreich: {% if test_hilfreich %}{{ test_hilfreich }}{% else %}–{% endif %}</p>
+        <p>Anliegen: {% if test_anliegen %}{{ test_anliegen }}{% else %}–{% endif %}</p>
+        <p>Vertrauen: {% if test_vertrauen %}{{ test_vertrauen }}{% else %}–{% endif %}</p>
+        <p>Richtigkeit: {% if test_richtigkeit %}{{ test_richtigkeit }}{% else %}–{% endif %}</p>
+    </section>
+
+    <section class="dashboard-section">
+        <h3>Vergleich Test vs. Real (KI)</h3>
+        <table class="dashboard-table">
+            <thead>
+                <tr>
+                    <th>Kriterium</th>
+                    <th>Test</th>
+                    <th>Real (KI)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Hilfreich</td>
+                    <td>{% if test_hilfreich %}{{ test_hilfreich }}{% else %}–{% endif %}</td>
+                    <td>{% if real_ki_hilfreich %}{{ real_ki_hilfreich }}{% else %}–{% endif %}</td>
+                </tr>
+                <tr>
+                    <td>Anliegen</td>
+                    <td>{% if test_anliegen %}{{ test_anliegen }}{% else %}–{% endif %}</td>
+                    <td>{% if real_ki_anliegen %}{{ real_ki_anliegen }}{% else %}–{% endif %}</td>
+                </tr>
+                <tr>
+                    <td>Vertrauen</td>
+                    <td>{% if test_vertrauen %}{{ test_vertrauen }}{% else %}–{% endif %}</td>
+                    <td>{% if real_ki_vertrauen %}{{ real_ki_vertrauen }}{% else %}–{% endif %}</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="dashboard-section">
+        <h3>Testläufe</h3>
+        {% if testlauf_liste %}
+        <table class="dashboard-table">
+            <thead>
+                <tr>
+                    <th>Datum</th>
+                    <th>Modell</th>
+                    <th>Fragen</th>
+                    <th>Trefferquote</th>
+                    <th>Bewertet</th>
+                    <th>Aktionen</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for lauf in testlauf_liste %}
+                <tr>
+                    <td>{{ lauf.lauf_id }}</td>
+                    <td>{{ lauf.modell }}</td>
+                    <td>{{ lauf.anzahl_fragen }}</td>
+                    <td>{{ lauf.treffer_quote }}%</td>
+                    <td>{{ lauf.bewertete_anzahl }}</td>
+                    <td>
+                        <a href="{{ url_for('projekt.testlauf_anzeigen', lauf_id=lauf.lauf_id) }}">Anzeigen</a>
+                        <a href="{{ url_for('projekt.export_testlauf', lauf_id=lauf.lauf_id) }}">CSV</a>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% else %}
+        <p>Keine Testläufe vorhanden.</p>
+        {% endif %}
+    </section>
+</div>
+
+<script>
+// Neuen Testlauf starten
+document.getElementById('btn-neuer-testlauf').addEventListener('click', function() {
+    if (!confirm('Möchten Sie einen neuen Testlauf starten? Die Seite wird währenddessen nicht geschlossen werden dürfen.')) {
+        return;
+    }
+
+    // Button deaktivieren
+    this.disabled = true;
+
+    // Fortschrittsanzeige erstellen
+    const container = document.createElement('div');
+    container.className = 'testlauf-progress';
+    container.innerHTML = '<p>Seite bitte nicht schließen.</p><p>Fortschritt: <span id="progress-text">0 von 0</span></p><ul id="progress-list"></ul>';
+    document.querySelector('.container').insertBefore(container, document.querySelector('.container').firstChild);
+
+    // POST /projekt/testlauf/start
+    fetch('{{ url_for("projekt.testlauf_start") }}', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json'
+        }
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (!data.ok) {
+            document.getElementById('progress-text').textContent = 'Fehler: ' + (data.fehler || 'Unbekannter Fehler');
+            return;
+        }
+
+        const lauf_id = data.lauf_id;
+        const fragen_nummern = data.fragen_nummern;
+        const total = fragen_nummern.length;
+        const progressList = document.getElementById('progress-list');
+
+        // Alle Fragen nacheinander bearbeiten
+        let current = 0;
+
+        function naechsteFrage() {
+            if (current >= total) {
+                // Fertig
+                document.getElementById('progress-text').textContent = 'Fertig!';
+                const link = document.createElement('a');
+                link.href = '{{ url_for("projekt.testlauf_anzeigen", lauf_id="") }}' + lauf_id;
+                link.textContent = 'Zum Testlauf';
+                container.appendChild(link);
+                return;
+            }
+
+            const nr = fragen_nummern[current];
+            document.getElementById('progress-text').textContent = (current + 1) + ' von ' + total;
+
+            // Statuszeile für diese Frage
+            const li = document.createElement('li');
+            li.textContent = nr + ': ';
+            const status = document.createElement('span');
+            status.textContent = '...';
+            li.appendChild(status);
+            progressList.appendChild(li);
+
+            // POST /projekt/testlauf/frage
+            fetch('{{ url_for("projekt.testlauf_frage") }}', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    lauf_id: lauf_id,
+                    nr: nr
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.ok) {
+                    status.textContent = '✓';
+                    status.style.color = 'green';
+                } else {
+                    status.textContent = '✗ ' + (data.fehler || 'Fehler');
+                    status.style.color = 'red';
+                }
+                current++;
+                naechsteFrage();
+            })
+            .catch(err => {
+                status.textContent = '✗ Netzwerkfehler';
+                status.style.color = 'red';
+                current++;
+                naechsteFrage();
+            });
+        }
+
+        naechsteFrage();
+    })
+    .catch(err => {
+        document.getElementById('progress-text').textContent = 'Fehler beim Start: ' + err.message;
+        this.disabled = false;
+    });
+});
+
+// Cache leeren
+document.getElementById('btn-cache-leeren').addEventListener('click', function() {
+    if (!confirm('Möchten Sie den Cache leeren?')) {
+        return;
+    }
+
+    this.disabled = true;
+
+    fetch('{{ url_for("projekt.cache_leeren") }}', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json'
+        }
+    })
+    .then(response => {
+        if (response.ok) {
+            window.location.href = '{{ url_for("projekt.dashboard") }}';
+        } else {
+            alert('Fehler beim Leeren des Cache');
+            this.disabled = false;
+        }
+    })
+    .catch(err => {
+        alert('Fehler: ' + err.message);
+        this.disabled = false;
+    });
+});
+</script>
+{% endblock %}

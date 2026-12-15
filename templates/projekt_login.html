@@ -1,0 +1,31 @@
+<!-- templates/projekt_login.html -->
+<!-- CampusLotse – Login für den geschützten Projektbereich (Bauschritt 9–11) -->
+
+{% extends "base.html" %}
+
+{% block title %}Projektbereich – CampusLotse{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h2>Projektbereich – Login</h2>
+
+    {% if not passwort_gesetzt %}
+    <div class="alert alert-warning">
+        <p>Der Login ist derzeit gesperrt, da das Umgebungsvariable <code>PROJEKT_PASSWORT</code> nicht gesetzt ist.</p>
+        <p>Bitte wenden Sie sich an die Administrator:in, damit das Passwort konfiguriert wird.</p>
+    </div>
+    {% else %}
+    {% if fehler %}
+    <div class="alert alert-danger">
+        <p>{{ fehler }}</p>
+    </div>
+    {% endif %}
+
+    <form method="post" class="form-login">
+        <label for="passwort">Passwort:</label>
+        <input type="password" id="passwort" name="passwort" required aria-label="Passwort">
+        <button type="submit" class="btn">Login</button>
+    </form>
+    {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,190 @@
+<!-- templates/projekt_testlauf.html -->
+<!-- CampusLotse – Testlauf-Anzeige mit Bewertung (Bauschritt 9–11) -->
+
+{% extends "base.html" %}
+
+{% block title %}Testlauf {{ lauf_id }} – CampusLotse{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h2>Testlauf {{ lauf_id }}</h2>
+
+    {% if fehler %}
+    <div class="alert alert-danger">
+        <p>{{ fehler }}</p>
+    </div>
+    {% endif %}
+
+    {% if fragen %}
+    <div class="testlauf-kuerzel">
+        <label for="testlauf-kuerzel">Kürzel (optional, max. 10 Zeichen, wird für alle Bewertungen mitgeschickt):</label>
+        <input type="text" id="testlauf-kuerzel" name="kuerzel" maxlength="10">
+    </div>
+
+    <div class="testlauf-antworten" data-lauf-id="{{ lauf_id }}">
+        {% for f in fragen %}
+        <section class="testlauf-antwort">
+            <h3>{{ f.nr }} – {{ f.kategorie }}</h3>
+
+            <div class="testlauf-frage">
+                <p><strong>Frage:</strong></p>
+                <p class="tl-frage-text">{{ f.frage }}</p>
+            </div>
+
+            <div class="testlauf-erwartet">
+                <p><strong>Erwartete Antwort:</strong></p>
+                <p class="tl-text">{{ f.erwartete_antwort }}</p>
+            </div>
+
+            <div class="testlauf-ki">
+                <p><strong>KI-Antwort:</strong></p>
+                <p class="tl-text">{{ f.ki_antwort }}</p>
+            </div>
+
+            <div class="testlauf-treffer">
+                <p><strong>Treffer:</strong>
+                    {% if f.treffer is sameas true %}
+                        ✓
+                    {% elif f.treffer is sameas false %}
+                        ✗
+                    {% else %}
+                        – (nicht bewertbar)
+                    {% endif %}
+                </p>
+                <p><strong>Verwendete IDs:</strong> {{ f.verwendete_ids | join(', ') }}</p>
+                <p><strong>Gefundene IDs:</strong> {{ f.gefundene_ids | join(', ') }}</p>
+            </div>
+
+            {% if f.nr in bewertete_nrs %}
+            <div class="testlauf-bewertet">
+                <p>✓ bewertet</p>
+            </div>
+            {% else %}
+            <div class="testlauf-bewertung">
+                <form class="bewertung-form" data-nr="{{ f.nr }}">
+                    <div class="bewertung-block">
+                        <div class="bewertung-einzel">
+                            <p class="tl-frage-text">Wie hilfreich ist die Antwort?</p>
+                            <div class="tl-sterne" data-star="0">
+                                <button type="button" class="tl-stern" data-star="1" aria-label="1 von 5 Sternen">★</button>
+                                <button type="button" class="tl-stern" data-star="2" aria-label="2 von 5 Sternen">★</button>
+                                <button type="button" class="tl-stern" data-star="3" aria-label="3 von 5 Sternen">★</button>
+                                <button type="button" class="tl-stern" data-star="4" aria-label="4 von 5 Sternen">★</button>
+                                <button type="button" class="tl-stern" data-star="5" aria-label="5 von 5 Sternen">★</button>
+                            </div>
+                        </div>
+                        <div class="bewertung-einzel">
+                            <p class="tl-frage-text">Würde sie das Anliegen lösen?</p>
+                            <div class="tl-sterne" data-star="0">
+                                <button type="button" class="tl-stern" data-star="1" aria-label="1 von 5 Sternen">★</button>
+                                <button type="button" class="tl-stern" data-star="2" aria-label="2 von 5 Sternen">★</button>
+                                <button type="button" class="tl-stern" data-star="3" aria-label="3 von 5 Sternen">★</button>
+                                <button type="button" class="tl-stern" data-star="4" aria-label="4 von 5 Sternen">★</button>
+                                <button type="button" class="tl-stern" data-star="5" aria-label="5 von 5 Sternen">★</button>
+                            </div>
+                        </div>
+                        <div class="bewertung-einzel">
+                            <p class="tl-frage-text">Wie vertrauenswürdig wirkt sie?</p>
+                            <div class="tl-sterne" data-star="0">
+                                <button type="button" class="tl-stern" data-star="1" aria-label="1 von 5 Sternen">★</button>
+                                <button type="button" class="tl-stern" data-star="2" aria-label="2 von 5 Sternen">★</button>
+                                <button type="button" class="tl-stern" data-star="3" aria-label="3 von 5 Sternen">★</button>
+                                <button type="button" class="tl-stern" data-star="4" aria-label="4 von 5 Sternen">★</button>
+                                <button type="button" class="tl-stern" data-star="5" aria-label="5 von 5 Sternen">★</button>
+                            </div>
+                        </div>
+                        <div class="bewertung-einzel">
+                            <p class="tl-frage-text">Wie richtig ist sie im Vergleich zur erwarteten Antwort?</p>
+                            <div class="tl-sterne" data-star="0">
+                                <button type="button" class="tl-stern" data-star="1" aria-label="1 von 5 Sternen">★</button>
+                                <button type="button" class="tl-stern" data-star="2" aria-label="2 von 5 Sternen">★</button>
+                                <button type="button" class="tl-stern" data-star="3" aria-label="3 von 5 Sternen">★</button>
+                                <button type="button" class="tl-stern" data-star="4" aria-label="4 von 5 Sternen">★</button>
+                                <button type="button" class="tl-stern" data-star="5" aria-label="5 von 5 Sternen">★</button>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-bewertung-absenden" data-nr="{{ f.nr }}">Absenden</button>
+                </form>
+            </div>
+            {% endif %}
+        </section>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+    <p><a href="{{ url_for('projekt.dashboard') }}">Zurück zum Dashboard</a></p>
+</div>
+
+<script>
+// Sterne-Bewertung
+document.querySelectorAll('.tl-sterne').forEach(sterneContainer => {
+    sterneContainer.addEventListener('click', function(e) {
+        if (e.target.classList.contains('tl-stern')) {
+            const star = parseInt(e.target.dataset.star);
+            const container = this;
+            container.dataset.wert = star;
+            container.querySelectorAll('.tl-stern').forEach(s => {
+                if (parseInt(s.dataset.star) <= star) {
+                    s.style.color = 'gold';
+                } else {
+                    s.style.color = 'gray';
+                }
+            });
+        }
+    });
+});
+
+// Bewertung absenden
+document.querySelectorAll('.btn-bewertung-absenden').forEach(btn => {
+    btn.addEventListener('click', function() {
+        const form = this.closest('form');
+        const nr = form.dataset.nr;
+        const lauf_id = form.closest('.testlauf-antworten').dataset.laufId;
+
+        // Werte sammeln
+        const hilfreich = form.querySelector('.bewertung-einzel:nth-child(1) .tl-sterne').dataset.wert || null;
+        const anliegen = form.querySelector('.bewertung-einzel:nth-child(2) .tl-sterne').dataset.wert || null;
+        const vertrauen = form.querySelector('.bewertung-einzel:nth-child(3) .tl-sterne').dataset.wert || null;
+        const richtigkeit = form.querySelector('.bewertung-einzel:nth-child(4) .tl-sterne').dataset.wert || null;
+        const kuerzel = document.getElementById('testlauf-kuerzel').value;
+
+        // Mindestens eine Bewertung nötig
+        if (!hilfreich && !anliegen && !vertrauen && !richtigkeit) {
+            alert('Bitte mindestens eine Bewertung abgeben.');
+            return;
+        }
+
+        // Absenden
+        fetch('{{ url_for("projekt.test_bewertung_speichern") }}', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                lauf_id: lauf_id,
+                nr: nr,
+                hilfreich: hilfreich,
+                anliegen: anliegen,
+                vertrauen: vertrauen,
+                richtigkeit: richtigkeit,
+                kuerzel: kuerzel
+            })
+        })
+        .then(response => response.json())
+        .then(data => {
+            if (data.ok) {
+                // Formular durch "bewertet" ersetzen
+                const bewertungDiv = form.parentElement;
+                bewertungDiv.innerHTML = '<p>✓ bewertet</p>';
+            } else {
+                alert('Fehler: ' + (data.fehler || 'Unbekannter Fehler'));
+            }
+        })
+        .catch(err => {
+            alert('Fehler: ' + err.message);
+        });
+    });
+});
+</script>
+{% endblock %}
