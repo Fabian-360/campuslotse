@@ -12,6 +12,7 @@ import hmac
 import os
 import re
 from flask import Blueprint, render_template, request, jsonify, session, redirect, url_for
+from zoneinfo import ZoneInfo
 import ki
 import datenzugriff
 from wissensbasis import lade_json_datei
@@ -183,10 +184,27 @@ def dashboard():
     testlauf_liste = []
     for lauf_id, fragen in testlaeufe_gruppiert.items():
         if fragen:
-            # Datum und Modell aus der ersten Datei
-            erste_frage = fragen[0]
-            datum = erste_frage.get('datum', '')
-            modell = erste_frage.get('modell', '')
+            # startzeit = kleinster Wert von 'datum' aller Datensätze dieses Laufs
+            startzeiten = [f.get('datum') for f in fragen if f.get('datum')]
+            if startzeiten:
+                startzeit = min(startzeiten)
+            else:
+                startzeit = ""
+
+            # zeit in deutsche Zeit umrechnen
+            try:
+                if startzeit:
+                    dt = datetime.datetime.strptime(startzeit, '%Y-%m-%d %H:%M:%S')
+                    dt_utc = dt.replace(tzinfo=datetime.timezone.utc)
+                    dt_berlin = dt_utc.astimezone(ZoneInfo("Europe/Berlin"))
+                    zeit = dt_berlin.strftime('%d.%m.%Y %H:%M')
+                else:
+                    zeit = "–"
+            except Exception:
+                if startzeit:
+                    zeit = startzeit[:16] + " UTC"
+                else:
+                    zeit = "–"
 
             # Anzahl Fragen
             anzahl_fragen = len(fragen)
@@ -218,16 +236,18 @@ def dashboard():
 
             testlauf_liste.append({
                 'lauf_id': lauf_id,
-                'datum': datum,
-                'modell': modell,
+                'datum': startzeit,
+                'modell': fragen[0].get('modell', ''),
                 'anzahl_fragen': anzahl_fragen,
                 'treffer_quote': treffer_quote,
                 'fehler_anzahl': fehler_anzahl,
-                'bewertete_anzahl': bewertete_anzahl
+                'bewertete_anzahl': bewertete_anzahl,
+                'startzeit': startzeit,
+                'zeit': zeit
             })
 
-    # Sortieren nach Datum (neueste zuerst)
-    testlauf_liste.sort(key=lambda x: x['lauf_id'], reverse=True)
+    # Sortieren nach startzeit absteigend (neuester zuerst)
+    testlauf_liste.sort(key=lambda x: x['startzeit'] or '', reverse=True)
 
     return render_template('projekt.html',
                            real_themen_anzahl=real_themen_anzahl,
