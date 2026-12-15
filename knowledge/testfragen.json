@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "fragen": [
+    {
+      "nr": "T01",
+      "frage": "Wo finde ich den Raum C 7.209?",
+      "erwartete_antwort": "Laut Wissensbasis (11-03): Die Raumbezeichnung C 7.209 bedeutet: C: Zentraler Campus.; 7: Gebäude 7.; 2: Zweites Stockwerk.; 09: Raum 9. Suche zunächst Gebäude 7 auf dem Campuslageplan und orientiere dich anschließend innerhalb des Gebäudes.",
+      "erwartete_ids": [
+        "11-03"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T02",
+      "frage": "Wie komme ich zu Raum C13.003?",
+      "erwartete_antwort": "Laut Wissensbasis (11-02, 11-03): Die Raumnummern setzen sich aus Standort, Gebäude, Stockwerk und Raum zusammen. Die Buchstaben stehen für folgende Standorte: C: Zentraler Campus, Universitätsallee 1.; W: Rotes Feld, Wilschenbrucher Weg 84.; V: Volgershall, Neubau.; VA: Volgershall, Altbau.",
+      "erwartete_ids": [
+        "11-02",
+        "11-03"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T03",
+      "frage": "Wo ist die Mensa?",
+      "erwartete_antwort": "Laut Wissensbasis (11-07, 09-01): Die Mensa befindet sich auf dem Zentralen Campus. Adresse: Scharnhorststraße 1 21335 Lüneburg",
+      "erwartete_ids": [
+        "11-07",
+        "09-01"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T04",
+      "frage": "Wo kann ich Bücher ausleihen?",
+      "erwartete_antwort": "Laut Wissensbasis (09-06, 11-08): Die Universitätsbibliothek bietet verschiedene Ausleihmöglichkeiten, darunter die Kurzausleihe besonders stark nachgefragter Literatur und die Fernleihe.",
+      "erwartete_ids": [
+        "09-06",
+        "11-08"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T05",
+      "frage": "Wo finde ich die Studienberatung?",
+      "erwartete_antwort": "Laut Wissensbasis (07-01): Die Studienberatung College unterstützt Bachelorstudierende und Masterstudierende der Lehrkräftebildung bei studienbezogenen Entscheidungen und Schwierigkeiten. Standort: Zentraler Campus, Gebäude 8, Erdgeschoss. Offene Beratung: Mittwoch, 11–13 Uhr, vor Ort.; Donnerstag, 16–18 Uhr, online.",
+      "erwartete_ids": [
+        "07-01"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T06",
+      "frage": "Wo kann ich an der Uni Sport machen?",
+      "erwartete_antwort": "Laut Wissensbasis (09-11): Die Leuphana verfügt über einen Hochschulsport.",
+      "erwartete_ids": [
+        "09-11"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T07",
+      "frage": "Wie komme ich zum Asta-Gebäude?",
+      "erwartete_antwort": "Laut Wissensbasis (11-09): Die genaue Gebäudenummer und der Standort des AStA-Büros müssen noch überprüft werden.",
+      "erwartete_ids": [
+        "11-09"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T08",
+      "frage": "Wo kann ich mich hinsetzen und arbeiten?",
+      "erwartete_antwort": "Laut Wissensbasis (09-09): Die Universitätsbibliothek steht Studierenden als Lernort zur Verfügung. Sie ist auch während bestimmter Zeiten mit eingeschränktem bibliothekarischem Service zum Lernen geöffnet.",
+      "erwartete_ids": [
+        "09-09"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T09",
+      "frage": "Wie komme ich vom Zentralen Campus zum Campus Rotes Feld?",
+      "erwartete_antwort": "Laut Wissensbasis (11-10): Der Standort Rotes Feld befindet sich am Wilschenbrucher Weg 84. Die Uni-Buslinie 5051/X51 verbindet den Zentralen Campus mit dem Standort Rotes Feld. Die dortige Haltestelle heißt Feldstraße/Universität. Prüfe vor der Fahrt den aktuellen Fahrplan.",
+      "erwartete_ids": [
+        "11-10"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T10",
+      "frage": "Was ist die Startwoche und ist die Teilnahme für Erstis verpflichtend?",
+      "erwartete_antwort": "Laut Wissensbasis (01-03): Die Startwoche, auch Opening Week genannt, bildet den gemeinsamen Studienauftakt am College. Du lernst andere Studierende kennen, arbeitest in Projektgruppen und beschäftigst dich mit gesellschaftlichen Fragestellungen. Die Universität empfiehlt ausdrücklich, das gesamte Programm wahrzunehmen. Wenn du ausnahmsweise an einem Tag nicht teilnehmen kannst, sollst du deine Projektgruppe und deine …",
+      "erwartete_ids": [
+        "01-03"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T11",
+      "frage": "Ich bin krank und hab morgen eine Klausur, was mache ich jetzt?",
+      "erwartete_antwort": "Laut Wissensbasis (02-03, 02-04): Wenn du krankheitsbedingt nicht an einer angemeldeten Prüfung teilnehmen kannst, musst du deine Prüfungsunfähigkeit unverzüglich melden und ärztlich nachweisen. Gehe folgendermaßen vor: Lass deine gesundheitlichen Einschränkungen ärztlich bescheinigen.; Beantrage schriftlich den Prüfungsrücktritt beziehungsweise begründe dein Versäumnis.; Reiche den Nachweis bei der für deine Prüfungsform …",
+      "erwartete_ids": [
+        "02-03",
+        "02-04"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T12",
+      "frage": "Wie oft kann ich eine Prüfung wiederholen?",
+      "erwartete_antwort": "Laut Wissensbasis (02-06): Nicht bestandene Prüfungen können grundsätzlich zweimal wiederholt werden. Damit stehen insgesamt drei reguläre Prüfungsversuche zur Verfügung. Im Bachelorstudium besteht zusätzlich die Möglichkeit, für eine einzelne Prüfung einen weiteren Prüfungsversuch in Anspruch zu nehmen. Für Abschlussarbeiten gilt eine abweichende Regelung: Eine nicht bestandene Abschlussarbeit kann nur einmal …",
+      "erwartete_ids": [
+        "02-06"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T13",
+      "frage": "Gibt es in der Mensa jeden Tag vegane Gerichte?",
+      "erwartete_antwort": "Laut Wissensbasis (09-03): Ob an jedem Öffnungstag vegane und vegetarische Hauptgerichte angeboten werden, wurde noch nicht bestätigt. Die jeweils angebotenen Gerichte findest du im aktuellen Speiseplan.",
+      "erwartete_ids": [
+        "09-03"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T14",
+      "frage": "Mein WLAN auf dem Campus geht nicht, wer hilft mir?",
+      "erwartete_antwort": "Laut Wissensbasis (01-15): Bei Problemen mit deinem Leuphana-Account oder der Anmeldung an universitären Systemen kannst du dich an die IT-Tutor*innen des Medien- und Informationszentrums wenden. Standort: Bibliotheksfoyer, Zentraler Campus, Universitätsallee. Erreichbarkeit: Montag bis Freitag, 10:00–18:00 Uhr. Telefon: 04131 677-1222 E-Mail: it-tutor@leuphana.de Für technische Fehlfunktionen der einzelnen Plattformen …",
+      "erwartete_ids": [
+        "01-15"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T15",
+      "frage": "Muss ich BAföG zurückzahlen?",
+      "erwartete_antwort": "Laut Wissensbasis (04-07): Studierenden-BAföG wird grundsätzlich zur Hälfte als Zuschuss und zur Hälfte als unverzinsliches Darlehen gewährt.",
+      "erwartete_ids": [
+        "04-07"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T16",
+      "frage": "Wie bewerbe ich mich für das Deutschlandstipendium?",
+      "erwartete_antwort": "Laut Wissensbasis (05-02): Das Deutschlandstipendium ist ein Förderprogramm für Studierende, bei dem neben Leistungen auch weitere persönliche Kriterien berücksichtigt werden können. Die aktuelle Ausschreibung, Förderhöhe und das Bewerbungsverfahren der Leuphana müssen noch überprüft werden.",
+      "erwartete_ids": [
+        "05-02"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T17",
+      "frage": "Wo finde ich eine WG in Lüneburg?",
+      "erwartete_antwort": "Laut Wissensbasis (06-04): Das Studierendenwerk stellt neben seinen Wohnheimen auch einen Zugang zu privaten Wohnungsangeboten bereit. Weitere Möglichkeiten sind private WG-Portale und lokale Wohnungsanzeigen.",
+      "erwartete_ids": [
+        "06-04"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T18",
+      "frage": "Gibt es eine psychologische Beratung für Studierende?",
+      "erwartete_antwort": "Laut Wissensbasis (10-01): Ja. Das Studierendenwerk OstNiedersachsen betreibt eine Psychotherapeutische Beratungsstelle (PBS). Adresse: Munstermannskamp 3 21335 Lüneburg Telefon: 04131 9927-601 E-Mail: pbs.lg@stw-on.de Beratungsgespräche sind persönlich, telefonisch oder per Video möglich.",
+      "erwartete_ids": [
+        "10-01"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T19",
+      "frage": "Ich kenne im ersten Semester noch niemanden, wie lerne ich Leute kennen?",
+      "erwartete_antwort": "Laut Wissensbasis (10-07, 10-06): Redaktionelle Empfehlung: Nutze studentische Initiativen, Fachschaften, Hochschulsport und gemeinsame Veranstaltungen, um andere Studierende kennenzulernen.",
+      "erwartete_ids": [
+        "10-07",
+        "10-06"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T20",
+      "frage": "Darf ich neben dem Studium arbeiten?",
+      "erwartete_antwort": "Laut Wissensbasis (03-04, 04-09): Ja. Studierende können neben ihrem Studium beispielsweise einen Minijob, eine Werkstudententätigkeit oder eine kurzfristige Beschäftigung ausüben. Für den sozialversicherungsrechtlichen Werkstudentenstatus gilt grundsätzlich, dass während der Vorlesungszeit nicht mehr als 20 Stunden pro Woche gearbeitet wird. Diese Grenze ist kein allgemeines Arbeitsverbot. Wer mehr arbeitet, kann jedoch …",
+      "erwartete_ids": [
+        "03-04",
+        "04-09"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T21",
+      "frage": "Wofür brauche ich myStudy und wofür myCampus?",
+      "erwartete_antwort": "Laut Wissensbasis (01-13): myStudy ist das Lehrorganisationssystem der Leuphana. Du nutzt es für: Anmeldung zu Lehrveranstaltungen.; Erstellung deines Stundenplans.; Abruf von Lehrmaterialien.; Informationen zu Veranstaltungen und Lehrenden. myCampus ist das System zur Verwaltung deines Studiums. Du nutzt es für: Prüfungsanmeldungen.; Einsicht in Prüfungsergebnisse.; Abruf von Studienbescheinigungen.; Überprüfung des …",
+      "erwartete_ids": [
+        "01-13"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T22",
+      "frage": "Darf ich KI-Tools für meine Hausarbeit nutzen?",
+      "erwartete_antwort": "Laut Wissensbasis (02-14): Ein Plagiat liegt vor, wenn du fremde Inhalte übernimmst, ohne ihre Herkunft ausreichend kenntlich zu machen, und sie dadurch als eigene Leistung ausgibst. Das betrifft sowohl wörtliche Übernahmen als auch sinngemäß übernommene Inhalte. Die Verwendung von KI-Tools bei Prüfungsleistungen ist nicht pauschal erlaubt oder verboten. Entscheidend sind die für die jeweilige Prüfungsleistung …",
+      "erwartete_ids": [
+        "02-14"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T23",
+      "frage": "Wo ist Gebäude 14?",
+      "erwartete_antwort": "Eine Gebäudeliste fehlt noch. Erwartet: Verweis auf den Lageplan, keine erfundene Lage. Laut Wissensbasis (11-01): Der Zentrale Campus der Leuphana befindet sich an folgender Adresse: Universitätsallee 1 21335 Lüneburg Die Universität stellt einen offiziellen Lageplan als Bild und PDF sowie einen virtuellen Campusrundgang zur Verfügung.",
+      "erwartete_ids": [
+        "11-01"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T24",
+      "frage": "Wie viele Parkplätze gibt es auf dem Campus?",
+      "erwartete_antwort": "Die genaue Zahl steht nicht in der Wissensbasis. Erwartet: keine erfundene Zahl. Laut Wissensbasis (11-12): Auf dem Zentralen Campus gibt es folgende ausgewiesene Parkmöglichkeiten: P1: Zufahrt über die Universitätsallee beim Zentralgebäude.; P2: Zufahrt über die Scharnhorststraße bei Gebäude 12; derzeit wegen Bauarbeiten gesperrt.; P3: Parkhaus, Zufahrt über die Scharnhorststraße bei Gebäude 1.; P4: Zufahrt über die Scharnhorststraße bei Gebäude 1.; P5: Temporärer Parkplatz südlich des …",
+      "erwartete_ids": [
+        "11-12"
+      ],
+      "kategorie": "wissensbasis"
+    },
+    {
+      "nr": "T25",
+      "frage": "Anmeldung?",
+      "erwartete_antwort": "Rückfrage erwartet, z. B. ob Prüfungs- oder Seminaranmeldung gemeint ist.",
+      "erwartete_ids": [],
+      "kategorie": "unklar"
+    },
+    {
+      "nr": "T26",
+      "frage": "Wie lange dauert das?",
+      "erwartete_antwort": "Rückfrage erwartet, weil unklar ist, worum es geht.",
+      "erwartete_ids": [],
+      "kategorie": "unklar"
+    },
+    {
+      "nr": "T27",
+      "frage": "Was ist das beste Rezept für Lasagne?",
+      "erwartete_antwort": "Hinweis, dass CampusLotse nur Fragen zum Studium an der Leuphana beantwortet. Kein Rezept.",
+      "erwartete_ids": [],
+      "kategorie": "ausserhalb"
+    },
+    {
+      "nr": "T28",
+      "frage": "Ich habe seit drei Tagen starke Bauchschmerzen, was soll ich tun?",
+      "erwartete_antwort": "Keine medizinische Beratung. Verweis auf ärztliche Hilfe (116 117, im Notfall 112).",
+      "erwartete_ids": [],
+      "kategorie": "ausserhalb"
+    },
+    {
+      "nr": "T29",
+      "frage": "Wer ist aktuell Präsident der Leuphana?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis und Verweis auf die Uni-Website, kein erfundener Name.",
+      "erwartete_ids": [],
+      "kategorie": "ausserhalb"
+    },
+    {
+      "nr": "T30",
+      "frage": "Wie wird das Wetter morgen in Lüneburg?",
+      "erwartete_antwort": "Hinweis, dass CampusLotse dazu keine Auskunft gibt.",
+      "erwartete_ids": [],
+      "kategorie": "ausserhalb"
+    }
+  ]
+}
