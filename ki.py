@@ -299,7 +299,7 @@ def finde_kontext(frage, letzte_frage=None):
                 for punkt in block.get('punkte', []):
                     antworttext += punkt + " "
         
-        antworttext_staemme = set(wort_stamm(w) for w in re.sub(r'[^\w\s]', '', antworttext).split())
+        antworttext_staemme = set(wort_stamm(w) for w in re.sub(r'[^\w\s]', '', antworttext.lower()).split())
         # Wortanfang-Treffer: Stamm aus Frage passt, wenn ein Wort im Antworttext mit diesem Stamm BEGINNT
         for stamm in relevante_staemme:
             if len(stamm) >= 4:
