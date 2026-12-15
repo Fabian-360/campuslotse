@@ -40,6 +40,8 @@ SYNONYME = {
     "buch": ["bibliothek", "ausleihe"],
     "sport": ["hochschulsport"],
     "parken": ["parkplatz", "parkmöglichkeiten"],
+    "parkplätze": ["parken", "parkmöglichkeiten"],
+    "parkplatz": ["parken", "parkmöglichkeiten"],
     "krank": ["prüfungsunfähigkeit", "attest"],
     "geld": ["finanzierung"],
     "wohnung": ["wohnen", "wohnheim"]
@@ -81,7 +83,9 @@ SAIA_MODELL_DEFAULT = "qwen3-30b-a3b-instruct-2507"
 # System-Anweisung für die KI (Bauschritt 7 erweitert)
 SYSTEM_ANWEISUNG = """Du bist CampusLotse, ein Assistent für Studierende der Leuphana Universität Lüneburg. Du antwortest ausschließlich auf Grundlage der mitgelieferten geprüften Einträge. Erfinde keine Fakten, Fristen, Beträge, Telefonnummern oder Links. Wenn die Einträge die Frage nicht beantworten, sag das ehrlich und empfiehl das Infoportal der Leuphana oder die passende Beratungsstelle aus den Einträgen. Antworte auf Deutsch, in Du-Form, freundlich, klar und kurz (höchstens 200 Wörter), als reiner Text ohne Markdown. Wenn die Frage unklar ist oder mehrere Dinge gemeint sein können, stelle EINE kurze Rückfrage statt zu raten. Bei Abläufen verwende nummerierte Schritte als Text (1. ..., 2. ..., ...). Fragen außerhalb von Studium und Campus (z. B. Gesundheit, Rechtsfragen) beantworte nicht inhaltlich, sondern verweise freundlich auf passende Stellen (bei Gesundheit: Arzt bzw. ärztlicher Bereitschaftsdienst 116 117, bei Notfall 112). Wenn jemand von einer Krise, Suizidgedanken oder Selbstverletzung schreibt: Reagiere einfühlsam, nenne die TelefonSeelsorge (0800 111 0 111 oder 0800 111 0 222, kostenlos, rund um die Uhr), bei akuter Gefahr den Notruf 112 und die Psychologische Beratung des Studierendenwerks. Erstelle zusätzlich eine anonyme Zusammenfassung: themen (nur aus der vorgegebenen Liste), höchstens 3 kurze neutrale stichworte und eine neutrale kernfrage. Die Zusammenfassung darf KEINE persönlichen Angaben enthalten. Gib NUR dieses JSON zurück: {"antwort": "...", "verwendete_ids": [...], "themen": [...], "stichworte": [...], "kernfrage": "...", "rueckfrage": true/false}
 Gib die Aussagen der Einträge inhaltlich genau wieder. Verändere keine Fakten, Beträge, Bedingungen oder Zuordnungen.
-Besteht die Frage nur aus ein bis zwei Wörtern oder ist unklar, worauf sie sich bezieht, stelle IMMER eine kurze Rückfrage mit Auswahlmöglichkeiten und beantworte nichts inhaltlich. Setze dann rueckfrage auf true."""
+Besteht die Frage nur aus ein bis zwei Wörtern oder ist unklar, worauf sie sich bezieht, stelle IMMER eine kurze Rückfrage mit Auswahlmöglichkeiten und beantworte nichts inhaltlich. Setze dann rueckfrage auf true.
+Sprich die Person immer mit Du an, nie mit Sie.
+Trage in verwendete_ids immer alle Frage-IDs der Einträge ein, auf die sich deine Antwort stützt."""
 
 # Gültige Themen-Kurznamen
 GUELTIGE_THEMEN = [
@@ -198,7 +202,7 @@ def _frage_ki_api_anfrage(api_key, modell, verlauf_nachrichten, frage, kontext):
             if json_match:
                 json_str = json_match.group(0)
                 try:
-                    ergebnis = json.loads(json_str)
+                    ergebnis = json.loads(json_str, strict=False)
                     rueckfrage_wert = ergebnis.get('rueckfrage', False)
                     rueckfrage = rueckfrage_wert is True
                     return ({
@@ -210,8 +214,8 @@ def _frage_ki_api_anfrage(api_key, modell, verlauf_nachrichten, frage, kontext):
                         'rueckfrage': rueckfrage,
                         'modell': modell
                     }, False)
-                except json.JSONDecodeError:
-                    print(f"[KI-Fehler] JSON ungültig (Länge: {len(antwort)})", flush=True)
+                except json.JSONDecodeError as e:
+                    print(f"[KI-Fehler] JSON ungültig (Länge: {len(antwort)}, Grund: {e.msg}, Position: {e.pos})", flush=True)
                     return (None, True)
             else:
                 print(f"[KI-Fehler] kein JSON gefunden", flush=True)
