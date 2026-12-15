@@ -1050,3 +1050,86 @@ input[type="radio"][name^="vertrauen-"]:checked + .stern-label {
 .ki-bewertung-btn {
     margin-top: var(--spacing-medium);
 }
+/* TRANSPARENZ (Bauschritt 8) */
+
+/* Transparenzansicht */
+.transparenz-abschnitt {
+    margin-bottom: var(--spacing-large);
+}
+
+.transparenz-abschnitt h3 {
+    color: var(--color-primary-dark);
+    margin-bottom: var(--spacing-small);
+}
+
+.transparenz-abschnitt p {
+    margin-bottom: var(--spacing-small);
+}
+
+.transparenz-abschnitt ol {
+    margin-left: var(--spacing-medium);
+    margin-bottom: var(--spacing-small);
+}
+
+.transparenz-abschnitt li {
+    margin-bottom: var(--spacing-small);
+}
+
+.transparenz-abschnitt a {
+    color: var(--color-primary);
+}
+
+/* KI-Transparenz-Details in der Chat-Antwort */
+.ki-transparenz-details {
+    margin-top: var(--spacing-medium);
+    padding: var(--spacing-small);
+    border: 1px solid var(--color-text-light);
+    border-radius: 4px;
+    background-color: var(--color-background);
+}
+
+.ki-transparenz-details summary {
+    cursor: pointer;
+    font-weight: bold;
+    padding: var(--spacing-small);
+}
+
+.ki-transparenz-details summary:hover {
+    color: var(--color-primary);
+}
+
+.ki-transparenz-inhalt {
+    margin-top: var(--spacing-small);
+    padding-left: var(--spacing-medium);
+}
+
+.ki-transparenz-inhalt h4 {
+    margin-bottom: var(--spacing-small);
+    color: var(--color-primary-dark);
+}
+
+.ki-transparenz-inhalt ul {
+    margin-left: var(--spacing-medium);
+    margin-bottom: var(--spacing-medium);
+}
+
+.ki-transparenz-inhalt li {
+    margin-bottom: var(--spacing-small);
+}
+
+.ki-status-zeichen {
+    font-weight: bold;
+    color: var(--color-success);
+}
+
+.ki-status-zeichen:not(:first-child) {
+    margin-left: var(--spacing-small);
+}
+
+.ki-transparenz-inhalt p {
+    margin-bottom: var(--spacing-small);
+}
+
+.ki-transparenz-inhalt a {
+    color: var(--color-primary);
+}
