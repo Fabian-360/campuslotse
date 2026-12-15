@@ -1,0 +1,1048 @@
+/* static/css/style.css */
+/* CampusLotse – Design & Benutzerführung (Bauschritt 3: Wissensbasis) */
+
+/* =========================================
+   DESIGN SYSTEM – CSS-VARIABLEN
+   ========================================= */
+:root {
+    --color-primary: #3498db;
+    --color-primary-dark: #2980b9;
+    --color-secondary: #2c3e50;
+    --color-secondary-dark: #1a252f;
+    --color-background: #f5f7fa;
+    --color-text: #333;
+    --color-text-light: #666;
+    --color-white: #ffffff;
+    --color-warning: #f39c12;
+    --color-warning-bg: #fef9e7;
+    --color-success: #27ae60;
+    --color-success-bg: #e9f7ef;
+
+    --spacing-small: 10px;
+    --spacing-medium: 20px;
+    --spacing-large: 40px;
+
+    --font-size-heading: 2rem;
+    --font-size-subheading: 1.5rem;
+    --font-size-normal: 1rem;
+    --font-size-small: 0.9rem;
+}
+
+/* =========================================
+   RESET & BASIS
+   ========================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-background);
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-medium);
+}
+
+/* =========================================
+   HEADER & NAVIGATION
+   ========================================= */
+.site-header {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    padding: var(--spacing-large) 0;
+}
+
+.site-header .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.site-header h1 {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-small);
+}
+
+.site-header h1 a {
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+.main-nav {
+    display: flex;
+    gap: var(--spacing-medium);
+}
+
+.main-nav a {
+    color: var(--color-white);
+    text-decoration: none;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+.main-nav a:hover {
+    opacity: 0.8;
+}
+
+/* =========================================
+   MAIN CONTENT
+   ========================================= */
+.main-content {
+    padding: var(--spacing-large) 0;
+}
+
+.hero {
+    background-color: var(--color-white);
+    padding: var(--spacing-large) 0;
+    text-align: center;
+    border-radius: 12px;
+    margin-bottom: var(--spacing-large);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.hero h2 {
+    font-size: var(--font-size-heading);
+    margin-bottom: var(--spacing-small);
+    color: var(--color-secondary);
+}
+
+.hero p {
+    font-size: var(--font-size-normal);
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-medium);
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    font-size: var(--font-size-normal);
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-dark);
+}
+
+.btn-secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-secondary-dark);
+}
+
+.themen-grid {
+    background-color: var(--color-background);
+    padding: var(--spacing-large) 0;
+}
+
+.themen-liste {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-medium);
+}
+
+.thema-kachel {
+    background-color: var(--color-white);
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    text-align: center;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    color: var(--color-text);
+}
+
+.thema-kachel:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.thema-kachel h4 {
+    font-size: var(--font-size-normal);
+    margin: 0;
+}
+
+.themen-liste li {
+    margin-bottom: var(--spacing-small);
+}
+
+.themen-liste a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.themen-liste a:hover {
+    text-decoration: underline;
+}
+
+.page-content {
+    background-color: var(--color-white);
+    padding: var(--spacing-large);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.page-content h2 {
+    font-size: var(--font-size-heading);
+    margin-bottom: var(--spacing-medium);
+    color: var(--color-secondary);
+}
+
+.page-content p {
+    color: var(--color-text-light);
+}
+
+/* =========================================
+   BEREICH-HINWEIS
+   ========================================= */
+.bereich-hinweis {
+    background-color: var(--color-warning-bg);
+    border-left: 4px solid var(--color-warning);
+    padding: var(--spacing-medium);
+    margin-bottom: var(--spacing-large);
+    border-radius: 4px;
+}
+
+.bereich-hinweis p {
+    margin: 0;
+    color: var(--color-text);
+}
+
+/* =========================================
+   FRAGEN-LISTE (ACCORDION)
+   ========================================= */
+.fragen-liste {
+    margin-top: var(--spacing-large);
+}
+
+.frage-karte {
+    background-color: var(--color-white);
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-bottom: var(--spacing-medium);
+    overflow: hidden;
+}
+
+.frage-ueberschrift {
+    width: 100%;
+    padding: var(--spacing-medium);
+    background-color: var(--color-white);
+    border: none;
+    text-align: left;
+    font-size: var(--font-size-normal);
+    font-weight: 600;
+    color: var(--color-text);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.2s;
+}
+
+.frage-ueberschrift:hover {
+    background-color: var(--color-background);
+}
+
+.frage-text {
+    flex: 1;
+    padding-right: var(--spacing-medium);
+}
+
+.frage-icon {
+    font-size: 1.5rem;
+    color: var(--color-primary);
+    font-weight: 300;
+    transition: transform 0.2s;
+}
+
+.frage-inhalt {
+    padding: 0 var(--spacing-medium) var(--spacing-medium);
+}
+
+.frage-inhalt[hidden] {
+    display: none;
+}
+
+/* =========================================
+   STATUS-HINWEIS (UNGEPRÜFT)
+   ========================================= */
+.status-hinweis {
+    background-color: var(--color-warning-bg);
+    border: 1px solid var(--color-warning);
+    padding: var(--spacing-small) var(--spacing-medium);
+    border-radius: 4px;
+    margin-bottom: var(--spacing-medium);
+}
+
+.status-hinweis p {
+    margin: 0;
+    color: var(--color-text);
+    font-size: var(--font-size-small);
+}
+
+/* =========================================
+   ANTWORT-STILE
+   ========================================= */
+.frage-antwort {
+    margin-bottom: var(--spacing-medium);
+}
+
+.frage-antwort p {
+    margin-bottom: var(--spacing-small);
+    color: var(--color-text);
+}
+
+.frage-antwort ul,
+.frage-antwort ol {
+    margin-bottom: var(--spacing-small);
+    padding-left: var(--spacing-medium);
+}
+
+.frage-antwort li {
+    margin-bottom: var(--spacing-small);
+    color: var(--color-text);
+}
+
+.frage-antwort h4 {
+    color: var(--color-secondary);
+    margin: var(--spacing-medium) 0 var(--spacing-small);
+}
+
+/* =========================================
+   QUELLEN & PRÜFDATUM
+   ========================================= */
+.frage-quellen {
+    margin-top: var(--spacing-medium);
+    padding-top: var(--spacing-medium);
+    border-top: 1px solid #e0e0e0;
+}
+
+.quellen-ueberschrift {
+    font-size: var(--font-size-small);
+    font-weight: 600;
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-small);
+}
+
+.frage-quellen ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.frage-quellen li {
+    margin-bottom: var(--spacing-small);
+}
+
+.frage-quellen a {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-size: var(--font-size-small);
+}
+
+.frage-quellen a:hover {
+    text-decoration: underline;
+}
+
+.frage-pruefdatum {
+    font-size: var(--font-size-small);
+    color: var(--color-text-light);
+    margin-top: var(--spacing-small);
+}
+
+/* =========================================
+   OFFENE PUNKTE
+   ========================================= */
+.offene-punkte {
+    background-color: #fff3cd;
+    border: 1px solid #ffc107;
+    padding: var(--spacing-small) var(--spacing-medium);
+    border-radius: 4px;
+    margin-top: var(--spacing-medium);
+}
+
+.offene-punkte p {
+    margin: 0;
+    font-size: var(--font-size-small);
+    color: var(--color-text);
+}
+
+/* =========================================
+   INHALT PLATZHALTER
+   ========================================= */
+.inhalt-platzhalter {
+    text-align: center;
+    padding: var(--spacing-large);
+    color: var(--color-text-light);
+}
+
+.inhalt-platzhalter p {
+    margin-bottom: var(--spacing-small);
+}
+
+/* =========================================
+   ZURÜCK-LINK
+   ========================================= */
+.zurueck-link {
+    margin-top: var(--spacing-large);
+    padding-top: var(--spacing-medium);
+    border-top: 1px solid #e0e0e0;
+}
+
+.zurueck-link a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.zurueck-link a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   BILDER IN THEMA-SEITEN
+   ========================================= */
+.thema-bild {
+    margin: var(--spacing-large) 0;
+    text-align: center;
+}
+
+.thema-bild img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.thema-bild img:hover {
+    transform: scale(1.02);
+}
+
+.bild-legend {
+    font-size: var(--font-size-small);
+    color: var(--color-text-light);
+    margin-top: var(--spacing-small);
+    font-style: italic;
+}
+
+.thema-links {
+    margin-top: var(--spacing-medium);
+}
+
+.thema-links p {
+    margin-bottom: var(--spacing-small);
+}
+
+.thema-links a {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.thema-links a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+.site-footer {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    text-align: center;
+    padding: var(--spacing-large) 0;
+    margin-top: var(--spacing-large);
+}
+
+.footer-note {
+    font-size: var(--font-size-small);
+    margin: var(--spacing-small) 0;
+    opacity: 0.8;
+}
+
+.footer-nav {
+    margin-top: var(--spacing-medium);
+}
+
+.footer-nav a {
+    color: var(--color-white);
+    text-decoration: none;
+    margin: 0 var(--spacing-small);
+    opacity: 0.8;
+}
+
+.footer-nav a:hover {
+    opacity: 1;
+}
+
+/* =========================================
+   404-SEITE
+   ========================================= */
+.page-content h2 {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-medium);
+}
+
+.page-content p {
+    margin-bottom: var(--spacing-medium);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+@media (max-width: 768px) {
+    .site-header h1 {
+        font-size: 1.6rem;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .themen-liste {
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    }
+
+    .hero h2 {
+        font-size: 1.4rem;
+    }
+
+    .frage-ueberschrift {
+        font-size: var(--font-size-small);
+        padding: var(--spacing-small);
+    }
+
+    .page-content {
+        padding: var(--spacing-medium);
+    }
+}
+
+/* =========================================
+   SUCHE UND QUELLEN (Bauschritt 4)
+   ========================================= */
+.suche-formular {
+    display: flex;
+    gap: var(--spacing-small);
+    margin-bottom: var(--spacing-medium);
+}
+
+.suche-formular input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    font-size: var(--font-size-normal);
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.suche-formular button {
+    padding: 10px 20px;
+    font-size: var(--font-size-normal);
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.suche-formular button:hover {
+    background-color: var(--color-primary-dark);
+}
+
+.suchergebnisse-anzahl {
+    margin-bottom: var(--spacing-medium);
+    font-weight: 600;
+}
+
+.suche-ergebnis {
+    background-color: var(--color-white);
+    padding: var(--spacing-medium);
+    border-radius: 8px;
+    margin-bottom: var(--spacing-medium);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.suche-ergebnis h3 {
+    margin-bottom: var(--spacing-small);
+}
+
+.suche-ergebnis h3 a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.suche-ergebnis h3 a:hover {
+    text-decoration: underline;
+}
+
+.suche-thema {
+    font-size: var(--font-size-small);
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-small);
+}
+
+.suche-ausschnitt {
+    font-size: var(--font-size-small);
+    color: var(--color-text);
+    background-color: #f0f0f0;
+    padding: var(--spacing-small);
+    border-radius: 4px;
+    margin-top: var(--spacing-small);
+}
+
+.quellen-katalog {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--spacing-medium);
+}
+
+.quelle-karte {
+    background-color: var(--color-white);
+    padding: var(--spacing-medium);
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.quelle-karte h3 {
+    margin-bottom: var(--spacing-small);
+    color: var(--color-secondary);
+    flex-shrink: 0;
+}
+
+.quelle-karte p {
+    margin-bottom: var(--spacing-small);
+    font-size: var(--font-size-small);
+}
+
+.quelle-karte a {
+    color: var(--color-primary);
+    text-decoration: none;
+    word-break: break-all;
+}
+
+.quelle-karte a:hover {
+    text-decoration: underline;
+}
+
+.quelle-themen {
+    font-size: var(--font-size-small);
+    color: var(--color-text-light);
+    margin-top: auto;
+    padding-top: var(--spacing-medium);
+    border-top: 1px solid #eee;
+}
+
+.quelle-anzahl {
+    font-size: var(--font-size-small);
+    color: var(--color-text-light);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .suche-formular {
+        flex-direction: column;
+    }
+
+    .quellen-katalog {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   HEADER-SUCHE (Bauschritt 4)
+   ========================================= */
+.header-suche {
+    display: flex;
+    gap: var(--spacing-small);
+    margin-top: var(--spacing-medium);
+    justify-content: center;
+}
+
+.header-suche input[type="text"] {
+    padding: 8px 12px;
+    font-size: var(--font-size-small);
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 200px;
+}
+
+.header-suche button {
+    padding: 8px 12px;
+    font-size: var(--font-size-normal);
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.header-suche button:hover {
+    background-color: var(--color-primary-dark);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .site-header .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-bottom: var(--spacing-medium);
+    }
+
+    .header-suche {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .header-suche input[type="text"] {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   BEWERTUNG (Bauschritt 5)
+   ========================================= */
+.bewertung-block {
+    margin-top: var(--spacing-large);
+    padding-top: var(--spacing-medium);
+    border-top: 1px solid #e0e0e0;
+}
+
+.bewertung-ueberschrift {
+    font-size: var(--font-size-normal);
+    font-weight: 600;
+    color: var(--color-secondary);
+    margin-bottom: var(--spacing-medium);
+}
+
+.bewertung-fragen {
+    margin-bottom: var(--spacing-medium);
+}
+
+.bewertung-einzel {
+    margin-bottom: var(--spacing-medium);
+}
+
+.bewertung-einzel label {
+    display: block;
+    font-size: var(--font-size-small);
+    font-weight: 500;
+    margin-bottom: var(--spacing-small);
+    color: var(--color-text);
+}
+
+.sterne {
+    display: flex;
+    gap: var(--spacing-small);
+    margin-bottom: var(--spacing-small);
+}
+
+.stern-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    font-size: 1.5rem;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.2s;
+    border-radius: 4px;
+}
+
+.stern-label:hover,
+.stern-label:focus {
+    color: var(--color-warning);
+}
+
+input[type="radio"][name^="hilfreich-"],
+input[type="radio"][name^="anliegen-"],
+input[type="radio"][name^="vertrauen-"] {
+    position: absolute;
+    left: -9999px;
+}
+
+input[type="radio"][name^="hilfreich-"]:checked + .stern-label,
+input[type="radio"][name^="anliegen-"]:checked + .stern-label,
+input[type="radio"][name^="vertrauen-"]:checked + .stern-label {
+    color: var(--color-warning);
+}
+
+.sterne-hilfe {
+    font-size: var(--font-size-small);
+    color: var(--color-text-light);
+    margin-top: var(--spacing-small);
+}
+
+.bewertung-absenden {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: var(--font-size-normal);
+    font-weight: 600;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.bewertung-absenden:hover {
+    background-color: var(--color-primary-dark);
+}
+
+.bewertung-ergebnis {
+    margin-top: var(--spacing-medium);
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .stern-label {
+        width: 36px;
+        height: 36px;
+        font-size: 1.2rem;
+    }
+
+    .bewertung-ueberschrift {
+        font-size: var(--font-size-small);
+    }
+}
+
+/* KI-ASSISTENT (Bauschritt 6) */
+
+.ki-frage-form {
+    margin-bottom: var(--spacing-large);
+}
+
+.ki-frage-label {
+    display: block;
+    margin-bottom: var(--spacing-small);
+    font-weight: 600;
+}
+
+.ki-frage-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: var(--spacing-medium);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: var(--font-size-normal);
+    font-family: inherit;
+    resize: vertical;
+}
+
+.ki-zeichenzaehler {
+    text-align: right;
+    font-size: var(--font-size-small);
+    color: var(--color-text-light);
+    margin-top: 0.25rem;
+}
+
+.ki-hinweis-details {
+    margin-bottom: var(--spacing-large);
+    padding: var(--spacing-medium);
+    background-color: var(--color-background);
+    border-radius: 8px;
+}
+
+.ki-hinweis-details summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.ki-hinweis-details[open] {
+    margin-bottom: var(--spacing-large);
+}
+
+.ki-status {
+    padding: var(--spacing-medium);
+    margin-bottom: var(--spacing-medium);
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.ki-ergebnis {
+    margin-top: var(--spacing-large);
+    padding-top: var(--spacing-large);
+    border-top: 1px solid #ddd;
+}
+
+.ki-ergebnis h3 {
+    margin-top: 0;
+}
+
+.ki-antwort-text {
+    margin: var(--spacing-medium) 0;
+    line-height: 1.6;
+}
+
+.ki-links-liste {
+    margin: var(--spacing-medium) 0;
+    padding-left: 1.5rem;
+}
+
+.ki-links-liste li {
+    margin-bottom: 0.25rem;
+}
+
+.ki-links-liste a {
+    text-decoration: underline;
+}
+
+.ki-hinweis-fehler {
+    font-size: var(--font-size-small);
+    color: var(--color-text-light);
+    font-style: italic;
+    margin-top: var(--spacing-medium);
+}
+
+.ki-krise-kasten {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background-color: var(--color-warning-bg);
+    border: 1px solid var(--color-warning);
+    border-radius: 8px;
+    color: var(--color-text);
+}
+
+.ki-krise-kasten h3 {
+    margin-top: 0;
+}
+
+.ki-krise-kasten a {
+    color: var(--color-primary);
+    text-decoration: underline;
+}
+
+/* CHAT (Bauschritt 7) */
+
+.ki-chat-verlauf {
+    margin-bottom: var(--spacing-large);
+    padding: var(--spacing-medium);
+    background-color: var(--color-background);
+    border-radius: 8px;
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+.ki-nachricht {
+    max-width: 85%;
+    padding: var(--spacing-medium);
+    margin-bottom: var(--spacing-medium);
+    border-radius: 18px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.ki-nachricht-eigen {
+    align-self: flex-end;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border-bottom-right-radius: 4px;
+}
+
+.ki-nachricht-ki {
+    align-self: flex-start;
+    background-color: var(--color-white);
+    color: var(--color-text);
+    border: 1px solid #ddd;
+    border-bottom-left-radius: 4px;
+}
+
+.ki-nachricht-laden {
+    color: var(--color-text-light);
+    font-style: italic;
+}
+
+.ki-antwort-container {
+    margin-bottom: var(--spacing-medium);
+}
+
+.ki-hinweis {
+    margin-top: var(--spacing-medium);
+    font-size: var(--font-size-small);
+    line-height: 1.5;
+}
+
+.ki-hinweis-ohne-quelle {
+    color: var(--color-text-light);
+    background-color: var(--color-warning-bg);
+    padding: var(--spacing-small);
+    border-radius: 6px;
+    border: 1px solid var(--color-warning);
+}
+
+.ki-hinweis-gesundheit a {
+    color: var(--color-primary);
+    text-decoration: underline;
+}
+
+.ki-hinweis-ort {
+    margin-top: var(--spacing-medium);
+    padding: var(--spacing-medium);
+    background-color: var(--color-background);
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.ki-hinweis-ort h4 {
+    margin-top: 0;
+    margin-bottom: var(--spacing-small);
+}
+
+.ki-lageplan-link {
+    display: block;
+    margin-bottom: var(--spacing-small);
+}
+
+.ki-lageplan-img {
+    max-width: 100%;
+    border-radius: 6px;
+}
+
+.ki-ort-links {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-small);
+}
+
+.ki-ort-links a {
+    text-decoration: underline;
+}
+
+.ki-route-btn {
+    width: 100%;
+    text-align: center;
+}
+
+.ki-bewertung-btn {
+    margin-top: var(--spacing-medium);
+}
