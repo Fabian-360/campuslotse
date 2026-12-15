@@ -724,3 +724,113 @@ body {
         width: 100%;
     }
 }
+
+/* =========================================
+   BEWERTUNG (Bauschritt 5)
+   ========================================= */
+.bewertung-block {
+    margin-top: var(--spacing-large);
+    padding-top: var(--spacing-medium);
+    border-top: 1px solid #e0e0e0;
+}
+
+.bewertung-ueberschrift {
+    font-size: var(--font-size-normal);
+    font-weight: 600;
+    color: var(--color-secondary);
+    margin-bottom: var(--spacing-medium);
+}
+
+.bewertung-fragen {
+    margin-bottom: var(--spacing-medium);
+}
+
+.bewertung-einzel {
+    margin-bottom: var(--spacing-medium);
+}
+
+.bewertung-einzel label {
+    display: block;
+    font-size: var(--font-size-small);
+    font-weight: 500;
+    margin-bottom: var(--spacing-small);
+    color: var(--color-text);
+}
+
+.sterne {
+    display: flex;
+    gap: var(--spacing-small);
+    margin-bottom: var(--spacing-small);
+}
+
+.stern-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    font-size: 1.5rem;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.2s;
+    border-radius: 4px;
+}
+
+.stern-label:hover,
+.stern-label:focus {
+    color: var(--color-warning);
+}
+
+input[type="radio"][name^="hilfreich-"],
+input[type="radio"][name^="anliegen-"],
+input[type="radio"][name^="vertrauen-"] {
+    position: absolute;
+    left: -9999px;
+}
+
+input[type="radio"][name^="hilfreich-"]:checked + .stern-label,
+input[type="radio"][name^="anliegen-"]:checked + .stern-label,
+input[type="radio"][name^="vertrauen-"]:checked + .stern-label {
+    color: var(--color-warning);
+}
+
+.sterne-hilfe {
+    font-size: var(--font-size-small);
+    color: var(--color-text-light);
+    margin-top: var(--spacing-small);
+}
+
+.bewertung-absenden {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: var(--font-size-normal);
+    font-weight: 600;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.bewertung-absenden:hover {
+    background-color: var(--color-primary-dark);
+}
+
+.bewertung-ergebnis {
+    margin-top: var(--spacing-medium);
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .stern-label {
+        width: 36px;
+        height: 36px;
+        font-size: 1.2rem;
+    }
+
+    .bewertung-ueberschrift {
+        font-size: var(--font-size-small);
+    }
+}
