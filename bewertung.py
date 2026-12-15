@@ -1,5 +1,5 @@
 # bewertung.py
-# CampusLotse – Bewertungssystem (Bauschritt 5)
+# CampusLotse – Bewertungssystem (Bauschritt 6: KI-Bewertung)
 # Speichert Bewertungen in GitHub, prüft Eingaben
 
 import json
@@ -9,6 +9,7 @@ import base64
 import urllib.request
 import urllib.error
 import os
+import re
 from flask import current_app
 from wissensbasis import alle_fragen
 
@@ -18,24 +19,34 @@ def pruefe_eingabe(daten):
     Prüft die Eingabe vom Browser.
     hilfreich, anliegen, vertrauen: jeweils ganze Zahl 1–5 oder leer.
     mindestens einer muss gesetzt sein.
-    frage_id muss in der Wissensbasis existieren.
+    frage_id oder antwort_id muss vorhanden sein.
     Gibt (True, datensatz) oder (False, fehlermeldung) zurück.
     """
-    # Prüfen, ob frage_id vorhanden ist
-    frage_id = daten.get('frage_id', '').strip()
-    if not frage_id:
-        return False, "frage_id fehlt"
-
-    # Prüfen, ob frage_id in der Wissensbasis existiert
-    alle_fragen_liste = alle_fragen()
-    frage_ids = [f['id'] for f in alle_fragen_liste]
-    if frage_id not in frage_ids:
-        return False, "frage_id existiert nicht"
-
+    # Prüfen, ob frage_id oder antwort_id vorhanden ist
+    frage_id = daten.get('frage_id', '').strip() if daten.get('frage_id') else ''
+    antwort_id = daten.get('antwort_id', '').strip() if daten.get('antwort_id') else ''
+    
+    if not frage_id and not antwort_id:
+        return False, "frage_id oder antwort_id fehlt"
+    
+    # Prüfen, ob antwort_id gültiges UUID-Format hat (KI-Bewertung)
+    if antwort_id:
+        # UUID-Format prüfen (einfach: 8-4-4-4-12 Hex-Zeichen)
+        uuid_pattern = r'^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$'
+        if not re.match(uuid_pattern, antwort_id.lower()):
+            return False, "antwort_id hat ungültiges Format"
+    
+    # Prüfen, ob frage_id in der Wissensbasis existiert (nur bei Themen-Bewertung)
+    if frage_id:
+        alle_fragen_liste = alle_fragen()
+        frage_ids = [f['id'] for f in alle_fragen_liste]
+        if frage_id not in frage_ids:
+            return False, "frage_id existiert nicht"
+    
     # Prüfen, ob mindestens eine Bewertung angegeben wurde
-    hilfreich = daten.get('hilfreich', '').strip()
-    anliegen = daten.get('anliegen', '').strip()
-    vertrauen = daten.get('vertrauen', '').strip()
+    hilfreich = daten.get('hilfreich', '').strip() if daten.get('hilfreich') else ''
+    anliegen = daten.get('anliegen', '').strip() if daten.get('anliegen') else ''
+    vertrauen = daten.get('vertrauen', '').strip() if daten.get('vertrauen') else ''
 
     if not hilfreich and not anliegen and not vertrauen:
         return False, "mindestens eine Bewertung (hilfreich, anliegen, vertrauen) muss angegeben werden"
@@ -54,22 +65,33 @@ def pruefe_eingabe(daten):
     datensatz = {
         'id': str(uuid.uuid4()),
         'datum': datetime.datetime.utcnow().strftime('%Y-%m-%d'),
-        'modus': 'themen',
+        'modus': None,  # Wird unten entschieden
         'herkunft': 'real',
-        'frage_id': frage_id,
-        'kurzname': daten.get('kurzname', '').strip(),  # Wird überschrieben!
+        'frage_id': None,
+        'antwort_id': None,
+        'kurzname': '',  # Wird überschrieben!
         'hilfreich': int(hilfreich) if hilfreich else None,
         'anliegen': int(anliegen) if anliegen else None,
         'vertrauen': int(vertrauen) if vertrauen else None,
         'richtigkeit': None,  # WICHTIG: null (nicht 0), da es keine echte Note ist
         'version': 1
     }
+    
+    # modus entscheiden: antwort_id → "ki", sonst "themen"
+    if antwort_id:
+        datensatz['modus'] = 'ki'
+        datensatz['antwort_id'] = antwort_id
+    else:
+        datensatz['modus'] = 'themen'
+        datensatz['frage_id'] = frage_id
+        datensatz['kurzname'] = daten.get('kurzname', '').strip() if daten.get('kurzname') else ''
 
-    # kurzname aus Wissensbasis holen (nicht aus Browser!)
-    for f in alle_fragen_liste:
-        if f['id'] == frage_id:
-            datensatz['kurzname'] = f['kurzname']
-            break
+    # kurzname aus Wissensbasis holen (nur bei Themen-Bewertung!)
+    if frage_id:
+        for f in alle_fragen_liste:
+            if f['id'] == frage_id:
+                datensatz['kurzname'] = f['kurzname']
+                break
 
     return True, datensatz
 

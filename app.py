@@ -1,10 +1,12 @@
 # app.py
-# CampusLotse – Hauptanwendung (Bauschritt 5: Bewertungssystem)
+# CampusLotse – Hauptanwendung (Bauschritt 6: KI-Assistent mit SAIA-Anbindung)
 
 from flask import Flask, render_template, request, abort, jsonify
 import config
+import uuid
 from wissensbasis import alle_fragen, quellen_katalog, suche, lade_json_datei
 from bewertung import pruefe_eingabe, speichere_bewertung
+import ki  # Import für KI-Funktionen
 
 app = Flask(__name__)
 app.config['SECRET_KEY'] = config.FLASK_SECRET_KEY
@@ -72,11 +74,105 @@ def thema(kurzname):
         inhalt_verfuegbar=daten is not None
     )
 
-# Route für KI-Assistent
+# Route für KI-Assistent (GET)
 @app.route('/ki-assistent')
 def ki_assistent():
-    """Zeigt den Platzhalter für den KI-Assistenten an."""
+    """Zeigt den KI-Assistenten an."""
     return render_template('ki-assistent.html')
+
+# Route für KI-Assistent (POST) – neue Frage stellen
+@app.route('/ki-assistent/frage', methods=['POST'])
+def ki_frage():
+    """
+    POST /ki-assistent/frage
+    Nimmt JSON {"frage": "..."} an.
+    Gibt JSON {"ok": true/false, "antwort": "...", "krise": true/false, ...} zurück.
+    """
+    # JSON-Daten auslesen
+    daten = request.get_json()
+
+    if not daten or 'frage' not in daten:
+        return jsonify({"ok": False, "fehler": "Keine Frage empfangen"}), 400
+
+    frage = daten['frage']
+    
+    # Prüfung: leer oder zu lang
+    if not frage or not isinstance(frage, str):
+        return jsonify({"ok": False, "fehler": "Frage ist leer"}), 400
+    if len(frage) > 500:
+        return jsonify({"ok": False, "fehler": "Frage ist zu lang (max. 500 Zeichen)"}), 400
+
+    # 1. Krise prüfen (vor der KI-Anfrage)
+    ist_krise = ki.krise_erkannt(frage)
+
+    # 2. Kontext finden
+    kontext = ki.finde_kontext(frage)
+
+    # 3. KI fragen
+    ergebnis = ki.frage_ki(frage, kontext)
+
+    # 4. Ergebnis prüfen
+    if ergebnis:
+        ergebnis = ki.pruefe_ki_ergebnis(ergebnis, kontext)
+    else:
+        # KI nicht erreichbar
+        if ist_krise:
+            # Bei Krise trotzdem "krise": true mitschicken
+            return jsonify({
+                "ok": False,
+                "fehler": "KI ist gerade nicht erreichbar.",
+                "krise": True
+            }), 503
+        else:
+            return jsonify({
+                "ok": False,
+                "fehler": "KI ist gerade nicht erreichbar."
+            }), 503
+
+    # 5. Speichern (nur wenn keine Krise erkannt wurde)
+    antwort_id = None
+    if not ist_krise and ergebnis:
+        # UUID für antwort_id erzeugen
+        antwort_id = str(uuid.uuid4())
+        
+        # Datensatz vorbereiten
+        datensatz = {
+            'antwort_id': antwort_id,
+            'datum': ki.datetime.datetime.utcnow().strftime('%Y-%m-%d'),
+            'modus': 'ki',
+            'herkunft': 'real',
+            'modell': ki.os.getenv('SAIA_MODELL', ki.SAIA_MODELL_DEFAULT),
+            'themen': ergebnis['themen'],
+            'stichworte': ergebnis['stichworte'],
+            'kernfrage': ergebnis['kernfrage'],
+            'verwendete_ids': ergebnis['verwendete_ids'],
+            'version': 1
+        }
+        
+        # Speichern
+        ki.speichere_anfrage(datensatz)
+
+    # 6. Links für verwendete_ids erstellen
+    links = []
+    for id in ergebnis['verwendete_ids']:
+        # Finde die Frage in kontext
+        for f in kontext:
+            if f['id'] == id:
+                links.append({
+                    'id': id,
+                    'frage': f['frage'],
+                    'url': f"/themen/{f['kurzname']}#{id}"
+                })
+                break
+
+    # Antwort zurückgeben
+    return jsonify({
+        "ok": True,
+        "antwort": ergebnis['antwort'],
+        "krise": ist_krise,
+        "antwort_id": antwort_id,
+        "links": links
+    })
 
 # Route für Impressum
 @app.route('/impressum')
