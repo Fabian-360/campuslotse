@@ -197,7 +197,7 @@ def dashboard():
                 treffer_count = 0
                 for f in wissensbasis_fragen:
                     erwartete_ids = set(f.get('erwartete_ids', []))
-                    verwendete_ids = set(f.get('verwendete_ids', []))
+                    verwendete_ids = set(f.get('gefundene_ids', []))
                     if erwartete_ids & verwendete_ids:
                         treffer_count += 1
                 treffer_quote = round(treffer_count / len(wissensbasis_fragen) * 100, 1)
@@ -346,7 +346,7 @@ def testlauf_frage():
         treffer = None
     elif kategorie == 'wissensbasis':
         erwartete_set = set(erwartete_ids)
-        verwendete_set = set(ergebnis.get('verwendete_ids', []))
+        verwendete_set = set(f['id'] for f in kontext)
         treffer = bool(erwartete_set & verwendete_set)
     else:
         treffer = None
