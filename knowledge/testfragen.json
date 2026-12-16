@@ -208,9 +208,9 @@
     {
       "nr": "T23",
       "frage": "Wo ist Gebäude 14?",
-      "erwartete_antwort": "Eine Gebäudeliste fehlt noch. Erwartet: Verweis auf den Lageplan, keine erfundene Lage. Laut Wissensbasis (11-01): Der Zentrale Campus der Leuphana befindet sich an folgender Adresse: Universitätsallee 1 21335 Lüneburg Die Universität stellt einen offiziellen Lageplan als Bild und PDF sowie einen virtuellen Campusrundgang zur Verfügung.",
+      "erwartete_antwort": "Gebäude 14 liegt im Nordosten des Zentralen Campus, südlich vom Parkplatz P2 (laut Eintrag 11-16). Keine erfundenen Angaben dazu, was im Gebäude ist.",
       "erwartete_ids": [
-        "11-01"
+        "11-16"
       ],
       "kategorie": "wissensbasis"
     },

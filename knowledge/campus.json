@@ -443,6 +443,87 @@
       "status": "ungeprueft",
       "offene_punkte": "konkreter Eltern-Kind-Raum offen.",
       "geprueft_von": ""
+    },
+    {
+      "id": "11-16",
+      "frage": "Wo liegt welches Gebäude auf dem Zentralen Campus, zum Beispiel Gebäude 14?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee, im Süden die Carl-von-Ossietzky-Straße und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Ein guter Orientierungspunkt ist das Zentralgebäude (Gebäude 40) mit seiner gezackten Form im Osten des Campus."
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Gebäude 1: ganz im Westen an der Wichernstraße, Ecke Scharnhorststraße.",
+            "Gebäude 3 (Mensa): im Nordwesten, direkt südlich vom Parkhaus P3.",
+            "Gebäude 4 und 6: in der Reihe an der Scharnhorststraße, östlich der Mensa.",
+            "Gebäude 5 und 7: westlich der Campusmitte, südlich der Mensa, am Sportrasen.",
+            "Gebäude 8 (Infoportal): in der Campusmitte, etwas nördlich, mit dem Info-Zeichen auf dem Lageplan.",
+            "Gebäude 9 und Hörsäle 1 bis 4: in der Mitte des Campus. Ganz oben liegt Gebäude 9, darunter Hörsaal 1 und 2, dann Hörsaal 3 und 4. Ein Gang (der Hörsaalgang) verbindet alles bis zur Bibliothek.",
+            "Bibliothek: im Süden der Campusmitte, an der Carl-von-Ossietzky-Straße.",
+            "Gebäude 10 (Poststelle): an der Scharnhorststraße, nordöstlich von Gebäude 8.",
+            "Gebäude 11 und 13, dazwischen Hörsaal 5: östlich der Hörsäle 1 bis 4. Direkt unter Hörsaal 5 liegt das kleine Gebäude 41.",
+            "Gebäude 12: an der Scharnhorststraße, östlich von Gebäude 10.",
+            "Gebäude 14: im Nordosten, südlich vom Parkplatz P2.",
+            "Gebäude 16: im Osten an der Universitätsallee, nördlich vom Zentralgebäude, neben dem Biotopgarten.",
+            "Gebäude 20 (Sporthalle): im Südwesten, neben dem Parkplatz P4.",
+            "Studio 21: im Südwesten, ein langes Gebäude am Bibliotheksgarten.",
+            "Gebäude 22: ein kleines Gebäude im Süden, zwischen Studio 21 und der Bibliothek.",
+            "Gebäude 25: im Süden, östlich der Bibliothek, am Parkplatz P1.",
+            "Gebäude 26: im Südosten, südlich vom Zentralgebäude.",
+            "Gebäude 27: ein schmales Gebäude an der Ostseite vom Parkplatz P1.",
+            "Gebäude 28: im Nordwesten an der Scharnhorststraße, direkt neben dem Parkhaus P3.",
+            "Gebäude 40 (Zentralgebäude): im Osten an der Universitätsallee, bei Zufahrt 1."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Bushaltestellen gibt es an der Universitätsallee, an der Scharnhorststraße und an der Carl-von-Ossietzky-Straße bei der Bibliothek. Den genauen Plan findest du im offiziellen Lageplan der Leuphana."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Lageplan Zentraler Campus (leuphana.de)",
+          "url": "https://www.leuphana.de/universitaet/lageplaene.html"
+        }
+      ],
+      "pruefdatum": "16.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
+    },
+    {
+      "id": "11-17",
+      "frage": "Welche Wege auf dem Campus sind wegen der Bauarbeiten gesperrt, und wie komme ich trotzdem zu den Hörsälen und zur Bibliothek?",
+      "antwort": [
+        {
+          "typ": "absatz",
+          "text": "Wegen der Umgestaltung der Außenanlagen ist ein Teil des Zentralen Campus bis auf Weiteres gesperrt. Laut Universität ist der Durchgang auf dem Nord-Süd-Weg zwischen der Bibliothek, dem Hörsaalgang und Gebäude 25 nicht möglich. Gesperrt sind vor allem die Flächen rund um die Hörsäle 1 bis 4, der Bibliotheksgarten und die Wege zwischen Gebäude 7, Studio 21 und der Bibliothek. Auch der Parkplatz P2 und ein Teil von P4 sind gesperrt. Als Ersatz gibt es einen Parkplatz im Südosten an der Universitätsallee, Richtung Uelzen."
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Zu Gebäude 9 und den Hörsälen 1 bis 4: über den Weg, der von Osten nach Westen quer durch den Campus führt, und dann von Osten zu den Eingängen.",
+            "Vom Zentralgebäude zur Mensa: über diesen Querweg nach Westen.",
+            "Zur Bibliothek, zu Studio 21 und zur Sporthalle: außen herum über die Carl-von-Ossietzky-Straße im Süden."
+          ]
+        },
+        {
+          "typ": "absatz",
+          "text": "Die Umleitungen sind im Lageplan mit den Sperrungen eingezeichnet. Weil sich Baustellen ändern können, schau vor dem Weg am besten kurz in den aktuellen Plan."
+        }
+      ],
+      "quellen": [
+        {
+          "titel": "Lageplan mit Sperrungen (leuphana.de)",
+          "url": "https://www.leuphana.de/fileadmin/user_upload/Aktuell/pressestelle/files/Lageplan_inkl_Sperrungen.pdf"
+        }
+      ],
+      "pruefdatum": "16.12.2026",
+      "status": "geprueft",
+      "offene_punkte": "",
+      "geprueft_von": ""
     }
   ]
 }
