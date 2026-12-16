@@ -1490,3 +1490,16 @@ input[type="radio"][name^="vertrauen-"]:checked + .stern-label {
     font-size: var(--font-size-small);
     color: var(--color-text-light);
 }
+
+/* BEWERTUNG TEIL 3B */
+.stern-label.stern-aktiv {
+    color: var(--color-warning);
+}
+
+.bewertung-danke {
+    font-weight: bold;
+    color: var(--color-success);
+    background-color: var(--color-success-bg);
+    padding: var(--spacing-small) var(--spacing-medium);
+    border-radius: 4px;
+}
