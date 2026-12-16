@@ -1,7 +1,8 @@
 # app.py
 # CampusLotse – Hauptanwendung (Bauschritt 7: Chat mit Verlauf und autom. Hinweisen)
 
-from flask import Flask, render_template, request, abort, jsonify
+from flask import Flask, render_template, request, abort, jsonify, session
+import time
 import config
 import uuid
 from wissensbasis import alle_fragen, quellen_katalog, suche, lade_json_datei
@@ -17,6 +18,9 @@ app.config['DEBUG'] = config.FLASK_DEBUG
 app.config['SESSION_COOKIE_SAMESITE'] = 'Lax'
 app.config['SESSION_COOKIE_SECURE'] = True
 app.config['SESSION_COOKIE_HTTPONLY'] = True
+
+# Spamschutz: Speichert Zeitstempel für Bewertungen pro IP-Adresse (nur im Arbeitsspeicher)
+BEWERTUNG_ZEITEN = {}
 
 # ZENTRALE THEMEN-LISTE – nur HIER definieren!
 THEMEN = [
@@ -266,7 +270,7 @@ def suche_route():
     treffer = suche(suchbegriff)
     return render_template('suche.html', suchbegriff=suchbegriff, treffer=treffer)
 
-# Route für Bewertung (POST)
+# Route für Bewertung (POST) – mit Spamschutz
 @app.route('/bewertung', methods=['POST'])
 def bewertung():
     """Speichert eine Bewertung."""
@@ -276,14 +280,53 @@ def bewertung():
     if not daten:
         return jsonify({"ok": False, "fehler": "Keine JSON-Daten empfangen"}), 400
 
+    # Spamschutz: IP-Adresse ermitteln (unterstützt X-Forwarded-For für Proxy-Umgebungen)
+    x_forwarded_for = request.headers.get('X-Forwarded-For', '')
+    if x_forwarded_for:
+        # Erste IP in der Liste ist die Original-Adresse
+        ip_adresse = x_forwarded_for.split(',')[0].strip()
+    else:
+        ip_adresse = request.remote_addr
+
+    # Aktuellen Zeitstempel holen
+    aktuelle_zeit = time.time()
+
+    # Bereits gespeicherte Zeitstempel für diese IP laden (oder leere Liste)
+    if ip_adresse not in BEWERTUNG_ZEITEN:
+        BEWERTUNG_ZEITEN[ip_adresse] = []
+
+    # Zeitstempel älter als 60 Sekunden entfernen
+    BEWERTUNG_ZEITEN[ip_adresse] = [
+        ts for ts in BEWERTUNG_ZEITEN[ip_adresse] if aktuelle_zeit - ts < 60
+    ]
+
+    # Prüfen, ob bereits 10 oder mehr Bewertungen in den letzten 60 Sekunden
+    if len(BEWERTUNG_ZEITEN[ip_adresse]) >= 10:
+        return jsonify({"ok": False, "fehler": "Zu viele Bewertungen in kurzer Zeit. Bitte warte einen Moment."}), 429
+
     # Eingabe prüfen
     ok, ergebnis = pruefe_eingabe(daten)
     if not ok:
         return jsonify({"ok": False, "fehler": ergebnis}), 400
 
+    # Prüfen, ob diese Antwort bereits bewertet wurde (Session-basiert)
+    # Schlüssel ist entweder frage_id oder antwort_id
+    schluessel = ergebnis.get('frage_id') or ergebnis.get('antwort_id')
+    bewertet = session.get('bewertet', [])
+    if schluessel in bewertet:
+        return jsonify({"ok": False, "fehler": "Diese Antwort hast du schon bewertet."}), 409
+
     # Bewertung speichern
     if not speichere_bewertung(ergebnis):
         return jsonify({"ok": False, "fehler": "Speichern ist fehlgeschlagen"}), 503
+
+    # Zeitstempel für Spamschutz hinzufügen
+    BEWERTUNG_ZEITEN[ip_adresse].append(aktuelle_zeit)
+
+    # Session aktualisieren: Schlüssel zur Liste der bereits bewerteten Antworten hinzufügen
+    # Höchstens die letzten 200 Einträge behalten
+    bewertet.append(schluessel)
+    session['bewertet'] = bewertet[-200:]
 
     return jsonify({"ok": True})
 

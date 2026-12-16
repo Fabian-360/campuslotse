@@ -23,8 +23,8 @@ def pruefe_eingabe(daten):
     Gibt (True, datensatz) oder (False, fehlermeldung) zurück.
     """
     # Prüfen, ob frage_id oder antwort_id vorhanden ist
-    frage_id = daten.get('frage_id', '').strip() if daten.get('frage_id') else ''
-    antwort_id = daten.get('antwort_id', '').strip() if daten.get('antwort_id') else ''
+    frage_id = str(daten.get('frage_id')).strip() if daten.get('frage_id') is not None else ''
+    antwort_id = str(daten.get('antwort_id')).strip() if daten.get('antwort_id') is not None else ''
     
     if not frage_id and not antwort_id:
         return False, "frage_id oder antwort_id fehlt"
@@ -44,9 +44,9 @@ def pruefe_eingabe(daten):
             return False, "frage_id existiert nicht"
     
     # Prüfen, ob mindestens eine Bewertung angegeben wurde
-    hilfreich = daten.get('hilfreich', '').strip() if daten.get('hilfreich') else ''
-    anliegen = daten.get('anliegen', '').strip() if daten.get('anliegen') else ''
-    vertrauen = daten.get('vertrauen', '').strip() if daten.get('vertrauen') else ''
+    hilfreich = str(daten.get('hilfreich')).strip() if daten.get('hilfreich') is not None else ''
+    anliegen = str(daten.get('anliegen')).strip() if daten.get('anliegen') is not None else ''
+    vertrauen = str(daten.get('vertrauen')).strip() if daten.get('vertrauen') is not None else ''
 
     if not hilfreich and not anliegen and not vertrauen:
         return False, "mindestens eine Bewertung (hilfreich, anliegen, vertrauen) muss angegeben werden"
@@ -84,7 +84,7 @@ def pruefe_eingabe(daten):
     else:
         datensatz['modus'] = 'themen'
         datensatz['frage_id'] = frage_id
-        datensatz['kurzname'] = daten.get('kurzname', '').strip() if daten.get('kurzname') else ''
+        datensatz['kurzname'] = str(daten.get('kurzname')).strip() if daten.get('kurzname') is not None else ''
 
     # kurzname aus Wissensbasis holen (nur bei Themen-Bewertung!)
     if frage_id:
