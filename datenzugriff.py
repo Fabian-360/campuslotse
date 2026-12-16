@@ -8,12 +8,14 @@ import urllib.request
 import urllib.error
 import os
 import time
+import concurrent.futures
 
 
 # Globale Konstanten
 GITHUB_API_BASE = "https://api.github.com"
 CACHE = {}  # Zwischenspeicher: {pfad: (daten, timestamp)}
 CACHE_DAUER = 300  # 5 Minuten in Sekunden
+DATEI_CACHE = {}  # Dauerhafter Cache für JSON-Dateien (Pfad -> Inhalt)
 
 
 def _get_repo_info():
@@ -190,12 +192,15 @@ def lade_alle(praefix):
         CACHE[praefix] = ([], time.time())
         return []
 
-    # Alle Dateien laden
-    alle_daten = []
-    for pfad in dateien:
-        daten = lade_json(pfad)
-        if daten:
-            alle_daten.append(daten)
+    # Alle Dateien laden (nur neue Dateien parallel)
+    neue_pfade = [pfad for pfad in dateien if pfad not in DATEI_CACHE]
+    if neue_pfade:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as executor:
+            ergebnisse = list(executor.map(lade_json, neue_pfade))
+        for pfad, daten in zip(neue_pfade, ergebnisse):
+            if daten is not None:
+                DATEI_CACHE[pfad] = daten
+    alle_daten = [DATEI_CACHE[pfad] for pfad in dateien if pfad in DATEI_CACHE]
 
     # In Cache speichern
     CACHE[praefix] = (alle_daten, time.time())
