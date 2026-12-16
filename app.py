@@ -1,7 +1,7 @@
 # app.py
 # CampusLotse – Hauptanwendung (Bauschritt 7: Chat mit Verlauf und autom. Hinweisen)
 
-from flask import Flask, render_template, request, abort, jsonify, session
+from flask import Flask, render_template, request, abort, jsonify, session, redirect, url_for
 import time
 import config
 import uuid
@@ -50,7 +50,7 @@ def index():
 @app.route('/themen')
 def themen():
     """Zeigt die Themenübersicht an."""
-    return render_template('themen.html', themen=THEMEN)
+    return redirect(url_for('index') + '#themen')
 
 # Route für einzelnes Thema (dynamisch)
 @app.route('/themen/<kurzname>')

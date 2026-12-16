@@ -5,6 +5,19 @@
 import json
 import os
 from flask import current_app
+from urllib.parse import unquote
+
+def lesbare_url(url):
+    decoded = unquote(url)
+    for prefix in ['https://', 'http://', 'www.']:
+        while decoded.startswith(prefix):
+            decoded = decoded[len(prefix):]
+    if decoded.endswith('/'):
+        decoded = decoded[:-1]
+    if decoded.endswith('.html'):
+        decoded = decoded[:-5]
+    return decoded
+
 
 # Hilfsfunktion: Lädt eine einzelne JSON-Datei
 def lade_json_datei(dateiname):
@@ -89,6 +102,7 @@ def quellen_katalog():
                     quellen_dict[url] = {
                         'titel': quelle.get('titel', ''),
                         'url': url,
+                        'anzeige': lesbare_url(url),
                         'themen': [],
                         'frage_anzahl': 0
                     }
@@ -100,7 +114,7 @@ def quellen_katalog():
     quellen_liste = list(quellen_dict.values())
     for quelle in quellen_liste:
         quelle['themen'].sort()
-    quellen_liste.sort(key=lambda x: x['titel'].lower())
+    quellen_liste.sort(key=lambda x: x['anzeige'].lower())
     return quellen_liste
 
 # 3. suche(suchbegriff): Durchsucht Fragetext und Antworttext
@@ -128,9 +142,10 @@ def suche(suchbegriff):
             antwort_ausschnitt = ""
             if suchbegriff in antworttext:
                 pos = antworttext.find(suchbegriff)
+                originaltext = extrahiere_text_fuer_suche(frage)
                 start = max(0, pos - 50)
-                end = min(len(antworttext), pos + 100)
-                antwort_ausschnitt = antworttext[start:end]
+                end = min(len(originaltext), pos + 100)
+                antwort_ausschnitt = originaltext[start:end]
                 if start > 0:
                     antwort_ausschnitt = "..." + antwort_ausschnitt
                 if end < len(antworttext):
