@@ -3,14 +3,14 @@
 
 {% extends "base.html" %}
 
-{% block title %}CampusLotse – Dein KI-Assistent für die Leuphana{% endblock %}
+{% block title %}CampusLotse – Orientierung für dein Studium an der Leuphana{% endblock %}
 
 {% block content %}
-<section class="hero">
+<section class="begruessung">
     <div class="container">
-        <h2>Dein KI-Assistent für Studium und studentisches Leben</h2>
-        <p>CampusLotse hilft dir bei Fragen rund um Studium und studentisches Leben.</p>
-        <a href="#themen" class="btn btn-primary">Themen entdecken</a>
+        <h2>Moin! Ich bin CampusLotse 🧭</h2>
+        <p>Hier findest du schnell Antworten rund ums Studium an der Leuphana. Stöbere in den Themen unten oder frag direkt den KI-Assistenten.</p>
+        <a href="{{ url_for('ki_assistent') }}" class="btn btn-primary">KI-Assistent fragen</a>
     </div>
 </section>
 

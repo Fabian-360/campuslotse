@@ -6,7 +6,8 @@
 {% block title %}Projektbereich – CampusLotse{% endblock %}
 
 {% block content %}
-<div class="container">
+<div class="container page-content login-seite">
+    <div class="login-karte">
     <h2>Projektbereich – Login</h2>
 
     {% if not passwort_gesetzt %}
@@ -27,5 +28,6 @@
         <button type="submit" class="btn">Login</button>
     </form>
     {% endif %}
+</div>
 </div>
 {% endblock %}
