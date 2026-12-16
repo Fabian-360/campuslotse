@@ -98,7 +98,9 @@
                     </div>
                     {% endif %}
                     
-                    {% if frage.pruefdatum %}
+                    {% if frage.status == 'geprueft' %}
+                    <p class="frage-pruefdatum"><span class="geprueft-badge">✓ Geprüft</span> Prüfdatum: {{ frage.pruefdatum }}</p>
+                    {% elif frage.pruefdatum %}
                     <p class="frage-pruefdatum">Prüfdatum: {{ frage.pruefdatum }}</p>
                     {% endif %}
                     
@@ -163,7 +165,7 @@
         </div>
         {% endif %}
         
-        <p class="zurueck-link"><a href="{{ url_for('themen') }}">← Zurück zur Themenübersicht</a></p>
+        <p class="zurueck-link"><a href="{{ url_for('index') }}#themen">← Zurück zu allen Themen</a></p>
     </div>
 </section>
 

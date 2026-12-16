@@ -15,8 +15,8 @@
         <div class="quellen-katalog">
             {% for quelle in quellen %}
             <article class="quelle-karte">
-                <h3>{{ quelle.titel }}</h3>
-                <p><a href="{{ quelle.url }}" target="_blank" rel="noopener">{{ quelle.url }}</a></p>
+                <h3 class="quelle-adresse">{{ quelle.anzeige }}</h3>
+                <p><a href="{{ quelle.url }}" target="_blank" rel="noopener">Seite öffnen ↗</a></p>
                 <p class="quelle-themen">
                     <strong>Themen:</strong> {{ quelle.themen|join(', ') }}
                 </p>
