@@ -9,7 +9,7 @@
 <section class="page-content">
     <div class="container">
         <h2>KI-Assistent</h2>
-        <p>Stelle eine Frage zu deinem Studium an der Leuphana. Die KI antwortet ausschließlich auf Grundlage unserer geprüften Einträge.</p>
+        <p>Stelle eine Frage zu deinem Studium an der Leuphana.</p>
         
         <!-- Chat-Verlauf -->
         <div id="ki-chat-verlauf" class="ki-chat-verlauf"></div>
@@ -20,14 +20,16 @@
             <div class="ki-zeichenzaehler">
                 <span id="ki-zeichenanzahl">0</span> / 500 Zeichen
             </div>
+            <div class="ki-knoepfe">
             <button type="submit" id="ki-absenden-btn" class="btn btn-primary">Senden</button>
-            <button type="button" id="ki-neues-gesprach-btn" class="btn btn-secondary" style="margin-left: var(--spacing-small);">🗑️ Neues Gespräch</button>
+            <button type="button" id="ki-neues-gesprach-btn" class="btn btn-secondary">Neues Gespräch</button>
+            </div>
         </form>
         
         <details class="ki-hinweis-details">
             <summary>ℹ️ Wie wir deine Frage verarbeiten</summary>
             <div class="ki-hinweis-inhalt">
-                <p>Deine Frage wird an die KI der GWDG (Gesellschaft für wissenschaftliche Datenverarbeitung mbH Göttingen) geschickt. Wir speichern deine Frage nicht, nur eine anonyme Zusammenfassung (Thema und Stichworte) für unsere Projektauswertung. Bitte gib keine persönlichen Daten wie Name oder Matrikelnummer ein.</p>
+                <p>Deine Frage wird an die KI der GWDG (Gesellschaft für wissenschaftliche Datenverarbeitung mbH Göttingen) geschickt. Wir speichern deine Frage nicht, nur eine anonyme Zusammenfassung (Themen, Stichworte und eine neutrale Kernfrage) für unsere Projektauswertung. Bitte gib keine persönlichen Daten wie Name oder Matrikelnummer ein.</p>
                 <p>Um die Gesprächsführung zu ermöglichen, werden deine letzten Fragen und Antworten dieses Gesprächs mitgeschickt. Sie werden nicht gespeichert und sind weg, sobald du die Seite verlässt oder ein neues Gespräch startest.</p>
                 <p><a href="{{ url_for('datenschutz') }}#ki-assistent">Mehr dazu im Datenschutz</a></p>
             </div>
