@@ -1711,3 +1711,76 @@ nav.projekt-nav .btn:hover, nav.projekt-nav a:hover {
         font-size: 1rem;
     }
 }
+
+/* KARTE MIT PINS */
+.ki-karte {
+    margin-top: var(--spacing-small);
+    overflow-x: auto;
+}
+
+.ki-karte-bild {
+    position: relative;
+    line-height: 0;
+}
+
+.ki-karte-bild img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.ki-pin {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    box-sizing: border-box;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 3px solid var(--color-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: bold;
+    line-height: 1;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.4);
+}
+
+.ki-pin-start {
+    background-color: var(--color-white);
+    color: var(--color-secondary);
+}
+
+.ki-pin-ziel {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+}
+
+.ki-karte-legende {
+    font-size: var(--font-size-small);
+    margin-top: var(--spacing-small);
+    line-height: 1.5;
+}
+
+.ki-karte-quelle {
+    font-size: 0.8rem;
+    color: var(--color-text-light);
+}
+
+.ki-antwort-container:has(.ki-karte) {
+    max-width: 100%;
+}
+
+.ki-hinweis-ort {
+    padding: var(--spacing-small);
+}
+
+@media (max-width: 600px) {
+    .ki-chat-verlauf {
+        padding: var(--spacing-small) 0;
+    }
+    .ki-karte-bild {
+        min-width: 560px;
+    }
+}
