@@ -1626,3 +1626,88 @@ input[type="radio"][name^="vertrauen-"]:checked + .stern-label {
     border-radius: 12px;
     margin-right: 6px;
 }
+
+/* OPTIK RUNDE 2: KI-SEITE, FUSS, KOPF, DASHBOARD */
+.ki-chat-verlauf:empty {
+    display: none;
+}
+
+.ki-knoepfe {
+    display: flex;
+    gap: var(--spacing-small);
+    margin-top: var(--spacing-small);
+}
+
+.ki-knoepfe .btn {
+    flex: 1;
+    margin: 0;
+    padding-left: var(--spacing-small);
+    padding-right: var(--spacing-small);
+    white-space: nowrap;
+}
+
+#ki-neues-gesprach-btn {
+    background-color: var(--color-white);
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-small) var(--spacing-medium);
+}
+
+.footer-nav a {
+    margin: 0;
+    font-size: var(--font-size-small);
+}
+
+.site-header h1 {
+    font-size: 2.2rem;
+}
+
+.main-nav a {
+    font-size: 1.1rem;
+}
+
+.themen-grid h3 {
+    text-align: center;
+    color: var(--color-primary);
+    font-size: var(--font-size-subheading);
+    margin-bottom: var(--spacing-medium);
+}
+
+nav.projekt-nav .btn, nav.projekt-nav a {
+    display: inline-block;
+    font-family: inherit;
+    font-size: var(--font-size-normal);
+    font-weight: 600;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    padding: var(--spacing-small) var(--spacing-medium);
+    border: none;
+    border-radius: 6px;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    cursor: pointer;
+}
+
+nav.projekt-nav .btn:hover, nav.projekt-nav a:hover {
+    background-color: var(--color-primary-dark);
+    opacity: 1;
+}
+
+@media (max-width: 600px) {
+    .site-header h1 {
+        font-size: 1.9rem;
+    }
+    .main-nav {
+        gap: var(--spacing-small);
+    }
+    .main-nav a {
+        font-size: 1rem;
+    }
+}
