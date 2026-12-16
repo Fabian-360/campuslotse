@@ -5,11 +5,11 @@
    DESIGN SYSTEM – CSS-VARIABLEN
    ========================================= */
 :root {
-    --color-primary: #3498db;
-    --color-primary-dark: #2980b9;
-    --color-secondary: #2c3e50;
-    --color-secondary-dark: #1a252f;
-    --color-background: #f5f7fa;
+    --color-primary: #8c2340;
+    --color-primary-dark: #701b32;
+    --color-secondary: #701b32;
+    --color-secondary-dark: #521325;
+    --color-background: #f7f4f5;
     --color-text: #333;
     --color-text-light: #666;
     --color-white: #ffffff;
@@ -1502,4 +1502,109 @@ input[type="radio"][name^="vertrauen-"]:checked + .stern-label {
     background-color: var(--color-success-bg);
     padding: var(--spacing-small) var(--spacing-medium);
     border-radius: 4px;
+}
+
+/* STARTSEITE, LOGIN UND MOBIL */
+.begruessung {
+    background-color: var(--color-white);
+    text-align: center;
+    padding: var(--spacing-large);
+    margin-bottom: var(--spacing-large);
+}
+
+.begruessung h2 {
+    color: var(--color-secondary);
+}
+
+.begruessung p {
+    color: var(--color-text);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: var(--spacing-medium);
+}
+
+.login-seite {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 50vh;
+}
+
+.login-karte {
+    width: 100%;
+    max-width: 400px;
+    background-color: var(--color-white);
+    padding: var(--spacing-large);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.login-karte .form-login {
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+    .themen-liste {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .header-suche {
+        width: 100%;
+    }
+    .header-suche input {
+        flex: 1;
+        min-width: 0;
+    }
+    .main-nav a {
+        font-size: var(--font-size-small);
+        padding: var(--spacing-small);
+    }
+    .btn, .bewertung-absenden {
+        min-height: 44px;
+    }
+    .stern-label {
+        width: 44px;
+        height: 44px;
+    }
+    .ki-frage-form {
+        position: sticky;
+        bottom: 0;
+        background-color: var(--color-white);
+        padding: var(--spacing-small);
+        z-index: 10;
+        box-shadow: 0 -2px 6px rgba(0,0,0,0.1);
+    }
+}
+
+/* KORREKTUREN STERNE, KACHELN, LOGIN */
+.bewertung-einzel .stern-label {
+    font-size: 1.5rem;
+    color: var(--color-text-light);
+    opacity: 0.45;
+}
+
+.bewertung-einzel .stern-label.stern-aktiv {
+    color: var(--color-warning);
+    opacity: 1;
+}
+
+.login-seite.page-content {
+    background-color: transparent;
+    box-shadow: none;
+}
+
+@media (max-width: 600px) {
+    .themen-liste {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .thema-kachel {
+        min-width: 0;
+        padding: var(--spacing-medium) var(--spacing-small);
+    }
+    .thema-kachel h4 {
+        font-size: var(--font-size-small);
+        overflow-wrap: anywhere;
+        hyphens: auto;
+    }
 }
