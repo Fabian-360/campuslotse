@@ -47,6 +47,7 @@
     </div>
 </section>
 
+<script src="{{ url_for('static', filename='js/karte.js') }}"></script>
 <script>
 // Event-Listener für Sterne-Füllen (einmalig, außerhalb von DOMContentLoaded)
 document.addEventListener('change', function(e) {
@@ -245,18 +246,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     ortTitel.textContent = 'Lageplan:';
                     ortHinweis.appendChild(ortTitel);
                     
-                    const lageplanLink = document.createElement('a');
-                    lageplanLink.href = '{{ url_for("static", filename="img/lageplan.svg") }}';
-                    lageplanLink.target = '_blank';
-                    lageplanLink.rel = 'noopener';
-                    lageplanLink.className = 'ki-lageplan-link';
-                    
-                    const lageplanImg = document.createElement('img');
-                    lageplanImg.src = '{{ url_for("static", filename="img/lageplan.svg") }}';
-                    lageplanImg.alt = 'Lageplan der Leuphana Universität Lüneburg';
-                    lageplanImg.className = 'ki-lageplan-img';
-                    lageplanLink.appendChild(lageplanImg);
-                    ortHinweis.appendChild(lageplanLink);
+                    ortHinweis.appendChild(erstelleKarte(frage));
                     
                     const linksContainer = document.createElement('div');
                     linksContainer.className = 'ki-ort-links';
