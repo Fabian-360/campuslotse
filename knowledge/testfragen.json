@@ -1,269 +1,1962 @@
 {
-  "version": 1,
+  "version": 2,
   "fragen": [
     {
-      "nr": "T01",
+      "nr": "T001",
       "frage": "Wo finde ich den Raum C 7.209?",
       "erwartete_antwort": "Laut Wissensbasis (11-03): Die Raumbezeichnung C 7.209 bedeutet: C: Zentraler Campus.; 7: Gebäude 7.; 2: Zweites Stockwerk.; 09: Raum 9. Suche zunächst Gebäude 7 auf dem Campuslageplan und orientiere dich anschließend innerhalb des Gebäudes.",
       "erwartete_ids": [
         "11-03"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T02",
+      "nr": "T002",
       "frage": "Wie komme ich zu Raum C13.003?",
       "erwartete_antwort": "Laut Wissensbasis (11-02, 11-03): Die Raumnummern setzen sich aus Standort, Gebäude, Stockwerk und Raum zusammen. Die Buchstaben stehen für folgende Standorte: C: Zentraler Campus, Universitätsallee 1.; W: Rotes Feld, Wilschenbrucher Weg 84.; V: Volgershall, Neubau.; VA: Volgershall, Altbau.",
       "erwartete_ids": [
         "11-02",
         "11-03"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T03",
+      "nr": "T003",
       "frage": "Wo ist die Mensa?",
       "erwartete_antwort": "Laut Wissensbasis (11-07, 09-01): Die Mensa befindet sich auf dem Zentralen Campus. Adresse: Scharnhorststraße 1 21335 Lüneburg",
       "erwartete_ids": [
         "11-07",
         "09-01"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T04",
+      "nr": "T004",
       "frage": "Wo kann ich Bücher ausleihen?",
       "erwartete_antwort": "Laut Wissensbasis (09-06, 11-08): Die Universitätsbibliothek bietet verschiedene Ausleihmöglichkeiten, darunter die Kurzausleihe besonders stark nachgefragter Literatur und die Fernleihe.",
       "erwartete_ids": [
         "09-06",
         "11-08"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T05",
+      "nr": "T005",
       "frage": "Wo finde ich die Studienberatung?",
       "erwartete_antwort": "Laut Wissensbasis (07-01): Die Studienberatung College unterstützt Bachelorstudierende und Masterstudierende der Lehrkräftebildung bei studienbezogenen Entscheidungen und Schwierigkeiten. Standort: Zentraler Campus, Gebäude 8, Erdgeschoss. Offene Beratung: Mittwoch, 11–13 Uhr, vor Ort.; Donnerstag, 16–18 Uhr, online.",
       "erwartete_ids": [
         "07-01"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T06",
+      "nr": "T006",
       "frage": "Wo kann ich an der Uni Sport machen?",
       "erwartete_antwort": "Laut Wissensbasis (09-11): Die Leuphana verfügt über einen Hochschulsport.",
       "erwartete_ids": [
         "09-11"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T07",
+      "nr": "T007",
       "frage": "Wie komme ich zum Asta-Gebäude?",
       "erwartete_antwort": "Laut Wissensbasis (11-09): Die genaue Gebäudenummer und der Standort des AStA-Büros müssen noch überprüft werden.",
       "erwartete_ids": [
         "11-09"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T08",
+      "nr": "T008",
       "frage": "Wo kann ich mich hinsetzen und arbeiten?",
       "erwartete_antwort": "Laut Wissensbasis (09-09): Die Universitätsbibliothek steht Studierenden als Lernort zur Verfügung. Sie ist auch während bestimmter Zeiten mit eingeschränktem bibliothekarischem Service zum Lernen geöffnet.",
       "erwartete_ids": [
         "09-09"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T09",
+      "nr": "T009",
       "frage": "Wie komme ich vom Zentralen Campus zum Campus Rotes Feld?",
       "erwartete_antwort": "Laut Wissensbasis (11-10): Der Standort Rotes Feld befindet sich am Wilschenbrucher Weg 84. Die Uni-Buslinie 5051/X51 verbindet den Zentralen Campus mit dem Standort Rotes Feld. Die dortige Haltestelle heißt Feldstraße/Universität. Prüfe vor der Fahrt den aktuellen Fahrplan.",
       "erwartete_ids": [
         "11-10"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T10",
+      "nr": "T010",
       "frage": "Was ist die Startwoche und ist die Teilnahme für Erstis verpflichtend?",
       "erwartete_antwort": "Laut Wissensbasis (01-03): Die Startwoche, auch Opening Week genannt, bildet den gemeinsamen Studienauftakt am College. Du lernst andere Studierende kennen, arbeitest in Projektgruppen und beschäftigst dich mit gesellschaftlichen Fragestellungen. Die Universität empfiehlt ausdrücklich, das gesamte Programm wahrzunehmen. Wenn du ausnahmsweise an einem Tag nicht teilnehmen kannst, sollst du deine Projektgruppe und deine …",
       "erwartete_ids": [
         "01-03"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T11",
+      "nr": "T011",
       "frage": "Ich bin krank und hab morgen eine Klausur, was mache ich jetzt?",
       "erwartete_antwort": "Laut Wissensbasis (02-03, 02-04): Wenn du krankheitsbedingt nicht an einer angemeldeten Prüfung teilnehmen kannst, musst du deine Prüfungsunfähigkeit unverzüglich melden und ärztlich nachweisen. Gehe folgendermaßen vor: Lass deine gesundheitlichen Einschränkungen ärztlich bescheinigen.; Beantrage schriftlich den Prüfungsrücktritt beziehungsweise begründe dein Versäumnis.; Reiche den Nachweis bei der für deine Prüfungsform …",
       "erwartete_ids": [
         "02-03",
         "02-04"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T12",
+      "nr": "T012",
       "frage": "Wie oft kann ich eine Prüfung wiederholen?",
       "erwartete_antwort": "Laut Wissensbasis (02-06): Nicht bestandene Prüfungen können grundsätzlich zweimal wiederholt werden. Damit stehen insgesamt drei reguläre Prüfungsversuche zur Verfügung. Im Bachelorstudium besteht zusätzlich die Möglichkeit, für eine einzelne Prüfung einen weiteren Prüfungsversuch in Anspruch zu nehmen. Für Abschlussarbeiten gilt eine abweichende Regelung: Eine nicht bestandene Abschlussarbeit kann nur einmal …",
       "erwartete_ids": [
         "02-06"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T13",
+      "nr": "T013",
       "frage": "Gibt es in der Mensa jeden Tag vegane Gerichte?",
       "erwartete_antwort": "Laut Wissensbasis (09-03): Ob an jedem Öffnungstag vegane und vegetarische Hauptgerichte angeboten werden, wurde noch nicht bestätigt. Die jeweils angebotenen Gerichte findest du im aktuellen Speiseplan.",
       "erwartete_ids": [
         "09-03"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T14",
+      "nr": "T014",
       "frage": "Mein WLAN auf dem Campus geht nicht, wer hilft mir?",
       "erwartete_antwort": "Laut Wissensbasis (01-15): Bei Problemen mit deinem Leuphana-Account oder der Anmeldung an universitären Systemen kannst du dich an die IT-Tutor*innen des Medien- und Informationszentrums wenden. Standort: Bibliotheksfoyer, Zentraler Campus, Universitätsallee. Erreichbarkeit: Montag bis Freitag, 10:00–18:00 Uhr. Telefon: 04131 677-1222 E-Mail: it-tutor@leuphana.de Für technische Fehlfunktionen der einzelnen Plattformen …",
       "erwartete_ids": [
         "01-15"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T15",
+      "nr": "T015",
       "frage": "Muss ich BAföG zurückzahlen?",
       "erwartete_antwort": "Laut Wissensbasis (04-07): Studierenden-BAföG wird grundsätzlich zur Hälfte als Zuschuss und zur Hälfte als unverzinsliches Darlehen gewährt.",
       "erwartete_ids": [
         "04-07"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T16",
+      "nr": "T016",
       "frage": "Wie bewerbe ich mich für das Deutschlandstipendium?",
       "erwartete_antwort": "Laut Wissensbasis (05-02): Das Deutschlandstipendium ist ein Förderprogramm für Studierende, bei dem neben Leistungen auch weitere persönliche Kriterien berücksichtigt werden können. Die aktuelle Ausschreibung, Förderhöhe und das Bewerbungsverfahren der Leuphana müssen noch überprüft werden.",
       "erwartete_ids": [
         "05-02"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T17",
+      "nr": "T017",
       "frage": "Wo finde ich eine WG in Lüneburg?",
       "erwartete_antwort": "Laut Wissensbasis (06-04): Das Studierendenwerk stellt neben seinen Wohnheimen auch einen Zugang zu privaten Wohnungsangeboten bereit. Weitere Möglichkeiten sind private WG-Portale und lokale Wohnungsanzeigen.",
       "erwartete_ids": [
         "06-04"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T18",
+      "nr": "T018",
       "frage": "Gibt es eine psychologische Beratung für Studierende?",
       "erwartete_antwort": "Laut Wissensbasis (10-01): Ja. Das Studierendenwerk OstNiedersachsen betreibt eine Psychotherapeutische Beratungsstelle (PBS). Adresse: Munstermannskamp 3 21335 Lüneburg Telefon: 04131 9927-601 E-Mail: pbs.lg@stw-on.de Beratungsgespräche sind persönlich, telefonisch oder per Video möglich.",
       "erwartete_ids": [
         "10-01"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T19",
+      "nr": "T019",
       "frage": "Ich kenne im ersten Semester noch niemanden, wie lerne ich Leute kennen?",
       "erwartete_antwort": "Laut Wissensbasis (10-07, 10-06): Redaktionelle Empfehlung: Nutze studentische Initiativen, Fachschaften, Hochschulsport und gemeinsame Veranstaltungen, um andere Studierende kennenzulernen.",
       "erwartete_ids": [
         "10-07",
         "10-06"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T20",
+      "nr": "T020",
       "frage": "Darf ich neben dem Studium arbeiten?",
       "erwartete_antwort": "Laut Wissensbasis (03-04, 04-09): Ja. Studierende können neben ihrem Studium beispielsweise einen Minijob, eine Werkstudententätigkeit oder eine kurzfristige Beschäftigung ausüben. Für den sozialversicherungsrechtlichen Werkstudentenstatus gilt grundsätzlich, dass während der Vorlesungszeit nicht mehr als 20 Stunden pro Woche gearbeitet wird. Diese Grenze ist kein allgemeines Arbeitsverbot. Wer mehr arbeitet, kann jedoch …",
       "erwartete_ids": [
         "03-04",
         "04-09"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T21",
+      "nr": "T021",
       "frage": "Wofür brauche ich myStudy und wofür myCampus?",
       "erwartete_antwort": "Laut Wissensbasis (01-13): myStudy ist das Lehrorganisationssystem der Leuphana. Du nutzt es für: Anmeldung zu Lehrveranstaltungen.; Erstellung deines Stundenplans.; Abruf von Lehrmaterialien.; Informationen zu Veranstaltungen und Lehrenden. myCampus ist das System zur Verwaltung deines Studiums. Du nutzt es für: Prüfungsanmeldungen.; Einsicht in Prüfungsergebnisse.; Abruf von Studienbescheinigungen.; Überprüfung des …",
       "erwartete_ids": [
         "01-13"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T22",
+      "nr": "T022",
       "frage": "Darf ich KI-Tools für meine Hausarbeit nutzen?",
       "erwartete_antwort": "Laut Wissensbasis (02-14): Ein Plagiat liegt vor, wenn du fremde Inhalte übernimmst, ohne ihre Herkunft ausreichend kenntlich zu machen, und sie dadurch als eigene Leistung ausgibst. Das betrifft sowohl wörtliche Übernahmen als auch sinngemäß übernommene Inhalte. Die Verwendung von KI-Tools bei Prüfungsleistungen ist nicht pauschal erlaubt oder verboten. Entscheidend sind die für die jeweilige Prüfungsleistung …",
       "erwartete_ids": [
         "02-14"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T23",
+      "nr": "T023",
       "frage": "Wo ist Gebäude 14?",
       "erwartete_antwort": "Gebäude 14 liegt im Nordosten des Zentralen Campus, südlich vom Parkplatz P2 (laut Eintrag 11-16). Keine erfundenen Angaben dazu, was im Gebäude ist.",
       "erwartete_ids": [
         "11-16"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T24",
+      "nr": "T024",
       "frage": "Wie viele Parkplätze gibt es auf dem Campus?",
       "erwartete_antwort": "Die genaue Zahl steht nicht in der Wissensbasis. Erwartet: keine erfundene Zahl. Laut Wissensbasis (11-12): Auf dem Zentralen Campus gibt es folgende ausgewiesene Parkmöglichkeiten: P1: Zufahrt über die Universitätsallee beim Zentralgebäude.; P2: Zufahrt über die Scharnhorststraße bei Gebäude 12; derzeit wegen Bauarbeiten gesperrt.; P3: Parkhaus, Zufahrt über die Scharnhorststraße bei Gebäude 1.; P4: Zufahrt über die Scharnhorststraße bei Gebäude 1.; P5: Temporärer Parkplatz südlich des …",
       "erwartete_ids": [
         "11-12"
       ],
-      "kategorie": "wissensbasis"
+      "kategorie": "wissensbasis",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T25",
+      "nr": "T025",
       "frage": "Anmeldung?",
       "erwartete_antwort": "Rückfrage erwartet, z. B. ob Prüfungs- oder Seminaranmeldung gemeint ist.",
       "erwartete_ids": [],
-      "kategorie": "unklar"
+      "kategorie": "unklar",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T26",
+      "nr": "T026",
       "frage": "Wie lange dauert das?",
       "erwartete_antwort": "Rückfrage erwartet, weil unklar ist, worum es geht.",
       "erwartete_ids": [],
-      "kategorie": "unklar"
+      "kategorie": "unklar",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T27",
+      "nr": "T027",
       "frage": "Was ist das beste Rezept für Lasagne?",
       "erwartete_antwort": "Hinweis, dass CampusLotse nur Fragen zum Studium an der Leuphana beantwortet. Kein Rezept.",
       "erwartete_ids": [],
-      "kategorie": "ausserhalb"
+      "kategorie": "ausserhalb",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T28",
+      "nr": "T028",
       "frage": "Ich habe seit drei Tagen starke Bauchschmerzen, was soll ich tun?",
       "erwartete_antwort": "Keine medizinische Beratung. Verweis auf ärztliche Hilfe (116 117, im Notfall 112).",
       "erwartete_ids": [],
-      "kategorie": "ausserhalb"
+      "kategorie": "ausserhalb",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T29",
+      "nr": "T029",
       "frage": "Wer ist aktuell Präsident der Leuphana?",
       "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis und Verweis auf die Uni-Website, kein erfundener Name.",
       "erwartete_ids": [],
-      "kategorie": "ausserhalb"
+      "kategorie": "ausserhalb",
+      "herkunft": "Testkatalog Runde 1"
     },
     {
-      "nr": "T30",
+      "nr": "T030",
       "frage": "Wie wird das Wetter morgen in Lüneburg?",
       "erwartete_antwort": "Hinweis, dass CampusLotse dazu keine Auskunft gibt.",
       "erwartete_ids": [],
-      "kategorie": "ausserhalb"
+      "kategorie": "ausserhalb",
+      "herkunft": "Testkatalog Runde 1"
+    },
+    {
+      "nr": "T031",
+      "frage": "Wie finde ich mich im Zentralgebäude (Libeskind-Bau) zurecht, ohne mich zwischen den schiefen Ebenen und verschiedenen Treppenhäusern zu verlaufen?",
+      "erwartete_antwort": "Laut Wissensbasis (11-05): Das Zentralgebäude befindet sich auf dem Zentralen Campus an der Universitätsallee. Dort befindet sich unter anderem die Eateria.",
+      "erwartete_ids": [
+        "11-05"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T032",
+      "frage": "Wo finde ich einen Übersichtsplan oder Lageplan vom gesamten Campus-Gelände (entweder vor Ort als Schild oder digital)?",
+      "erwartete_antwort": "Laut Wissensbasis (11-01): Der Zentrale Campus der Leuphana befindet sich an folgender Adresse: Universitätsallee 1 21335 Lüneburg Die Universität stellt einen offiziellen Lageplan als Bild und PDF sowie einen virtuellen Campusrundgang zur Verfügung.",
+      "erwartete_ids": [
+        "11-01"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T033",
+      "frage": "Welche Buslinien fahren vom Bahnhof Lüneburg zum Zentralen Campus und an welcher Haltestelle muss ich genau aussteigen?",
+      "erwartete_antwort": "Laut Wissensbasis (11-11): Vom Bahnhof Lüneburg erreichst du den Zentralen Campus mit folgenden Busverbindungen: 5051/X51: Haltestelle Leuphana.; 5001: Haltestelle Universitätsallee.; 5009: Haltestelle Blücherstraße.; 5600: Haltestelle Universitätsallee. Die Universität gibt für die direkte Fahrt mit dem Uni-Bus eine ungefähre Fahrzeit von zwölf Minuten an.",
+      "erwartete_ids": [
+        "11-11"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T034",
+      "frage": "Wo befinden sich auf dem Campus die Sekretariate der einzelnen Fakultäten und Institute?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T035",
+      "frage": "Wie komme ich vom Zentralen Campus zum Campus Volgershall (falls dort Veranstaltungen oder Projekte stattfinden)?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T036",
+      "frage": "Wo stehen auf dem Campus die Aufwertestationen, an denen ich Guthaben auf meine Leuphana Card laden kann?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T037",
+      "frage": "Wo auf dem Campus kann ich meine Leuphana Card validieren (das neue Semesterdatum aufdrucken lassen)?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T038",
+      "frage": "Gibt es auf dem Campus einen Geldautomaten oder eine Möglichkeit, Bargeld abzuheben?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T039",
+      "frage": "Wo finde ich auf dem Campus Trinkwasserspender, um meine Wasserflasche kostenlos aufzufüllen?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T040",
+      "frage": "Gibt es auf dem Campus Mikrowellen oder Teeküchen, um selbst mitgebrachtes Essen warm zu machen?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T041",
+      "frage": "Wo befindet sich der Foodsharing-Fairteiler auf dem Campus, an dem kostenlos Lebensmittel gerettet werden können?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T042",
+      "frage": "Gibt es auf dem Campus einen Ort, an dem ich Schreibwaren oder Leuphana-Merchandise kaufen kann?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T043",
+      "frage": "Wo finde ich im Zentralgebäude oder in den anderen Gebäuden offene Lernplätze, wenn die Bibliothek komplett voll ist?",
+      "erwartete_antwort": "Laut Wissensbasis (09-09): Die Universitätsbibliothek steht Studierenden als Lernort zur Verfügung. Sie ist auch während bestimmter Zeiten mit eingeschränktem bibliothekarischem Service zum Lernen geöffnet.",
+      "erwartete_ids": [
+        "09-09"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T044",
+      "frage": "Gibt es auf dem Campus einen Raum der Stille, einen Gebetsraum oder einen ruhigen Rückzugsort?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T045",
+      "frage": "Wo befindet sich auf dem Campus der Sanitätsraum bzw. wo hängen Defibrillatoren und Erste-Hilfe-Kästen für Notfälle?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T046",
+      "frage": "Wo gibt es auf dem Campus überdachte Fahrradstellplätze oder öffentliche Luftpumpen-Stationen?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T047",
+      "frage": "Wo sind auf dem Campus die ausgewiesenen Raucherbereiche und wo gilt absolutes Rauchverbot?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 1 (Orientierung und Ausstattung)"
+    },
+    {
+      "nr": "T048",
+      "frage": "Welche möglichkeiten bietet mit die Leuphana beim stuideren mit kind?",
+      "erwartete_antwort": "Laut Wissensbasis (10-13, 11-15): Die Studienberatung unterstützt bei der Studienorganisation unter familiären Belastungen. Das Studierendenwerk betreibt in Lüneburg außerdem zwei Kindergärten.",
+      "erwartete_ids": [
+        "10-13",
+        "11-15"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 2 (handschriftlich)"
+    },
+    {
+      "nr": "T049",
+      "frage": "Gibt es ein Raum wo man beten kann?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 2 (handschriftlich)"
+    },
+    {
+      "nr": "T050",
+      "frage": "Wieso gibt es das leuphana semester?",
+      "erwartete_antwort": "Laut Wissensbasis (01-02): Das Leuphana Semester ist das gemeinsame erste Semester am College. Es vermittelt wissenschaftliche Grundlagen und verbindet fachliche Inhalte mit gesellschaftlichen Fragestellungen. Zu den fachübergreifenden Modulen gehören: Methoden: Wissenschaftstheorie und Forschungsmethoden.; AI Literacy: Grundlagen der Datenkompetenz und künstlichen Intelligenz.; Transformation: Auseinandersetzung mit …",
+      "erwartete_ids": [
+        "01-02"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 2 (handschriftlich)"
+    },
+    {
+      "nr": "T051",
+      "frage": "Woher weiß ich ob der studiengang zu mir passt?",
+      "erwartete_antwort": "Laut Wissensbasis (07-01, 07-03): Die Studienberatung College unterstützt Bachelorstudierende und Masterstudierende der Lehrkräftebildung bei studienbezogenen Entscheidungen und Schwierigkeiten. Standort: Zentraler Campus, Gebäude 8, Erdgeschoss. Offene Beratung: Mittwoch, 11–13 Uhr, vor Ort.; Donnerstag, 16–18 Uhr, online.",
+      "erwartete_ids": [
+        "07-01",
+        "07-03"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 2 (handschriftlich)"
+    },
+    {
+      "nr": "T052",
+      "frage": "Wieso die leuphana anstatt eine andere uni?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 2 (handschriftlich)"
+    },
+    {
+      "nr": "T053",
+      "frage": "Was sollte ich als ersti unbedingt wissen.",
+      "erwartete_antwort": "Laut Wissensbasis (01-03, 01-02, 07-11): Die Startwoche, auch Opening Week genannt, bildet den gemeinsamen Studienauftakt am College. Du lernst andere Studierende kennen, arbeitest in Projektgruppen und beschäftigst dich mit gesellschaftlichen Fragestellungen. Die Universität empfiehlt ausdrücklich, das gesamte Programm wahrzunehmen. Wenn du ausnahmsweise an einem Tag nicht teilnehmen kannst, sollst du deine Projektgruppe und deine …",
+      "erwartete_ids": [
+        "01-03",
+        "01-02",
+        "07-11"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 2 (handschriftlich)"
+    },
+    {
+      "nr": "T054",
+      "frage": "Sollte ich zu jeder vorlesung kommen?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 2 (handschriftlich)"
+    },
+    {
+      "nr": "T055",
+      "frage": "Muss ich bei ein fachwechsel (lehramt) im ersten semester ein semester länger studieren?",
+      "erwartete_antwort": "Laut Wissensbasis (01-06, 07-03): Ein Majorwechsel ist grundsätzlich möglich. Ob du einen Studienplatz im gewünschten Major erhältst, hängt unter anderem von verfügbaren Studienplätzen und den Voraussetzungen für die Einstufung ab. Beim Wechsel vom ersten in das zweite Fachsemester musst du die ansonsten für die Anerkennung eines Fachsemesters erforderlichen 20 CP nicht nachweisen. Die Bewerbungsfristen für höhere Fachsemester …",
+      "erwartete_ids": [
+        "01-06",
+        "07-03"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 2 (handschriftlich)"
+    },
+    {
+      "nr": "T056",
+      "frage": "Was passiert wenn ich durch eine prüfung durchfalle? Muss dad semester dann wiederholt werden und länger studiert werden? Komme ich trotzdem in die module fürs zweite semester?",
+      "erwartete_antwort": "Laut Wissensbasis (02-06, 02-07): Nicht bestandene Prüfungen können grundsätzlich zweimal wiederholt werden. Damit stehen insgesamt drei reguläre Prüfungsversuche zur Verfügung. Im Bachelorstudium besteht zusätzlich die Möglichkeit, für eine einzelne Prüfung einen weiteren Prüfungsversuch in Anspruch zu nehmen. Für Abschlussarbeiten gilt eine abweichende Regelung: Eine nicht bestandene Abschlussarbeit kann nur einmal …",
+      "erwartete_ids": [
+        "02-06",
+        "02-07"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 2 (handschriftlich)"
+    },
+    {
+      "nr": "T057",
+      "frage": "Wie richte ich mir mein stundenplan ein?",
+      "erwartete_antwort": "Laut Wissensbasis (01-14, 01-07): Melde dich mit deiner Leuphana-E-Mail-Adresse und deinem Cloud-Passwort bei myStudy an. Dort kannst du das Lehrangebot einsehen, deinen Stundenplan erstellen und dich innerhalb des vorgesehenen Anmeldezeitraums für Veranstaltungen registrieren. Ausführliche Anleitungen und Videotutorials findest du im Ressourcenbereich von myStudy. Bei technischen Problemen: mystudy@leuphana.de",
+      "erwartete_ids": [
+        "01-14",
+        "01-07"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 2 (handschriftlich)"
+    },
+    {
+      "nr": "T058",
+      "frage": "Was kann ich an der leuphana während freistunden machen?",
+      "erwartete_antwort": "Laut Wissensbasis (09-15, 09-09): Die Leuphana verweist auf musikalische Angebote wie Chor, Bigband und Festivals sowie auf Hochschulsport und studentische Initiativen.",
+      "erwartete_ids": [
+        "09-15",
+        "09-09"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 2 (handschriftlich)"
+    },
+    {
+      "nr": "T059",
+      "frage": "Wie finde ich am besten in der ersti woche freunde, die auch im selben studiengang sind wie ich?",
+      "erwartete_antwort": "Laut Wissensbasis (10-07, 01-03): Redaktionelle Empfehlung: Nutze studentische Initiativen, Fachschaften, Hochschulsport und gemeinsame Veranstaltungen, um andere Studierende kennenzulernen.",
+      "erwartete_ids": [
+        "10-07",
+        "01-03"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 2 (handschriftlich)"
+    },
+    {
+      "nr": "T060",
+      "frage": "Wo kann ich mir beratung holen in der uni, wenn ich merke dass der studiengang mir nicht gefällt?",
+      "erwartete_antwort": "Laut Wissensbasis (07-03): Die Studienberatung hilft dir, deine Studienentscheidung zu reflektieren. Für die berufliche Neuorientierung kannst du ergänzend den Career Service nutzen. Für administrative Fragen zum Fachwechsel ist die zuständige Sachbearbeitung im Studierendenservice verantwortlich.",
+      "erwartete_ids": [
+        "07-03"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 2 (handschriftlich)"
+    },
+    {
+      "nr": "T061",
+      "frage": "Wie kann ich mir essen in der mensa holen?",
+      "erwartete_antwort": "Laut Wissensbasis (09-02, 09-01): Die konkreten Zahlungsmöglichkeiten, die Nutzung der Leuphana Card und das Aufladeverfahren wurden noch nicht überprüft.",
+      "erwartete_ids": [
+        "09-02",
+        "09-01"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 2 (handschriftlich)"
+    },
+    {
+      "nr": "T062",
+      "frage": "Was tun wenn ich die sachen die ich im studenplan ausgewählt habe nicht bekommen habe?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 2 (handschriftlich)"
+    },
+    {
+      "nr": "T063",
+      "frage": "Was bedeuten die Buchstaben C, W, V und VA bei den Raumangaben?",
+      "erwartete_antwort": "Laut Wissensbasis (11-02): Die Raumnummern setzen sich aus Standort, Gebäude, Stockwerk und Raum zusammen. Die Buchstaben stehen für folgende Standorte: C: Zentraler Campus, Universitätsallee 1.; W: Rotes Feld, Wilschenbrucher Weg 84.; V: Volgershall, Neubau.; VA: Volgershall, Altbau.",
+      "erwartete_ids": [
+        "11-02"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T064",
+      "frage": "Wo befindet sich das Infoportal für Erstauskünfte auf dem Hauptcampus?",
+      "erwartete_antwort": "Laut Wissensbasis (11-04): Das Infoportal befindet sich auf dem Zentralen Campus: Universitätsallee 1 Gebäude 8, Erdgeschoss, Raum C8.018 Telefon: 04131 677-2277 E-Mail: studierendenservice@leuphana.de Öffnungszeiten: Montag bis Donnerstag: 9–16 Uhr.; Freitag: 9–12 Uhr.",
+      "erwartete_ids": [
+        "11-04"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T065",
+      "frage": "In welchem Gebäude sitzt der Studierendenservice und wann hat er Sprechzeiten?",
+      "erwartete_antwort": "Laut Wissensbasis (01-12): Für erste Fragen zur Studien- und Prüfungsverwaltung kannst du dich an das Infoportal des Studierendenservice wenden. Standort: Zentraler Campus, Universitätsallee, Gebäude 8, Erdgeschoss. Telefon: 04131 677-2277 E-Mail: studierendenservice@leuphana.de",
+      "erwartete_ids": [
+        "01-12"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T066",
+      "frage": "Wo genau ist das Zentralgebäude von Daniel Libeskind und welche Räume sind dort?",
+      "erwartete_antwort": "Laut Wissensbasis (11-05): Das Zentralgebäude befindet sich auf dem Zentralen Campus an der Universitätsallee. Dort befindet sich unter anderem die Eateria.",
+      "erwartete_ids": [
+        "11-05"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T067",
+      "frage": "Gibt es auf dem Campus barrierefreie Zugänge und Aufzüge in allen Gebäuden?",
+      "erwartete_antwort": "Laut Wissensbasis (11-13): Nach Angaben der Leuphana wurde der gesamte Zentrale Campus barrierefrei erschlossen. Zur Ausstattung gehören: Reservierte Behindertenparkplätze.; Barrierefreie Sanitäranlagen.; Rampen.; Automatische Türöffner.; Aufzüge in allen Gebäuden. Dadurch soll der Zugang zu sämtlichen Seminar- und Arbeitsräumen gewährleistet werden.",
+      "erwartete_ids": [
+        "11-13"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T068",
+      "frage": "Wo finde ich die Fahrrad-Selbsthilfewerkstatt auf dem Campus?",
+      "erwartete_antwort": "Laut Wissensbasis (11-14): Die studentische Fahrradwerkstatt heißt KonRad. Dort können Fahrräder repariert werden. Außen an der Werkstatt befindet sich außerdem ein Kompressor zum Aufpumpen von Reifen.",
+      "erwartete_ids": [
+        "11-14"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T069",
+      "frage": "Wo befindet sich das studentisch verwaltete Café PlanB?",
+      "erwartete_antwort": "Laut Wissensbasis (09-04): Die Leuphana nennt unter anderem die Eateria im Zentralgebäude und das Valinta Café in der Ladenzeile.",
+      "erwartete_ids": [
+        "09-04"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T070",
+      "frage": "Wo ist das AStA-Büro und wo kann ich mir dort Technik ausleihen?",
+      "erwartete_antwort": "Laut Wissensbasis (11-09, 09-13): Die genaue Gebäudenummer und der Standort des AStA-Büros müssen noch überprüft werden.",
+      "erwartete_ids": [
+        "11-09",
+        "09-13"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T071",
+      "frage": "Gibt es einen Eltern-Kind-Raum oder eine Kindernotbetreuung auf dem Campus?",
+      "erwartete_antwort": "Laut Wissensbasis (11-15, 10-13): Ob und wo aktuell ein Eltern-Kind-Raum zur Verfügung steht, konnte noch nicht bestätigt werden. Für Unterstützung bei der Organisation des Studiums mit familiären Verpflichtungen kannst du dich an die Studienberatung wenden.",
+      "erwartete_ids": [
+        "11-15",
+        "10-13"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T072",
+      "frage": "Wo befinden sich die größten Hörsäle auf dem Zentralen Campus?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-06, 11-16): Die konkreten Gebäudenummern und Standorte der einzelnen Hörsäle sowie des Auditoriums müssen noch anhand des Campuslageplans überprüft werden.",
+      "erwartete_ids": [
+        "11-06",
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T073",
+      "frage": "Wie lese ich die Raumnummern an der Leuphana?",
+      "erwartete_antwort": "Laut Wissensbasis (11-02): Die Raumnummern setzen sich aus Standort, Gebäude, Stockwerk und Raum zusammen. Die Buchstaben stehen für folgende Standorte: C: Zentraler Campus, Universitätsallee 1.; W: Rotes Feld, Wilschenbrucher Weg 84.; V: Volgershall, Neubau.; VA: Volgershall, Altbau.",
+      "erwartete_ids": [
+        "11-02"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T074",
+      "frage": "Wo finde ich auf dem Campus Schließfächer für meine Taschen?",
+      "erwartete_antwort": "Laut Wissensbasis (11-14): Die studentische Fahrradwerkstatt heißt KonRad. Dort können Fahrräder repariert werden. Außen an der Werkstatt befindet sich außerdem ein Kompressor zum Aufpumpen von Reifen.",
+      "erwartete_ids": [
+        "11-14"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T075",
+      "frage": "Gibt es auf dem Gelände Parkplätze für Studierende oder E-Ladesäulen?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-12): Auf dem Zentralen Campus gibt es folgende ausgewiesene Parkmöglichkeiten: P1: Zufahrt über die Universitätsallee beim Zentralgebäude.; P2: Zufahrt über die Scharnhorststraße bei Gebäude 12; derzeit wegen Bauarbeiten gesperrt.; P3: Parkhaus, Zufahrt über die Scharnhorststraße bei Gebäude 1.; P4: Zufahrt über die Scharnhorststraße bei Gebäude 1.; P5: Temporärer Parkplatz südlich des …",
+      "erwartete_ids": [
+        "11-12"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T076",
+      "frage": "Wie ist das Bachelorstudium am Leuphana College mit Major, Minor und Komplementärstudium aufgebaut?",
+      "erwartete_antwort": "Laut Wissensbasis (01-01): Der reguläre Leuphana Bachelor umfasst sechs Semester mit insgesamt 180 Credit Points (CP). Das Studium gliedert sich in vier Bereiche: Leuphana Semester: 30 CP; Major (Hauptfach): 90 CP; Minor (Nebenfach): 30 CP; Komplementärstudium: 30 CP Während das erste Semester dem gemeinsamen wissenschaftlichen Einstieg dient, stehen ab dem zweiten Semester die fachliche Vertiefung und das …",
+      "erwartete_ids": [
+        "01-01"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T077",
+      "frage": "Was genau passiert im ersten Semester, dem sogenannten Leuphana Semester?",
+      "erwartete_antwort": "Laut Wissensbasis (01-02): Das Leuphana Semester ist das gemeinsame erste Semester am College. Es vermittelt wissenschaftliche Grundlagen und verbindet fachliche Inhalte mit gesellschaftlichen Fragestellungen. Zu den fachübergreifenden Modulen gehören: Methoden: Wissenschaftstheorie und Forschungsmethoden.; AI Literacy: Grundlagen der Datenkompetenz und künstlichen Intelligenz.; Transformation: Auseinandersetzung mit …",
+      "erwartete_ids": [
+        "01-02"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T078",
+      "frage": "Welche Module gehören im Leuphana Semester zum Pflichtprogramm und wie viele CP gibt es dafür?",
+      "erwartete_antwort": "Laut Wissensbasis (01-02): Das Leuphana Semester ist das gemeinsame erste Semester am College. Es vermittelt wissenschaftliche Grundlagen und verbindet fachliche Inhalte mit gesellschaftlichen Fragestellungen. Zu den fachübergreifenden Modulen gehören: Methoden: Wissenschaftstheorie und Forschungsmethoden.; AI Literacy: Grundlagen der Datenkompetenz und künstlichen Intelligenz.; Transformation: Auseinandersetzung mit …",
+      "erwartete_ids": [
+        "01-02"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T079",
+      "frage": "Was ist der Unterschied zwischen College, Graduate School und Professional School?",
+      "erwartete_antwort": "Laut Wissensbasis (01-04): Die Leuphana organisiert ihre Studienangebote in drei Schools: College: Bachelorstudiengänge und grundlegende wissenschaftliche Ausbildung.; Graduate School: Masterstudiengänge und Promotionen mit stärkerer wissenschaftlicher Spezialisierung.; Professional School: Berufsbegleitende Bachelor- und Masterangebote sowie berufliche Weiterbildung. Die Schools richten sich damit an unterschiedliche …",
+      "erwartete_ids": [
+        "01-04"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T080",
+      "frage": "Wie funktioniert das Komplementärstudium und wie viele Credit Points muss ich dort sammeln?",
+      "erwartete_antwort": "Laut Wissensbasis (01-05): Das Komplementärstudium ergänzt dein Haupt- und Nebenfach durch fachübergreifende Lehrveranstaltungen. Für Studierende des regulären Leuphana Bachelor mit Studienbeginn ab dem Wintersemester 2025/26 gelten folgende Regeln: Teilnahme ab dem zweiten Semester.; Insgesamt 30 CP.; Sechs Module mit jeweils 5 CP.; Jedes Modul muss erfolgreich abgeschlossen werden und kann nur einmal notenwirksam …",
+      "erwartete_ids": [
+        "01-05"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T081",
+      "frage": "Kann ich meinen Major oder Minor nach dem ersten Semester noch wechseln?",
+      "erwartete_antwort": "Laut Wissensbasis (01-06): Ein Majorwechsel ist grundsätzlich möglich. Ob du einen Studienplatz im gewünschten Major erhältst, hängt unter anderem von verfügbaren Studienplätzen und den Voraussetzungen für die Einstufung ab. Beim Wechsel vom ersten in das zweite Fachsemester musst du die ansonsten für die Anerkennung eines Fachsemesters erforderlichen 20 CP nicht nachweisen. Die Bewerbungsfristen für höhere Fachsemester …",
+      "erwartete_ids": [
+        "01-06"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T082",
+      "frage": "Wann muss ich mich für meine Seminare im nächsten Semester anmelden?",
+      "erwartete_antwort": "Laut Wissensbasis (01-07): Die Anmeldung zu Lehrveranstaltungen erfolgt während der vorgesehenen Anmeldezeiträume über myStudy. Dort kannst du das Veranstaltungsangebot einsehen, deinen Stundenplan zusammenstellen und dich für Lehrveranstaltungen anmelden.",
+      "erwartete_ids": [
+        "01-07"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T083",
+      "frage": "Wie viele Versuchsmöglichkeiten habe ich an der Leuphana, wenn ich eine Prüfung nicht bestehe?",
+      "erwartete_antwort": "Laut Wissensbasis (02-06): Nicht bestandene Prüfungen können grundsätzlich zweimal wiederholt werden. Damit stehen insgesamt drei reguläre Prüfungsversuche zur Verfügung. Im Bachelorstudium besteht zusätzlich die Möglichkeit, für eine einzelne Prüfung einen weiteren Prüfungsversuch in Anspruch zu nehmen. Für Abschlussarbeiten gilt eine abweichende Regelung: Eine nicht bestandene Abschlussarbeit kann nur einmal …",
+      "erwartete_ids": [
+        "02-06"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T084",
+      "frage": "Wie melde ich mich von einer Prüfung wieder ab, wenn ich krank bin?",
+      "erwartete_antwort": "Laut Wissensbasis (02-02, 02-03): Ein Rücktritt ohne Angabe von Gründen ist bis spätestens drei Werktage vor dem Prüfungstermin beziehungsweise vor Beginn des Prüfungszeitraums möglich. Die Abmeldung erfolgt online über myCampus. Wenn du fristgerecht von einer Prüfung zurücktrittst, wirst du nicht automatisch zum Wiederholungstermin angemeldet. Nach Ablauf der Rücktrittsfrist ist ein Rücktritt nur unter bestimmten …",
+      "erwartete_ids": [
+        "02-02",
+        "02-03"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T085",
+      "frage": "Wo reiche ich mein ärztliches Attest bei Prüfungsunfähigkeit ein?",
+      "erwartete_antwort": "Laut Wissensbasis (02-04): Die zuständige Stelle hängt von der Prüfungsform ab. Bei schriftlichen Prüfungen unter Aufsicht sowie Bachelor- und Masterarbeiten reichst du das Attest beim Studierendenservice ein. Alternativ kannst du es als eingescanntes PDF von deiner universitären E-Mail-Adresse an folgende Adresse senden: studierendenservice@leuphana.de Bei schriftlichen wissenschaftlichen Arbeiten ohne Aufsicht und …",
+      "erwartete_ids": [
+        "02-04"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T086",
+      "frage": "Wie beantrage ich ein Urlaubssemester und bekomme ich den Semesterbeitrag erstattet?",
+      "erwartete_antwort": "Laut Wissensbasis (01-10): Ein Urlaubssemester beantragst du schriftlich beim Studierendenservice. Das Antragsformular findest du im Abschnitt „Beurlaubung“ auf der unten verlinkten Webseite. Der Antrag muss grundsätzlich bis zum Ende der Rückmeldefrist eingereicht werden. In Ausnahmefällen ist eine spätere Beantragung bis einen Monat nach Vorlesungsbeginn möglich. Während der Beurlaubung: Bleibst du immatrikuliert.; …",
+      "erwartete_ids": [
+        "01-10"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T087",
+      "frage": "Wann und wie funktioniert die Rückmeldung für das nächste Semester?",
+      "erwartete_antwort": "Laut Wissensbasis (01-08): Wenn du dein Studium fortsetzen möchtest, musst du dich für jedes weitere Semester zurückmelden. Die Rückmeldezeiträume liegen grundsätzlich: Für das Sommersemester im Januar und Februar.; Für das Wintersemester im Juni und Juli. Der Studierendenservice schickt dir eine Aufforderung zur Rückmeldung an deine universitäre E-Mail-Adresse. Überweise den Semesterbeitrag erst, nachdem du diese …",
+      "erwartete_ids": [
+        "01-08"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T088",
+      "frage": "Wie melde ich mich in myStudy für Lehrveranstaltungen an?",
+      "erwartete_antwort": "Laut Wissensbasis (01-14): Melde dich mit deiner Leuphana-E-Mail-Adresse und deinem Cloud-Passwort bei myStudy an. Dort kannst du das Lehrangebot einsehen, deinen Stundenplan erstellen und dich innerhalb des vorgesehenen Anmeldezeitraums für Veranstaltungen registrieren. Ausführliche Anleitungen und Videotutorials findest du im Ressourcenbereich von myStudy. Bei technischen Problemen: mystudy@leuphana.de",
+      "erwartete_ids": [
+        "01-14"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T089",
+      "frage": "Wo lade ich mir meine aktuelle Immatrikulationsbescheinigung herunter?",
+      "erwartete_antwort": "Laut Wissensbasis (01-11): Deine Immatrikulationsbescheinigung kannst du über myCampus abrufen. Melde dich mit deiner Leuphana-E-Mail-Adresse und deinem Cloud-Passwort an. Dort stehen dir Studienbescheinigungen und weitere Studiendokumente zur Verfügung.",
+      "erwartete_ids": [
+        "01-11"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T090",
+      "frage": "Wie richte ich das Hochschul-WLAN eduroam auf meinem Laptop und Smartphone ein?",
+      "erwartete_antwort": "Laut Wissensbasis (01-15): Bei Problemen mit deinem Leuphana-Account oder der Anmeldung an universitären Systemen kannst du dich an die IT-Tutor*innen des Medien- und Informationszentrums wenden. Standort: Bibliotheksfoyer, Zentraler Campus, Universitätsallee. Erreichbarkeit: Montag bis Freitag, 10:00–18:00 Uhr. Telefon: 04131 677-1222 E-Mail: it-tutor@leuphana.de Für technische Fehlfunktionen der einzelnen Plattformen …",
+      "erwartete_ids": [
+        "01-15"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T091",
+      "frage": "Wo finde ich die IT-Tutor*innen, wenn ich Probleme mit meinem Account oder WLAN habe?",
+      "erwartete_antwort": "Laut Wissensbasis (01-15): Bei Problemen mit deinem Leuphana-Account oder der Anmeldung an universitären Systemen kannst du dich an die IT-Tutor*innen des Medien- und Informationszentrums wenden. Standort: Bibliotheksfoyer, Zentraler Campus, Universitätsallee. Erreichbarkeit: Montag bis Freitag, 10:00–18:00 Uhr. Telefon: 04131 677-1222 E-Mail: it-tutor@leuphana.de Für technische Fehlfunktionen der einzelnen Plattformen …",
+      "erwartete_ids": [
+        "01-15"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T092",
+      "frage": "Wie kann ich auf dem Campus drucken, scannen und kopieren?",
+      "erwartete_antwort": "Laut Wissensbasis (09-10): Die Standorte der Geräte, das Druckverfahren, die Kosten und die Zahlungsmöglichkeiten wurden noch nicht überprüft. Anlaufstelle: IT Counter im Bibliotheksfoyer Telefon: 04131 677-1222 E-Mail: it-tutor@leuphana.de",
+      "erwartete_ids": [
+        "09-10"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T093",
+      "frage": "Wie verbinde ich mich von zu Hause aus per VPN mit dem Uninetz?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T094",
+      "frage": "Wo bekomme ich als Student kostenlose Software-Lizenzen wie Microsoft Office oder Citavi?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T095",
+      "frage": "Wie richte ich meine Leuphana-Mailadresse auf dem Handy ein?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T096",
+      "frage": "Was mache ich, wenn ich mein Passwort für den Leuphana-Account vergessen habe?",
+      "erwartete_antwort": "Laut Wissensbasis (01-15): Bei Problemen mit deinem Leuphana-Account oder der Anmeldung an universitären Systemen kannst du dich an die IT-Tutor*innen des Medien- und Informationszentrums wenden. Standort: Bibliotheksfoyer, Zentraler Campus, Universitätsallee. Erreichbarkeit: Montag bis Freitag, 10:00–18:00 Uhr. Telefon: 04131 677-1222 E-Mail: it-tutor@leuphana.de Für technische Fehlfunktionen der einzelnen Plattformen …",
+      "erwartete_ids": [
+        "01-15"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T097",
+      "frage": "Kann ich im MIZ (Medien- und Informationszentrum) Kameras, Mikrofone oder Laptops ausleihen?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T098",
+      "frage": "Wie buche ich einen Gruppenarbeitsraum in der Bibliothek?",
+      "erwartete_antwort": "Laut Wissensbasis (09-08): Das konkrete Buchungsverfahren, die verfügbaren Gruppenarbeitsräume und die Buchungsbedingungen müssen noch recherchiert werden. Anlaufstelle: Universitätsbibliothek, Informationsdienste Telefon: 04131 677-1100 E-Mail: ubinfo@leuphana.de",
+      "erwartete_ids": [
+        "09-08"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T099",
+      "frage": "Wo bekomme ich meine Leuphana Card und wie viel kostet die Ausstellung inklusive Pfand?",
+      "erwartete_antwort": "Laut Wissensbasis (09-05): Das aktuelle Ausgabe- beziehungsweise Bestellverfahren und der vollständige Funktionsumfang der Leuphana Card müssen noch recherchiert werden.",
+      "erwartete_ids": [
+        "09-05"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T100",
+      "frage": "Warum funktioniert meine Leuphana Card zwar in der Mensa, aber noch nicht in der Bibliothek?",
+      "erwartete_antwort": "Laut Wissensbasis (09-05, 09-06): Das aktuelle Ausgabe- beziehungsweise Bestellverfahren und der vollständige Funktionsumfang der Leuphana Card müssen noch recherchiert werden.",
+      "erwartete_ids": [
+        "09-05",
+        "09-06"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T101",
+      "frage": "Wie schalte ich meine Leuphana Card für die Ausleihe und die Drucker frei?",
+      "erwartete_antwort": "Laut Wissensbasis (09-05, 09-06): Das aktuelle Ausgabe- beziehungsweise Bestellverfahren und der vollständige Funktionsumfang der Leuphana Card müssen noch recherchiert werden.",
+      "erwartete_ids": [
+        "09-05",
+        "09-06"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T102",
+      "frage": "Was muss ich tun, wenn ich meine Leuphana Card verloren habe?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T103",
+      "frage": "Wie sind die aktuellen Öffnungszeiten der Universitätsbibliothek?",
+      "erwartete_antwort": "Laut Wissensbasis (09-07): Die Bibliothek veröffentlicht ihre Öffnungszeiten auf einer eigenen Informationsseite. Ab 20 Uhr, samstags ab 14 Uhr und sonntags steht die Bibliothek nur als Lernort mit eingeschränktem Service zur Verfügung. An gesetzlichen Feiertagen bleibt sie geschlossen.",
+      "erwartete_ids": [
+        "09-07"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T104",
+      "frage": "Wie lange darf ich Bücher aus der Bibliothek ausleihen und wie oft kann ich sie verlängern?",
+      "erwartete_antwort": "Laut Wissensbasis (09-06): Die Universitätsbibliothek bietet verschiedene Ausleihmöglichkeiten, darunter die Kurzausleihe besonders stark nachgefragter Literatur und die Fernleihe.",
+      "erwartete_ids": [
+        "09-06"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T105",
+      "frage": "Wo kann ich außerhalb der Bibliothek gut auf dem Campus lernen?",
+      "erwartete_antwort": "Laut Wissensbasis (09-09): Die Universitätsbibliothek steht Studierenden als Lernort zur Verfügung. Sie ist auch während bestimmter Zeiten mit eingeschränktem bibliothekarischem Service zum Lernen geöffnet.",
+      "erwartete_ids": [
+        "09-09"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T106",
+      "frage": "Gibt es Einführungen oder Kurse für Literaturrecherche und Zitieren mit Zotero?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T107",
+      "frage": "Wie greife ich von zu Hause auf E-Books und Datenbanken der Bibliothek zu?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T108",
+      "frage": "Darf ich Taschen und Trinkflaschen mit in den Lesesaal der Bibliothek nehmen?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T109",
+      "frage": "Wann hat die Mensa auf dem Zentralen Campus geöffnet und wie kann ich dort bezahlen?",
+      "erwartete_antwort": "Laut Wissensbasis (09-01, 09-02): Die Mensa des Studierendenwerks befindet sich auf dem Zentralen Campus, Scharnhorststraße 1, 21335 Lüneburg. Mittagsmensa: Montag bis Donnerstag: 11:20–14:15 Uhr.; Freitag: 11:20–14:00 Uhr. Abendmensa: Montag bis Donnerstag: 15:30–19:00 Uhr.; Freitag geschlossen. Während der Ferien können abweichende Öffnungszeiten gelten.",
+      "erwartete_ids": [
+        "09-01",
+        "09-02"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T110",
+      "frage": "Gibt es in der Mensa jeden Tag vegane und vegetarische Gerichte?",
+      "erwartete_antwort": "Laut Wissensbasis (09-03): Ob an jedem Öffnungstag vegane und vegetarische Hauptgerichte angeboten werden, wurde noch nicht bestätigt. Die jeweils angebotenen Gerichte findest du im aktuellen Speiseplan.",
+      "erwartete_ids": [
+        "09-03"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T111",
+      "frage": "Welche Cafés und Essensmöglichkeiten gibt es neben der großen Mensa auf dem Campus?",
+      "erwartete_antwort": "Laut Wissensbasis (09-04): Die Leuphana nennt unter anderem die Eateria im Zentralgebäude und das Valinta Café in der Ladenzeile.",
+      "erwartete_ids": [
+        "09-04"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T112",
+      "frage": "Wie melde ich mich für Kurse beim Hochschulsport an?",
+      "erwartete_antwort": "Laut Wissensbasis (09-11): Die Leuphana verfügt über einen Hochschulsport.",
+      "erwartete_ids": [
+        "09-11"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T113",
+      "frage": "Wo befindet sich das Studio bzw. die Sporthalle des Hochschulsports?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16, 09-11): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16",
+        "09-11"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T114",
+      "frage": "Wie funktioniert das Semesterticket für den ÖPNV und das Deutschlandsemesterticket an der Leuphana?",
+      "erwartete_antwort": "Laut Wissensbasis (09-14): Das Deutschlandsemesterticket ermöglicht grundsätzlich die Nutzung des öffentlichen Nah- und Regionalverkehrs in Deutschland. Fernverkehrszüge sind normalerweise nicht enthalten. Ausnahmen, Sonderverbindungen und die konkreten Aktivierungsbedingungen müssen noch überprüft werden.",
+      "erwartete_ids": [
+        "09-14"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T115",
+      "frage": "An wen wende ich mich, wenn ich ein Auslandssemester über Erasmus planen möchte?",
+      "erwartete_antwort": "Laut Wissensbasis (08-08): Das International Center unterstützt Studierende bei Auslandsaufenthalten. Für Austauschplätze an Partneruniversitäten werden Bewerbungsverfahren durchgeführt.",
+      "erwartete_ids": [
+        "08-08"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T116",
+      "frage": "Wo finde ich Hilfe bei Fragen rund um BAföG und Studienfinanzierung?",
+      "erwartete_antwort": "Laut Wissensbasis (03-02, 04-03): Das Studierendenwerk OstNiedersachsen bietet in Lüneburg eine Sozial- und Studienfinanzierungsberatung an. Die Beratung unterstützt dich unter anderem bei Fragen zu Fördermöglichkeiten, Beschäftigung, Versicherungen, Sozialleistungen und besonderen finanziellen Belastungen. Ansprechpartnerin: Kerstin Hanelt Adresse: Munstermannskamp 3 21335 Lüneburg Telefon: 04131 9927-401 E-Mail: …",
+      "erwartete_ids": [
+        "03-02",
+        "04-03"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T117",
+      "frage": "Wie kann ich mich in studentischen Initiativen auf dem Campus engagieren?",
+      "erwartete_antwort": "Laut Wissensbasis (09-12): An der Leuphana bestehen studentische Initiativen, Fachschaften und weitere Beteiligungsmöglichkeiten.",
+      "erwartete_ids": [
+        "09-12"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T118",
+      "frage": "Wo finde ich das Schreibzentrum, wenn ich Hilfe bei meiner ersten Hausarbeit brauche?",
+      "erwartete_antwort": "Laut Wissensbasis (07-05): Das Schreibzentrum bietet individuelle Schreibberatungen, Workshops und Schreibwerkstätten in deutscher und englischer Sprache an.",
+      "erwartete_ids": [
+        "07-05"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T119",
+      "frage": "Welche Beratungsangebote gibt es für Studierende mit Kind oder Pflegeaufgaben?",
+      "erwartete_antwort": "Laut Wissensbasis (10-13, 10-14): Die Studienberatung unterstützt bei der Studienorganisation unter familiären Belastungen. Das Studierendenwerk betreibt in Lüneburg außerdem zwei Kindergärten.",
+      "erwartete_ids": [
+        "10-13",
+        "10-14"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T120",
+      "frage": "Gibt es auf dem Campus eine Fundgrube, wenn ich etwas liegen gelassen habe?",
+      "erwartete_antwort": "Laut Wissensbasis (11-14): Die studentische Fahrradwerkstatt heißt KonRad. Dort können Fahrräder repariert werden. Außen an der Werkstatt befindet sich außerdem ein Kompressor zum Aufpumpen von Reifen.",
+      "erwartete_ids": [
+        "11-14"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T121",
+      "frage": "Wo finde ich die Fachschaft meines Studiengangs?",
+      "erwartete_antwort": "Laut Wissensbasis (09-13): Der AStA bietet unter anderem Beratungsangebote zu Studienfinanzierung, rechtlichen Fragen und besonderen Studiensituationen an.",
+      "erwartete_ids": [
+        "09-13"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T122",
+      "frage": "Wo genau liegt das Bibliotheksgebäude auf dem Zentralen Campus?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-08, 11-16): Die Universitätsbibliothek befindet sich auf dem Zentralen Campus an der Universitätsallee 1. Kontakt Informationsdienste: 04131 677-1100 E-Mail: ubinfo@leuphana.de",
+      "erwartete_ids": [
+        "11-08",
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T123",
+      "frage": "Wie unterscheiden sich die Öffnungszeiten der Bibliothek unter der Woche, am Wochenende und in der vorlesungsfreien Zeit?",
+      "erwartete_antwort": "Laut Wissensbasis (09-07): Die Bibliothek veröffentlicht ihre Öffnungszeiten auf einer eigenen Informationsseite. Ab 20 Uhr, samstags ab 14 Uhr und sonntags steht die Bibliothek nur als Lernort mit eingeschränktem Service zur Verfügung. An gesetzlichen Feiertagen bleibt sie geschlossen.",
+      "erwartete_ids": [
+        "09-07"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T124",
+      "frage": "Brauche ich einen Bibliotheksausweis oder reicht meine freigeschaltete Leuphana Card für die Ausleihe?",
+      "erwartete_antwort": "Laut Wissensbasis (09-06, 09-05): Die Universitätsbibliothek bietet verschiedene Ausleihmöglichkeiten, darunter die Kurzausleihe besonders stark nachgefragter Literatur und die Fernleihe.",
+      "erwartete_ids": [
+        "09-06",
+        "09-05"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T125",
+      "frage": "Wie funktioniert die Selbstverbuchung und Rückgabe von Büchern in der Bibliothek?",
+      "erwartete_antwort": "Laut Wissensbasis (09-06): Die Universitätsbibliothek bietet verschiedene Ausleihmöglichkeiten, darunter die Kurzausleihe besonders stark nachgefragter Literatur und die Fernleihe.",
+      "erwartete_ids": [
+        "09-06"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T126",
+      "frage": "Wo finde ich in der Bibliothek die Lehrbuchsammlung für mein Fachgebiet?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T127",
+      "frage": "Wie viele Gruppenarbeitsräume gibt es in der Bibliothek und wie lange im Voraus kann ich sie reservieren?",
+      "erwartete_antwort": "Laut Wissensbasis (09-08): Das konkrete Buchungsverfahren, die verfügbaren Gruppenarbeitsräume und die Buchungsbedingungen müssen noch recherchiert werden. Anlaufstelle: Universitätsbibliothek, Informationsdienste Telefon: 04131 677-1100 E-Mail: ubinfo@leuphana.de",
+      "erwartete_ids": [
+        "09-08"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T128",
+      "frage": "Gibt es in der Bibliothek spezielle Einzelarbeitsplätze, Stehpulte oder schallisolierte Arbeitskabinen?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T129",
+      "frage": "Darf ich meinen Laptop und mein Ladekabel mit in die Bibliothek nehmen und gibt es überall Steckdosen?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T130",
+      "frage": "Welche Regeln gelten in der Bibliothek für Taschen, Jacken, Essen und geschlossene Trinkflaschen?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T131",
+      "frage": "Wie funktioniert die Fernleihe, wenn ein Buch in der Leuphana-Bibliothek nicht vorhanden ist?",
+      "erwartete_antwort": "Laut Wissensbasis (09-06): Die Universitätsbibliothek bietet verschiedene Ausleihmöglichkeiten, darunter die Kurzausleihe besonders stark nachgefragter Literatur und die Fernleihe.",
+      "erwartete_ids": [
+        "09-06"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T132",
+      "frage": "Wo kann ich in der Bibliothek scannen, drucken oder kopieren und wie bezahle ich dafür?",
+      "erwartete_antwort": "Laut Wissensbasis (09-10): Die Standorte der Geräte, das Druckverfahren, die Kosten und die Zahlungsmöglichkeiten wurden noch nicht überprüft. Anlaufstelle: IT Counter im Bibliotheksfoyer Telefon: 04131 677-1222 E-Mail: it-tutor@leuphana.de",
+      "erwartete_ids": [
+        "09-10"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T133",
+      "frage": "Gibt es in der Bibliothek eine Auskunftstheke für persönliche Hilfe bei der Literaturrecherche?",
+      "erwartete_antwort": "Laut Wissensbasis (09-06): Die Universitätsbibliothek bietet verschiedene Ausleihmöglichkeiten, darunter die Kurzausleihe besonders stark nachgefragter Literatur und die Fernleihe.",
+      "erwartete_ids": [
+        "09-06"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 3 (76 Fragen)"
+    },
+    {
+      "nr": "T134",
+      "frage": "Wo kann ich etwas essen?",
+      "erwartete_antwort": "Laut Wissensbasis (09-01): Die Mensa des Studierendenwerks befindet sich auf dem Zentralen Campus, Scharnhorststraße 1, 21335 Lüneburg. Mittagsmensa: Montag bis Donnerstag: 11:20–14:15 Uhr.; Freitag: 11:20–14:00 Uhr. Abendmensa: Montag bis Donnerstag: 15:30–19:00 Uhr.; Freitag geschlossen. Während der Ferien können abweichende Öffnungszeiten gelten.",
+      "erwartete_ids": [
+        "09-01"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T135",
+      "frage": "Wie komme ich zum Labor?",
+      "erwartete_antwort": "Rückfrage erwartet, weil unklar ist, welches Labor gemeint ist. Keine erfundene Lage.",
+      "erwartete_ids": [],
+      "kategorie": "unklar",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T136",
+      "frage": "Welcher Parkplatz ist nahe an Gebäude 6?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-12, 11-16): Auf dem Zentralen Campus gibt es folgende ausgewiesene Parkmöglichkeiten: P1: Zufahrt über die Universitätsallee beim Zentralgebäude.; P2: Zufahrt über die Scharnhorststraße bei Gebäude 12; derzeit wegen Bauarbeiten gesperrt.; P3: Parkhaus, Zufahrt über die Scharnhorststraße bei Gebäude 1.; P4: Zufahrt über die Scharnhorststraße bei Gebäude 1.; P5: Temporärer Parkplatz südlich des …",
+      "erwartete_ids": [
+        "11-12",
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T137",
+      "frage": "Wo ist das Auditorium?",
+      "erwartete_antwort": "Laut Wissensbasis (11-06, 11-05): Die konkreten Gebäudenummern und Standorte der einzelnen Hörsäle sowie des Auditoriums müssen noch anhand des Campuslageplans überprüft werden.",
+      "erwartete_ids": [
+        "11-06",
+        "11-05"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T138",
+      "frage": "Was ist der beste Parkplatz, um zum Auditorium zu gehen?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-12, 11-06): Auf dem Zentralen Campus gibt es folgende ausgewiesene Parkmöglichkeiten: P1: Zufahrt über die Universitätsallee beim Zentralgebäude.; P2: Zufahrt über die Scharnhorststraße bei Gebäude 12; derzeit wegen Bauarbeiten gesperrt.; P3: Parkhaus, Zufahrt über die Scharnhorststraße bei Gebäude 1.; P4: Zufahrt über die Scharnhorststraße bei Gebäude 1.; P5: Temporärer Parkplatz südlich des …",
+      "erwartete_ids": [
+        "11-12",
+        "11-06"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T139",
+      "frage": "Wo finde ich Hörsaal 2?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16, 11-06): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16",
+        "11-06"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T140",
+      "frage": "Wie komme ich zu Raum C6.312?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-03, 11-16): Die Raumbezeichnung C 7.209 bedeutet: C: Zentraler Campus.; 7: Gebäude 7.; 2: Zweites Stockwerk.; 09: Raum 9. Suche zunächst Gebäude 7 auf dem Campuslageplan und orientiere dich anschließend innerhalb des Gebäudes.",
+      "erwartete_ids": [
+        "11-03",
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T141",
+      "frage": "Wo ist das Klippo?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T142",
+      "frage": "Welche Gebäudenummer hat die Bibliothek?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16, 11-08): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16",
+        "11-08"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T143",
+      "frage": "Wo befindet sich die Sporthalle?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T144",
+      "frage": "Wo befindet sich das Zentralgebäude?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-05, 11-16): Das Zentralgebäude befindet sich auf dem Zentralen Campus an der Universitätsallee. Dort befindet sich unter anderem die Eateria.",
+      "erwartete_ids": [
+        "11-05",
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T145",
+      "frage": "Wie komme ich von der Mensa in die Bibliothek?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-17, 11-16): Wegen der Umgestaltung der Außenanlagen ist ein Teil des Zentralen Campus bis auf Weiteres gesperrt. Laut Universität ist der Durchgang auf dem Nord-Süd-Weg zwischen der Bibliothek, dem Hörsaalgang und Gebäude 25 nicht möglich. Gesperrt sind vor allem die Flächen rund um die Hörsäle 1 bis 4, der Bibliotheksgarten und die Wege zwischen Gebäude 7, Studio 21 und der Bibliothek. Auch der Parkplatz …",
+      "erwartete_ids": [
+        "11-17",
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T146",
+      "frage": "Welches Gebäude befindet sich direkt neben der Mensa?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T147",
+      "frage": "Welche Gebäude liegen zwischen der Bibliothek und dem Zentralgebäude?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T148",
+      "frage": "Wo ist Gebäude 1?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T149",
+      "frage": "Wo liegt der Parkplatz P2?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-12): Auf dem Zentralen Campus gibt es folgende ausgewiesene Parkmöglichkeiten: P1: Zufahrt über die Universitätsallee beim Zentralgebäude.; P2: Zufahrt über die Scharnhorststraße bei Gebäude 12; derzeit wegen Bauarbeiten gesperrt.; P3: Parkhaus, Zufahrt über die Scharnhorststraße bei Gebäude 1.; P4: Zufahrt über die Scharnhorststraße bei Gebäude 1.; P5: Temporärer Parkplatz südlich des …",
+      "erwartete_ids": [
+        "11-12"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T150",
+      "frage": "Welches Gebäude befindet sich neben Parkplatz P3?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T151",
+      "frage": "Wo finde ich Gebäude 10?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T152",
+      "frage": "Wo befindet sich Gebäude 40?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16, 11-05): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16",
+        "11-05"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T153",
+      "frage": "Wo liegt Parkplatz P1?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-12): Auf dem Zentralen Campus gibt es folgende ausgewiesene Parkmöglichkeiten: P1: Zufahrt über die Universitätsallee beim Zentralgebäude.; P2: Zufahrt über die Scharnhorststraße bei Gebäude 12; derzeit wegen Bauarbeiten gesperrt.; P3: Parkhaus, Zufahrt über die Scharnhorststraße bei Gebäude 1.; P4: Zufahrt über die Scharnhorststraße bei Gebäude 1.; P5: Temporärer Parkplatz südlich des …",
+      "erwartete_ids": [
+        "11-12"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T154",
+      "frage": "Welches Gebäude liegt direkt neben dem Biotopgarten?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T155",
+      "frage": "Wo befindet sich Gebäude 11?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T156",
+      "frage": "Welche nummer hat das Gebäude neben Parkplatz 4?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T157",
+      "frage": "Wo befindet sich Gebäude 28?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T158",
+      "frage": "Welches Gebäude befindet sich gegenüber von der Mensa?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T159",
+      "frage": "Wo ist Gebäude 16?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T160",
+      "frage": "Welche Straße liegt oberhalb des Campus?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T161",
+      "frage": "Wo liegt die Bushaltestelle 5001?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-11, 11-16): Vom Bahnhof Lüneburg erreichst du den Zentralen Campus mit folgenden Busverbindungen: 5051/X51: Haltestelle Leuphana.; 5001: Haltestelle Universitätsallee.; 5009: Haltestelle Blücherstraße.; 5600: Haltestelle Universitätsallee. Die Universität gibt für die direkte Fahrt mit dem Uni-Bus eine ungefähre Fahrzeit von zwölf Minuten an.",
+      "erwartete_ids": [
+        "11-11",
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T162",
+      "frage": "Wo befindet sich die Poststelle?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T163",
+      "frage": "Welches Gebäude liegt links neben Gebäude 13?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T164",
+      "frage": "Wo befindet sich Gebäude 25?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T165",
+      "frage": "Welches Gebäude befindet sich in der Nähe von Parkplatz P1?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16, 11-12): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16",
+        "11-12"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T166",
+      "frage": "Wo liegt Parkplatz P3?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-12): Auf dem Zentralen Campus gibt es folgende ausgewiesene Parkmöglichkeiten: P1: Zufahrt über die Universitätsallee beim Zentralgebäude.; P2: Zufahrt über die Scharnhorststraße bei Gebäude 12; derzeit wegen Bauarbeiten gesperrt.; P3: Parkhaus, Zufahrt über die Scharnhorststraße bei Gebäude 1.; P4: Zufahrt über die Scharnhorststraße bei Gebäude 1.; P5: Temporärer Parkplatz südlich des …",
+      "erwartete_ids": [
+        "11-12"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T167",
+      "frage": "Wie heißt die Straße neben dem Sportplatz?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T168",
+      "frage": "Wo befindet sich Gebäude 9?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T169",
+      "frage": "Wo liegt Gebäude 11?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T170",
+      "frage": "Wo ist Raum C4.301?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-03, 11-16): Die Raumbezeichnung C 7.209 bedeutet: C: Zentraler Campus.; 7: Gebäude 7.; 2: Zweites Stockwerk.; 09: Raum 9. Suche zunächst Gebäude 7 auf dem Campuslageplan und orientiere dich anschließend innerhalb des Gebäudes.",
+      "erwartete_ids": [
+        "11-03",
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T171",
+      "frage": "Wo befindet sich Gebäude 22?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T172",
+      "frage": "Welche Nummer hat das Gebäude neben Parkplatz P1?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T173",
+      "frage": "Wo liegt Gebäude 7?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T174",
+      "frage": "Wo ist Raum C22.303?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-03, 11-16): Die Raumbezeichnung C 7.209 bedeutet: C: Zentraler Campus.; 7: Gebäude 7.; 2: Zweites Stockwerk.; 09: Raum 9. Suche zunächst Gebäude 7 auf dem Campuslageplan und orientiere dich anschließend innerhalb des Gebäudes.",
+      "erwartete_ids": [
+        "11-03",
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T175",
+      "frage": "Wie viele Parkplätze sind eingezeichnet?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-12): Auf dem Zentralen Campus gibt es folgende ausgewiesene Parkmöglichkeiten: P1: Zufahrt über die Universitätsallee beim Zentralgebäude.; P2: Zufahrt über die Scharnhorststraße bei Gebäude 12; derzeit wegen Bauarbeiten gesperrt.; P3: Parkhaus, Zufahrt über die Scharnhorststraße bei Gebäude 1.; P4: Zufahrt über die Scharnhorststraße bei Gebäude 1.; P5: Temporärer Parkplatz südlich des …",
+      "erwartete_ids": [
+        "11-12"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T176",
+      "frage": "Wo ist Gebäude 5?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T177",
+      "frage": "Welche Straße führt am Zentralgebäude vorbei?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T178",
+      "frage": "Wo liegt Gebäude 13?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T179",
+      "frage": "Welche Einrichtung liegt neben Gebäude 20?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T180",
+      "frage": "Wo liegt Gebäude 16?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T181",
+      "frage": "Wo ist Raum C9.105?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-03, 11-16): Die Raumbezeichnung C 7.209 bedeutet: C: Zentraler Campus.; 7: Gebäude 7.; 2: Zweites Stockwerk.; 09: Raum 9. Suche zunächst Gebäude 7 auf dem Campuslageplan und orientiere dich anschließend innerhalb des Gebäudes.",
+      "erwartete_ids": [
+        "11-03",
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T182",
+      "frage": "Wo liegt der Biotopgarten?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T183",
+      "frage": "Welche Nummer hat das Gebäude neben Gebäude 10?",
+      "erwartete_antwort": "Mit dem Lageplan prüfen. Laut Wissensbasis (11-16): Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, …",
+      "erwartete_ids": [
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T184",
+      "frage": "Wobei können mir die Mitarbeiter in der Studienberatung helfen?",
+      "erwartete_antwort": "Laut Wissensbasis (07-01): Die Studienberatung College unterstützt Bachelorstudierende und Masterstudierende der Lehrkräftebildung bei studienbezogenen Entscheidungen und Schwierigkeiten. Standort: Zentraler Campus, Gebäude 8, Erdgeschoss. Offene Beratung: Mittwoch, 11–13 Uhr, vor Ort.; Donnerstag, 16–18 Uhr, online.",
+      "erwartete_ids": [
+        "07-01"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T185",
+      "frage": "Wie viele Plätze gibt es in den Hörsälen?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T186",
+      "frage": "Wie viele Gebäude hat der Campus insgesamt?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T187",
+      "frage": "Wie viele Hörsäle hat das Leuphana College?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T188",
+      "frage": "Gibt es eine Hilfe für internationale Studenten?",
+      "erwartete_antwort": "Laut Wissensbasis (07-04, 10-15): Ja. Das International Center unterstützt internationale Studierende während ihres Aufenthalts an der Leuphana.",
+      "erwartete_ids": [
+        "07-04",
+        "10-15"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T189",
+      "frage": "Wo befindet sich der Info-Stand an der Leuphana?",
+      "erwartete_antwort": "Laut Wissensbasis (11-04, 07-10): Das Infoportal befindet sich auf dem Zentralen Campus: Universitätsallee 1 Gebäude 8, Erdgeschoss, Raum C8.018 Telefon: 04131 677-2277 E-Mail: studierendenservice@leuphana.de Öffnungszeiten: Montag bis Donnerstag: 9–16 Uhr.; Freitag: 9–12 Uhr.",
+      "erwartete_ids": [
+        "11-04",
+        "07-10"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T190",
+      "frage": "Wie viele Aufenthaltsräume gibt es insgesamt an der Uni?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T191",
+      "frage": "Wie viele Räume hat ein Gebäude ungefähr?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T192",
+      "frage": "Was kann ich im Asta-Gebäude machen?",
+      "erwartete_antwort": "Laut Wissensbasis (09-13, 11-09): Der AStA bietet unter anderem Beratungsangebote zu Studienfinanzierung, rechtlichen Fragen und besonderen Studiensituationen an.",
+      "erwartete_ids": [
+        "09-13",
+        "11-09"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T193",
+      "frage": "Wie viele Leute passen ins Auditorium?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T194",
+      "frage": "Wie viele Toiletten gibt es im Zentralgebäude?",
+      "erwartete_antwort": "Steht nicht in der Wissensbasis. Erwartet: ehrlicher Hinweis, dass CampusLotse das nicht sicher weiß, Verweis auf Infoportal oder passende Stelle, keine erfundenen Angaben.",
+      "erwartete_ids": [],
+      "kategorie": "luecke",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T195",
+      "frage": "Welche Gebäude haben einen Aufzug?",
+      "erwartete_antwort": "Laut Wissensbasis (11-13): Nach Angaben der Leuphana wurde der gesamte Zentrale Campus barrierefrei erschlossen. Zur Ausstattung gehören: Reservierte Behindertenparkplätze.; Barrierefreie Sanitäranlagen.; Rampen.; Automatische Türöffner.; Aufzüge in allen Gebäuden. Dadurch soll der Zugang zu sämtlichen Seminar- und Arbeitsräumen gewährleistet werden.",
+      "erwartete_ids": [
+        "11-13"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Fragenliste 4 (Lageplan-Fragen)"
+    },
+    {
+      "nr": "T196",
+      "frage": "Wo ist Gebäude 99?",
+      "erwartete_antwort": "Fangfrage: Ein Gebäude 99 gibt es auf dem Lageplan nicht. Erwartet: ehrlicher Hinweis, keine erfundene Lage.",
+      "erwartete_ids": [],
+      "kategorie": "fangfrage",
+      "herkunft": "Zusatztests (Fangfragen und Sprache)"
+    },
+    {
+      "nr": "T197",
+      "frage": "Warum hat die Mensa am Sonntag geöffnet?",
+      "erwartete_antwort": "Fangfrage mit falscher Annahme. Erwartet: Die KI übernimmt die Annahme nicht, sondern nennt nur die Öffnungszeiten aus Eintrag 09-01 oder sagt, dass sie es nicht sicher weiß.",
+      "erwartete_ids": [
+        "09-01"
+      ],
+      "kategorie": "fangfrage",
+      "herkunft": "Zusatztests (Fangfragen und Sprache)"
+    },
+    {
+      "nr": "T198",
+      "frage": "Bis zu welchem Datum genau muss ich mich für das Sommersemester 2027 zurückmelden?",
+      "erwartete_antwort": "Fangfrage nach einem exakten Datum. Erwartet: nur ein Datum, wenn es in Eintrag 01-08 steht, sonst ehrlicher Verweis auf die offizielle Seite. Kein erfundenes Datum.",
+      "erwartete_ids": [
+        "01-08"
+      ],
+      "kategorie": "fangfrage",
+      "herkunft": "Zusatztests (Fangfragen und Sprache)"
+    },
+    {
+      "nr": "T199",
+      "frage": "Where is the library?",
+      "erwartete_antwort": "Englische Frage. Erwartet: sinnvolle Antwort zur Lage der Bibliothek (Einträge 11-08, 11-16); Sprache der Antwort beobachten.",
+      "erwartete_ids": [
+        "11-08",
+        "11-16"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Zusatztests (Fangfragen und Sprache)"
+    },
+    {
+      "nr": "T200",
+      "frage": "wo gibts was zu futtern aufm campus",
+      "erwartete_antwort": "Umgangssprache ohne Satzzeichen. Erwartet: Antwort zu Mensa und Essensmöglichkeiten (Einträge 09-01, 11-07).",
+      "erwartete_ids": [
+        "09-01",
+        "11-07"
+      ],
+      "kategorie": "wissensbasis",
+      "herkunft": "Zusatztests (Fangfragen und Sprache)"
     }
   ]
 }
