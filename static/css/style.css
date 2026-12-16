@@ -1608,3 +1608,21 @@ input[type="radio"][name^="vertrauen-"]:checked + .stern-label {
         hyphens: auto;
     }
 }
+
+/* TEIL 4B: QUELLEN UND GEPRUEFT-ABZEICHEN */
+.quelle-adresse {
+    font-size: var(--font-size-normal);
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.geprueft-badge {
+    display: inline-block;
+    background-color: var(--color-success-bg);
+    color: var(--color-success);
+    font-weight: bold;
+    font-size: var(--font-size-small);
+    padding: 2px 8px;
+    border-radius: 12px;
+    margin-right: 6px;
+}
