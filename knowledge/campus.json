@@ -450,36 +450,36 @@
       "antwort": [
         {
           "typ": "absatz",
-          "text": "Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee, im Süden die Carl-von-Ossietzky-Straße und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14. Ein guter Orientierungspunkt ist das Zentralgebäude (Gebäude 40) mit seiner gezackten Form im Osten des Campus."
+          "text": "Der Zentrale Campus liegt zwischen vier Straßen: im Norden die Scharnhorststraße, im Osten die Universitätsallee mit dem Zentralgebäude, im Süden die Carl-von-Ossietzky-Straße mit der Bibliothek und im Westen die Wichernstraße. Die Gebäudenummer steckt auch in jeder Raumnummer: Ein Raum C 14.xxx liegt also in Gebäude 14."
+        },
+        {
+          "typ": "absatz",
+          "text": "Am leichtesten orientierst du dich am Querweg: Das ist der breite Fußweg, der quer über den Campus führt, von der Mensa im Westen bis zum Biotopgarten und zum Zentralgebäude im Osten. Fast alle Gebäude liegen direkt an diesem Weg. Um von einem Gebäude zum anderen zu kommen, gehst du am einfachsten zuerst zum Querweg und folgst ihm, bis du das gesuchte Gebäude siehst."
         },
         {
           "typ": "liste",
           "punkte": [
-            "Gebäude 1: ganz im Westen an der Wichernstraße, Ecke Scharnhorststraße.",
-            "Gebäude 3 (Mensa): im Nordwesten, direkt südlich vom Parkhaus P3.",
-            "Gebäude 4 und 6: in der Reihe an der Scharnhorststraße, östlich der Mensa.",
-            "Gebäude 5 und 7: westlich der Campusmitte, südlich der Mensa, am Sportrasen.",
-            "Gebäude 8 (Infoportal): in der Campusmitte, etwas nördlich, mit dem Info-Zeichen auf dem Lageplan.",
-            "Gebäude 9 und Hörsäle 1 bis 4: in der Mitte des Campus. Ganz oben liegt Gebäude 9, darunter Hörsaal 1 und 2, dann Hörsaal 3 und 4. Ein Gang (der Hörsaalgang) verbindet alles bis zur Bibliothek.",
-            "Bibliothek: im Süden der Campusmitte, an der Carl-von-Ossietzky-Straße.",
-            "Gebäude 10 (Poststelle): an der Scharnhorststraße, nordöstlich von Gebäude 8.",
-            "Gebäude 11 und 13, dazwischen Hörsaal 5: östlich der Hörsäle 1 bis 4. Direkt unter Hörsaal 5 liegt das kleine Gebäude 41.",
-            "Gebäude 12: an der Scharnhorststraße, östlich von Gebäude 10.",
-            "Gebäude 14: im Nordosten, südlich vom Parkplatz P2.",
-            "Gebäude 16: im Osten an der Universitätsallee, nördlich vom Zentralgebäude, neben dem Biotopgarten.",
-            "Gebäude 20 (Sporthalle): im Südwesten, neben dem Parkplatz P4.",
-            "Studio 21: im Südwesten, ein langes Gebäude am Bibliotheksgarten.",
-            "Gebäude 22: ein kleines Gebäude im Süden, zwischen Studio 21 und der Bibliothek.",
-            "Gebäude 25: im Süden, östlich der Bibliothek, am Parkplatz P1.",
-            "Gebäude 26: im Südosten, südlich vom Zentralgebäude.",
-            "Gebäude 27: ein schmales Gebäude an der Ostseite vom Parkplatz P1.",
-            "Gebäude 28: im Nordwesten an der Scharnhorststraße, direkt neben dem Parkhaus P3.",
-            "Gebäude 40 (Zentralgebäude): im Osten an der Universitätsallee, bei Zufahrt 1."
+            "Gebäude 3 (Mensa): am westlichen Ende vom Querweg.",
+            "Gebäude 4 und 6: an der Nordseite vom Querweg, gleich östlich der Mensa.",
+            "Gebäude 5 und 7: an der Südseite vom Querweg, gegenüber von Gebäude 4 und 6. Hinter Gebäude 5 liegt der Sportrasen.",
+            "Gebäude 8 (Infoportal): an der Nordseite vom Querweg, ungefähr in der Mitte.",
+            "Gebäude 9 und Hörsäle 1 bis 4: an der Südseite vom Querweg, gegenüber von Gebäude 8. Vorne liegt Gebäude 9, dahinter folgen Hörsaal 1 und 2, dann Hörsaal 3 und 4. Ein Gang (der Hörsaalgang) verbindet alles bis zur Bibliothek.",
+            "Gebäude 10 (Poststelle) und Gebäude 12: an der Nordseite vom Querweg, östlich von Gebäude 8.",
+            "Gebäude 11 und 13, dazwischen Hörsaal 5: an der Südseite vom Querweg, gegenüber von Gebäude 10 und 12. Direkt hinter Hörsaal 5 liegt das kleine Gebäude 41.",
+            "Gebäude 14: an der Nordseite vom Querweg, kurz bevor der Weg den Biotopgarten erreicht. Hinter Gebäude 14 liegt der Parkplatz P2.",
+            "Gebäude 16: am östlichen Ende vom Querweg, hinter dem Biotopgarten an der Universitätsallee.",
+            "Gebäude 40 (Zentralgebäude): das große Gebäude mit der gezackten Form an der Universitätsallee, südlich vom Biotopgarten (Zufahrt 1).",
+            "Gebäude 26: südlich vom Zentralgebäude.",
+            "Bibliothek: am Ende vom Hörsaalgang, an der Carl-von-Ossietzky-Straße im Süden.",
+            "Gebäude 25 und 27: im Süden, östlich der Bibliothek, rechts und links vom Parkplatz P1.",
+            "Gebäude 22 und Studio 21: im Südwesten, westlich der Bibliothek am Bibliotheksgarten.",
+            "Gebäude 20 (Sporthalle): ganz im Südwesten, neben dem Parkplatz P4.",
+            "Gebäude 1 und Gebäude 28: im Nordwesten. Gebäude 28 steht neben dem Parkhaus P3 an der Scharnhorststraße, Gebäude 1 an der Ecke zur Wichernstraße."
           ]
         },
         {
           "typ": "absatz",
-          "text": "Bushaltestellen gibt es an der Universitätsallee, an der Scharnhorststraße und an der Carl-von-Ossietzky-Straße bei der Bibliothek. Den genauen Plan findest du im offiziellen Lageplan der Leuphana."
+          "text": "Wegen Bauarbeiten sind im Moment einige Wege in der Campusmitte gesperrt (siehe Eintrag zu den Sperrungen). Der Querweg selbst ist laut Lageplan offen. Den genauen Plan findest du im offiziellen Lageplan der Leuphana."
         }
       ],
       "quellen": [
