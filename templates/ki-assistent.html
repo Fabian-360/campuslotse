@@ -46,6 +46,26 @@
 </section>
 
 <script>
+// Event-Listener für Sterne-Füllen (einmalig, außerhalb von DOMContentLoaded)
+document.addEventListener('change', function(e) {
+    const target = e.target;
+    if (target instanceof HTMLInputElement && target.type === 'radio' && target.closest('.sterne')) {
+        const sterneContainer = target.closest('.sterne');
+        const labels = sterneContainer.querySelectorAll('.stern-label');
+        labels.forEach(label => {
+            const radio = label.previousElementSibling;
+            if (radio instanceof HTMLInputElement && radio.type === 'radio') {
+                const wert = parseInt(radio.value, 10);
+                if (wert <= parseInt(target.value, 10)) {
+                    label.classList.add('stern-aktiv');
+                } else {
+                    label.classList.remove('stern-aktiv');
+                }
+            }
+        });
+    }
+});
+
 document.addEventListener('DOMContentLoaded', function() {
     const form = document.getElementById('ki-frage-form');
     const input = document.getElementById('ki-frage-input');
@@ -459,15 +479,22 @@ document.addEventListener('DOMContentLoaded', function() {
                         .then(response => response.json())
                         .then(data => {
                             if (data.ok) {
-                                bewertungErgebnis.textContent = 'Danke für deine Bewertung!';
-                                bewertungErgebnis.style.color = '#27ae60';
+                                // Erfolg: sofort ausblenden und Danke anzeigen
+                                bewertungBlock.querySelector('.bewertung-fragen').style.display = 'none';
+                                bewertungBlock.querySelector('.bewertung-absenden').style.display = 'none';
+                                bewertungErgebnis.textContent = '✓ Bewertet – danke!';
+                                bewertungErgebnis.className = 'bewertung-ergebnis bewertung-danke';
                                 bewertungErgebnis.style.display = 'block';
                                 
-                                setTimeout(() => {
-                                    bewertungBlock.style.display = 'none';
-                                    bewertungBtn.textContent = '⭐ Antwort bewerten';
-                                }, 2000);
+                                // Bewertungsknopf ausblenden (Block bleibt sichtbar mit Danke-Zeile)
+                                bewertungBtn.style.display = 'none';
+                            } else if (data.fehler) {
+                                // Server-Fehler mit Nachricht
+                                bewertungErgebnis.textContent = data.fehler;
+                                bewertungErgebnis.style.color = '#d32f2f';
+                                bewertungErgebnis.style.display = 'block';
                             } else {
+                                // Anderer Fehler
                                 bewertungErgebnis.textContent = 'Speichern hat gerade nicht geklappt.';
                                 bewertungErgebnis.style.color = '#d32f2f';
                                 bewertungErgebnis.style.display = 'block';

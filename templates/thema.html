@@ -168,6 +168,26 @@
 </section>
 
 <script>
+// Event-Listener für Sterne-Füllen (einmalig, außerhalb von DOMContentLoaded)
+document.addEventListener('change', function(e) {
+    const target = e.target;
+    if (target instanceof HTMLInputElement && target.type === 'radio' && target.closest('.sterne')) {
+        const sterneContainer = target.closest('.sterne');
+        const labels = sterneContainer.querySelectorAll('.stern-label');
+        labels.forEach(label => {
+            const radio = label.previousElementSibling;
+            if (radio instanceof HTMLInputElement && radio.type === 'radio') {
+                const wert = parseInt(radio.value, 10);
+                if (wert <= parseInt(target.value, 10)) {
+                    label.classList.add('stern-aktiv');
+                } else {
+                    label.classList.remove('stern-aktiv');
+                }
+            }
+        });
+    }
+});
+
 function toggleFrage(button) {
     const inhalt = button.nextElementSibling;
     const icon = button.querySelector('.frage-icon');
@@ -192,7 +212,13 @@ document.addEventListener('DOMContentLoaded', function() {
         try {
             const bewerteteFragen = JSON.parse(localStorage.getItem('campuslotse_bewertungen') || '[]');
             if (bewerteteFragen.includes(frageId)) {
-                block.style.display = 'none';
+                // Fragen und Knopf ausblenden, Danke anzeigen
+                block.querySelector('.bewertung-fragen').style.display = 'none';
+                block.querySelector('.bewertung-absenden').style.display = 'none';
+                const ergebnisDiv = block.querySelector('.bewertung-ergebnis');
+                ergebnisDiv.textContent = '✓ Bewertet – danke!';
+                ergebnisDiv.className = 'bewertung-ergebnis bewertung-danke';
+                ergebnisDiv.style.display = 'block';
                 return;
             }
         } catch (e) {
@@ -233,28 +259,30 @@ document.addEventListener('DOMContentLoaded', function() {
             .then(response => response.json())
             .then(data => {
                 if (data.ok) {
-                    // Erfolg
-                    ergebnisDiv.textContent = 'Danke für deine Bewertung!';
-                    ergebnisDiv.style.color = '#27ae60';
+                    // Erfolg: sofort ausblenden und Danke anzeigen
+                    block.querySelector('.bewertung-fragen').style.display = 'none';
+                    block.querySelector('.bewertung-absenden').style.display = 'none';
+                    ergebnisDiv.textContent = '✓ Bewertet – danke!';
+                    ergebnisDiv.className = 'bewertung-ergebnis bewertung-danke';
                     ergebnisDiv.style.display = 'block';
                     
-                    // Block ausblenden
-                    setTimeout(() => {
-                        block.style.display = 'none';
-                        
-                        // In localStorage merken
-                        try {
-                            const bewerteteFragen = JSON.parse(localStorage.getItem('campuslotse_bewertungen') || '[]');
-                            if (!bewerteteFragen.includes(frageId)) {
-                                bewerteteFragen.push(frageId);
-                                localStorage.setItem('campuslotse_bewertungen', JSON.stringify(bewerteteFragen));
-                            }
-                        } catch (e) {
-                            // localStorage nicht verfügbar – ignorieren
+                    // In localStorage merken
+                    try {
+                        const bewerteteFragen = JSON.parse(localStorage.getItem('campuslotse_bewertungen') || '[]');
+                        if (!bewerteteFragen.includes(frageId)) {
+                            bewerteteFragen.push(frageId);
+                            localStorage.setItem('campuslotse_bewertungen', JSON.stringify(bewerteteFragen));
                         }
-                    }, 2000);
+                    } catch (e) {
+                        // localStorage nicht verfügbar – ignorieren
+                    }
+                } else if (data.fehler) {
+                    // Server-Fehler mit Nachricht
+                    ergebnisDiv.textContent = data.fehler;
+                    ergebnisDiv.style.color = '#d32f2f';
+                    ergebnisDiv.style.display = 'block';
                 } else {
-                    // Fehler
+                    // Anderer Fehler
                     ergebnisDiv.textContent = 'Speichern hat gerade nicht geklappt.';
                     ergebnisDiv.style.color = '#d32f2f';
                     ergebnisDiv.style.display = 'block';
